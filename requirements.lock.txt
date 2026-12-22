@@ -1,0 +1,33 @@
+# 《通用AI学习指南》示例参考锁定依赖
+# 说明：以下是书稿编写时（2026-12）为示例选定的参考版本，用于让「同一份代码跑出同一类结果」。
+# 1) 安装前请核对这些版本在目标 Python/CUDA 环境中仍可用；失败时优先保留主版本并更新本文件与 CHANGELOG.md。
+# 2) 不需要一次装全：按示例顶部「依赖」注释挑选，例如只跑第15章只需 openai 与 anthropic。
+# 3) torch / unsloth 与 CUDA 强相关，请按厂商官网给出的安装命令选择版本，不在此文件硬编码。
+# 4) 所有付费 SDK 只用于调用你自己的账号；不要把密钥写进代码或仓库。
+
+# —— 第15章：API 调用 ——
+openai==1.68.2
+anthropic==0.49.0
+
+# —— 第16/17章：RAG 与向量库 ——
+langchain-community==0.3.24
+langchain-text-splitters==0.3.8
+langchain-huggingface==0.1.2
+langchain-ollama==0.3.2
+chromadb==1.0.15
+pypdf==5.5.0
+sentence-transformers==3.4.1
+
+# —— 第19/23章：Web 服务 ——
+flask==3.1.0
+fastapi==0.115.12
+uvicorn==0.34.0
+requests==2.32.3
+
+# —— 第20/21章：微调与对齐（需 GPU，按官网安装命令补齐 torch / unsloth）——
+transformers==4.51.3
+peft==0.15.2
+accelerate==1.6.0
+bitsandbytes==0.45.3
+datasets==3.5.0
+trl==0.16.1
