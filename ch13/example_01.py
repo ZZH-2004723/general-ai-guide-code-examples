@@ -3,7 +3,7 @@
 # 依赖：见 ../requirements.lock.txt 与文件实际 import
 # 运行：python example_01.py
 # 预期输出：见书稿第13章对应段落
-# 实跑状态：B｜通过语法检查（py_compile），未做运行时验证（检查日期 2026-12-21）
+# 实跑状态：A 已实跑（2026-12-22，Python 3.12.14 + torch 2.16.0+cpu，EXIT=0；输出 torch.Size([2, 64]) 与 torch.Size([1, 196, 768])）
 # 注意：模型名、API ID、价格为 2026-12 快照，调用前核对第6章价格与政策附表
 import torch
 import torch.nn as nn

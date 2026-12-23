@@ -3,7 +3,7 @@
 # 依赖：见 ../requirements.lock.txt 与文件实际 import
 # 运行：python example_01.py
 # 预期输出：见书稿第25章对应段落
-# 实跑状态：B｜通过语法检查（py_compile），未做运行时验证（检查日期 2026-12-21）
+# 实跑状态：A 已实跑（2026-12-22，Python 3.12.14，PYTHONIOENCODING=utf-8，EXIT=0；输出偏见预警与安全检查清单）
 # 注意：模型名、API ID、价格为 2026-12 快照，调用前核对第6章价格与政策附表
 # 偏见初筛：差异阈值只是内部预警线，并非法定标准；须结合样本量与人工复核
 def bias_check(pass_rate_group_a, pass_rate_group_b, threshold=0.20):

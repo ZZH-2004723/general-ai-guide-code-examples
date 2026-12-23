@@ -3,7 +3,7 @@
 # 依赖：见 ../requirements.lock.txt 与文件实际 import
 # 运行：python example_03.py
 # 预期输出：见书稿第21章对应段落
-# 实跑状态：C｜需 GPU 与模型权重，本环境未实跑；含旧模型名（D 类历史标注，不保证当期可用）（检查日期 2026-12-21）
+# 实跑状态：D 历史示例（旧模型 Qwen2.5-0.5B-Instruct，正文已标历史；另需 GPU 与模型权重，未实跑；2026-12-22 核查）
 # 注意：模型名、API ID、价格为 2026-12 快照，调用前核对第6章价格与政策附表
 from datasets import Dataset
 from trl import DPOTrainer, DPOConfig

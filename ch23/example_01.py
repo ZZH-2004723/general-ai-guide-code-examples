@@ -3,7 +3,7 @@
 # 依赖：见 ../requirements.lock.txt 与文件实际 import
 # 运行：python example_01.py
 # 预期输出：见书稿第23章对应段落
-# 实跑状态：B｜通过语法检查（py_compile），未做运行时验证（检查日期 2026-12-21）
+# 实跑状态：D 历史示例（UPSTREAM_MODEL 默认 Qwen/Qwen2.5-7B-Instruct 为旧模型，正文已标历史；另需 AI_API_KEY、Redis 与上游服务，未实跑；2026-12-22 核查）
 # 注意：模型名、API ID、价格为 2026-12 快照，调用前核对第6章价格与政策附表
 import os, time, hmac, json
 import httpx, redis

@@ -3,7 +3,7 @@
 # 依赖：见 ../requirements.lock.txt 与文件实际 import
 # 运行：python example_01.py
 # 预期输出：见书稿第27章对应段落
-# 实跑状态：B｜通过语法检查（py_compile），未做运行时验证（检查日期 2026-12-21）
+# 实跑状态：A 已实跑（2026-12-22，Python 3.12.14，EXIT=0；Cohen's kappa = 0.58）
 # 注意：模型名、API ID、价格为 2026-12 快照，调用前核对第6章价格与政策附表
 # 计算 Cohen's kappa：衡量两名标注者的一致性
 def cohens_kappa(a, b):

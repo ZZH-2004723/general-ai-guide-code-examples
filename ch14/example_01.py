@@ -3,7 +3,7 @@
 # 依赖：见 ../requirements.lock.txt 与文件实际 import
 # 运行：python example_01.py
 # 预期输出：见书稿第14章对应段落
-# 实跑状态：B｜通过语法检查（py_compile），未做运行时验证（检查日期 2026-12-21）
+# 实跑状态：C 需外部条件未实跑（2026-12-22 复核：nvidia-smi 见 RTX 4060 Laptop 8GB / CUDA UMD 13.3，但本环境 torch 2.16.0+cpu 的 cuda_available=False、diffusers 未安装且缺少示例所需 photo.jpg；仅做 py_compile 语法检查，未下载 BLIP/SD 权重，未实跑）
 # 注意：模型名、API ID、价格为 2026-12 快照，调用前核对第6章价格与政策附表
 from transformers import pipeline
 
