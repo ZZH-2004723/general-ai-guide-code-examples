@@ -3,7 +3,7 @@
 # 依赖：transformers（参考版本见 ../requirements.lock.txt）
 # 运行：python example_02.py
 # 预期输出：见书稿第12章对应段落
-# 实跑状态：C｜需 transformers 库与预训练权重，本环境未实跑（核验日期 2026-12-23）
+# 实跑状态：C｜需 transformers 库与预训练权重，本环境未实跑（核验日期 2026-12-24）
 # 注意：模型名、API ID、价格为写作时示例快照，调用前核对第6章当期说明与官网文档
 # 运行前：pip install transformers torch
 from transformers import pipeline

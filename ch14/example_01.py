@@ -3,7 +3,7 @@
 # 依赖：diffusers、torch（参考版本见 ../requirements.lock.txt）
 # 运行：python example_01.py
 # 预期输出：见书稿第14章对应段落
-# 实跑状态：C｜需联网下载模型权重，本环境未实跑下载与推理（核验日期 2026-12-23）
+# 实跑状态：C｜需联网下载模型权重，本环境未实跑下载与推理（核验日期 2026-12-24）
 # 注意：模型名、API ID、价格为写作时示例快照，调用前核对第6章当期说明与官网文档
 # 安装依赖：pip install torch transformers diffusers accelerate（首次运行需联网下载数 GB 模型权重，请预留磁盘与时间）
 import torch

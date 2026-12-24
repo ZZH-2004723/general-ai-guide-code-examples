@@ -3,7 +3,7 @@
 # 依赖：langchain_community、langchain_core、langchain_huggingface、langchain_ollama、langchain_text_splitters（参考版本见 ../requirements.lock.txt）
 # 运行：python example_02.py
 # 预期输出：见书稿第16章对应段落
-# 实跑状态：C｜需 langchain、嵌入模型权重与本地 LLM 服务，本环境未实跑完整链路（核验日期 2026-12-23）
+# 实跑状态：C｜需 langchain、嵌入模型权重与本地 LLM 服务，本环境未实跑完整链路（核验日期 2026-12-24）
 # 注意：模型名、API ID、价格为写作时示例快照，调用前核对第6章当期说明与官网文档
 from langchain_community.document_loaders import TextLoader, PyPDFLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter

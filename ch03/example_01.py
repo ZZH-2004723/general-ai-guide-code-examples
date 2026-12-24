@@ -3,7 +3,7 @@
 # 依赖：tiktoken（参考版本见 ../requirements.lock.txt）
 # 运行：python example_01.py
 # 预期输出：见书稿第3章对应段落
-# 实跑状态：B｜已通过 compile 语法检查；教学片段按上下文使用未独立整段运行（核验日期 2026-12-23）
+# 实跑状态：B｜已通过 compile 语法检查；教学片段按上下文使用未独立整段运行（核验日期 2026-12-24）
 # 注意：模型名、API ID、价格为写作时示例快照，调用前核对第6章当期说明与官网文档
 # 先运行：pip install tiktoken
 texts = [

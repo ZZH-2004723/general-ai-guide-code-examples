@@ -3,7 +3,7 @@
 # 依赖：Python 标准库
 # 运行：python example_01.py
 # 预期输出：见书稿第29章对应段落
-# 实跑状态：B｜已通过 compile 语法检查；教学片段按上下文使用未独立整段运行（核验日期 2026-12-23）
+# 实跑状态：B｜已通过 compile 语法检查；教学片段按上下文使用未独立整段运行（核验日期 2026-12-24）
 # 注意：模型名、API ID、价格为写作时示例快照，调用前核对第6章当期说明与官网文档
 # 云端 vs 本地月度成本粗算（示例参数，实际单价以服务商当期报价为准）
 def monthly_cost(cloud_per_1m_tokens, monthly_tokens, gpu_hourly, hours):
