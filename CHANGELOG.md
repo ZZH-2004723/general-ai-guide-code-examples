@@ -1,4 +1,18 @@
-# 配套代码仓库变更日志
+# CHANGELOG
+
+## 2026-12-23：全书结构重排后的全仓同步
+
+- 按修订后正文为有代码与模板示例的章建立对应 `chXX/` 目录（无代码的章不留空目录），共导出 34 个 Python 脚本及配套模板/命令/配置文件；让 `ch15`、`ch16` 与正文明确引用的 `example_02`～`example_07` 文件名一一对应，其余章 Python 文件从 `example_01.py` 连续编号。
+- 同步书内核心代码修正：Function Calling 完整工具循环（`tool_calls` 遍历、`tool_call_id` 配对、最大步数熔断）、Flask Webhook 密钥鉴权与超时限制、Responses API `max_output_tokens` 区分、微调真实输入三元组与 `apply_chat_template`、FastAPI 按用户分桶限流、多标签 Cohen's kappa、MoE 共享层激活估算等。
+- 重新标注真实核验状态：A 已实跑 12 个、B 语法/上下文核对 38 个、C 需外部条件未实跑 21 个；`case_study/run_case.py` 离线核验：A 已实跑离线模式（2026-12-23 Python 3.12.14）。
+- 更新 `代码索引.md`、`运行状态汇总.md` 与 `README.md`。
+2026-12-23：全书结构重排后的全仓同步
+
+- 按修订后 30 章正文同步 `ch01/`～`ch30/` 全部代码与提示词示例，共 35 个 Python 脚本（修正原仓库 `ch15`/`ch16` 编号断层，并让 `ch15`、`ch16` 与正文明确引用的 `example_02`～`example_06` 文件名一一对应）。
+- 同步书内核心代码修正：Function Calling 完整工具循环（`tool_calls` 遍历、`tool_call_id` 配对、最大步数熔断）、Flask Webhook 密钥鉴权与超时限制、Responses API `max_output_tokens` 区分、微调真实输入三元组与 `apply_chat_template`、FastAPI 按用户分桶限流、多标签 Cohen's kappa、MoE 共享层激活估算等。
+- 重新标注真实核验状态：A 已实跑 11 个、B 语法/上下文核对 39 个、C 需外部条件未实跑 22 个；`case_study/run_case.py` 离线核验：A 已实跑离线模式（2026-12-23 Python 3.12.14）。
+- 更新 `代码索引.md`、`运行状态汇总.md` 与 `README.md`。
+配套代码仓库变更日志
 
 记录规则：每条包含日期、章、文件、变更内容、来源；模型名／API ID 变化要单独记，不与「升级依赖」合并。
 

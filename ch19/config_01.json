@@ -1,0 +1,9 @@
+{
+  "question": "我的项目A的截止日期是哪天？",
+  "user_id": "me",
+  "retries": 0,
+  "answer": "2026-12-20",
+  "sources": ["profile/projects.md"],
+  "source_chunks": ["projects.md#1"],
+  "need_human": false
+}

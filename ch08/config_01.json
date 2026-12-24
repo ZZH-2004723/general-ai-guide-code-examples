@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "properties": {
+    "category": { "type": "string", "enum": ["物流", "质量", "售后", "其他"] },
+    "product": { "type": "string" },
+    "sentiment": { "type": "string", "enum": ["正面", "中性", "负面"] },
+    "urgency": { "type": "string", "enum": ["高", "中", "低"] },
+    "callback_date": { "type": "string", "description": "YYYY-MM-DD；未约定则填未知" }
+  },
+  "required": ["category", "product", "sentiment", "urgency", "callback_date"]
+}

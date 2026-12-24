@@ -1,33 +1,31 @@
-# 第10章 · 示例01 · 来源：主稿第1248行
+# 第10章 · 示例 example_01 · 来源：新版完整正文对应小节
 # 功能：import torch
-# 依赖：见 ../requirements.lock.txt 与文件实际 import
+# 依赖：torch（参考版本见 ../requirements.lock.txt）
 # 运行：python example_01.py
-# 预期输出：见书稿第10章对应段落
-# 实跑状态：A 已实跑（2026-12-22，Python 3.12.14 + torch 2.16.0+cpu，PYTHONIOENCODING=utf-8，EXIT=0；step 0 loss 1.0730 → step 150 loss 0.5752，预测类别 [1, 1, 1, 2, 1]）
-# 注意：模型名、API ID、价格为 2026-12 快照，调用前核对第6章价格与政策附表
+# 预期输出：见书稿第10章对应段落（本次实跑摘要：训练集准确率：100.00%，测试集准确率：100.00%）
+# 实跑状态：A｜在本环境隔离目录实跑通过（Python 3.12.14）（核验日期 2026-12-23）
+# 注意：模型名、API ID、价格为写作时示例快照，调用前核对第6章当期说明与官网文档
 import torch
 import torch.nn as nn
 
 torch.manual_seed(0)
-model = nn.Sequential(
-    nn.Linear(4, 8),   # 线性变换：4 -> 8
-    nn.ReLU(),         # 非线性激活
-    nn.Linear(8, 3),   # 输出 3 个类别的分数
-)
+# 造 300 条带规律的三分类样本：4 维特征，三个簇中心相隔很远，类别不是纯乱给的
+centers = torch.tensor([[3.0, 0.0, 0.0, 0.0], [-3.0, 0.0, 0.0, 0.0], [0.0, 3.0, 0.0, 0.0]])
+y = torch.randint(0, 3, (300,))
+X = centers[y] + 0.5 * torch.randn(300, 4)
+X_tr, y_tr, X_te, y_te = X[:240], y[:240], X[240:], y[240:]  # 240 条训练，60 条留作测试
 
-X = torch.randn(16, 4)          # 16 条样本
-y = torch.randint(0, 3, (16,))  # 真实类别 0/1/2
-
-loss_fn = nn.CrossEntropyLoss() # 分类用交叉熵
+model = nn.Sequential(nn.Linear(4, 16), nn.ReLU(), nn.Linear(16, 3))
 opt = torch.optim.SGD(model.parameters(), lr=0.1)
+loss_fn = nn.CrossEntropyLoss()
 
-for step in range(200):
-    logits = model(X)           # ① 前向传播
-    loss = loss_fn(logits, y)   # ② 算损失
-    opt.zero_grad()             # ③ 清空旧梯度
-    loss.backward()             # ④ 反向传播（自动链式法则）
-    opt.step()                  # ⑤ 梯度下降：拧旋钮
-    if step % 50 == 0:
-        print(f"step {step:3d}  loss {loss.item():.4f}")
+for step in range(200):  # 完整迭代 200 轮（epoch 等术语见 10.3 节）
+    logits = model(X_tr)
+    loss = loss_fn(logits, y_tr)
+    opt.zero_grad()   # 清空上一批累加的梯度缓存
+    loss.backward()   # 反向传播算梯度
+    opt.step()        # 按梯度更新参数
 
-print("预测类别：", model(X).argmax(dim=1).tolist()[:5])
+train_acc = model(X_tr).argmax(dim=1).eq(y_tr).float().mean().item()
+test_acc = model(X_te).argmax(dim=1).eq(y_te).float().mean().item()
+print(f"训练集准确率：{train_acc:.2%}，测试集准确率：{test_acc:.2%}")

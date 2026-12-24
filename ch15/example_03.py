@@ -1,16 +1,17 @@
-# 第15章 · 示例03 · 来源：主稿第1926行
+# 第15章 · 示例 example_03 · 来源：新版完整正文对应小节
 # 功能：import os
-# 依赖：见 ../requirements.lock.txt 与文件实际 import
+# 依赖：openai、os（参考版本见 ../requirements.lock.txt）
 # 运行：python example_03.py
 # 预期输出：见书稿第15章对应段落
-# 实跑状态：D 历史示例（旧 API ID deepseek-chat，正文已标历史；另需 DEEPSEEK_API_KEY，未实跑；2026-12-22 核查）
-# 注意：模型名、API ID、价格为 2026-12 快照，调用前核对第6章价格与政策附表
+# 实跑状态：C｜需 openai 包、API Key 与网络调用，本环境未实跑（核验日期 2026-12-23）
+# 注意：模型名、API ID、价格为写作时示例快照，调用前核对第6章当期说明与官网文档
+# 最小多轮对话示例
 import os
 from openai import OpenAI
 
 client = OpenAI(
     api_key=os.environ["DEEPSEEK_API_KEY"],
-    base_url="https://api.deepseek.com/v1",  # 改成 OpenAI 地址即可切回
+    base_url="https://api.deepseek.com/v1",  # 端点示例，以官方文档为准，改成OpenAI地址即可切回
 )
 history = [{"role": "system", "content": "你是一个简洁的中文助手。"}]
 while True:
@@ -22,6 +23,7 @@ while True:
         model=os.environ.get("DEEPSEEK_MODEL", "deepseek-chat"),
         messages=history, temperature=0.7, max_tokens=500,
     )
-    reply = resp.choices[0].message.content
-    print("AI：", reply)
+    reply = resp.choices[0].message.content  # 取第一条候选回复文本
+    print("AI：", reply, "| finish_reason:", resp.choices[0].finish_reason,
+          "| usage:", resp.usage.prompt_tokens, resp.usage.completion_tokens)
     history.append({"role": "assistant", "content": reply})

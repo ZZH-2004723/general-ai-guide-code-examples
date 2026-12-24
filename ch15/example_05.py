@@ -1,15 +1,15 @@
-# 第15章 · 示例05 · 来源：主稿第0行（书稿为片段，此处补成完整脚本）
-# 功能：Responses API 完整多轮服务，保留会话状态并输出最终答复
-# 依赖：pip install openai（见 ../requirements.lock.txt）
-# 运行：export OPENAI_API_KEY="sk-..." 后 python example_05.py
-# 预期输出：打印两次问答的回应，最后打印会话中累计的输入与输出 Token 数
-# 实跑状态：C 需外部条件未实跑（2026-12-22 复核：py_compile 通过；需 OPENAI_API_KEY 与 OPENAI_MODEL，未输入密钥、未调用付费 API）
-# 注意：模型名为 2026-12 快照，调用前核对第6章价格与政策附表；本例不写死密钥
+# 第15章 · 示例 example_05 · 来源：新版完整正文对应小节
+# 功能：import os
+# 依赖：openai、os（参考版本见 ../requirements.lock.txt）
+# 运行：python example_05.py
+# 预期输出：见书稿第15章对应段落
+# 实跑状态：C｜仓库保留的 previous_response_id 两轮完整示例（对应 15.2 说明）；需 OPENAI_API_KEY 与网络调用，本环境未实跑（核验日期 2026-12-23）
+# 注意：模型名、API ID、价格为写作时示例快照，调用前核对第6章当期说明与官网文档
 import os
 
 from openai import OpenAI
 
-MODEL = os.environ["OPENAI_MODEL"]  # 运行前按第6章附表填入当期模型 ID
+MODEL = os.environ["OPENAI_MODEL"]  # 运行前按第6章模型说明填入当期模型 ID
 client = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
 
 previous_response_id = None

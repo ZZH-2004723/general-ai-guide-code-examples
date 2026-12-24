@@ -1,0 +1,6 @@
+{
+  "answer": "项目A的截止日期是2026-12-20",
+  "sources": ["profile/projects.md"],
+  "source_chunks": ["projects.md#1"],
+  "need_human": false
+}

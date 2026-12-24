@@ -1,23 +1,22 @@
-# 第14章 · 示例01 · 来源：主稿第1796行
-# 功能：from transformers import pipeline
-# 依赖：见 ../requirements.lock.txt 与文件实际 import
+# 第14章 · 示例 example_01 · 来源：新版完整正文对应小节
+# 功能：import torch
+# 依赖：diffusers、torch（参考版本见 ../requirements.lock.txt）
 # 运行：python example_01.py
 # 预期输出：见书稿第14章对应段落
-# 实跑状态：C 需外部条件未实跑（2026-12-22 复核：nvidia-smi 见 RTX 4060 Laptop 8GB / CUDA UMD 13.3，但本环境 torch 2.16.0+cpu 的 cuda_available=False、diffusers 未安装且缺少示例所需 photo.jpg；仅做 py_compile 语法检查，未下载 BLIP/SD 权重，未实跑）
-# 注意：模型名、API ID、价格为 2026-12 快照，调用前核对第6章价格与政策附表
-from transformers import pipeline
-
-# ① 图生文：给一张图，让模型描述它（也能做简单 OCR / 图表理解）
-captioner = pipeline("image-to-text",
-                     model="Salesforce/blip-image-captioning-base")
-print(captioner("photo.jpg")[0]["generated_text"])
-
-# ② 文生图：扩散模型逐步去噪（本地需 GPU，首次会下载权重）
-from diffusers import StableDiffusionPipeline
+# 实跑状态：C｜需联网下载模型权重，本环境未实跑下载与推理（核验日期 2026-12-23）
+# 注意：模型名、API ID、价格为写作时示例快照，调用前核对第6章当期说明与官网文档
+# 安装依赖：pip install torch transformers diffusers accelerate（首次运行需联网下载数 GB 模型权重，请预留磁盘与时间）
 import torch
+from diffusers import StableDiffusionPipeline
+
+device = "cuda" if torch.cuda.is_available() else ("mps" if torch.backends.mps.is_available() else "cpu")
+dtype = torch.float16 if device == "cuda" else torch.float32
 pipe = StableDiffusionPipeline.from_pretrained(
-    "stable-diffusion-v1-5/stable-diffusion-v1-5", torch_dtype=torch.float16
-).to("cuda")
-image = pipe("a cat reading a book, flat illustration",
-             num_inference_steps=30).images[0]   # 30 步去噪
+    "stable-diffusion-v1-5/stable-diffusion-v1-5", torch_dtype=dtype
+).to(device)
+
+# 去噪步数：20～50 步常见；CPU 演示降到 10 步换等待时间
+steps = 30 if device != "cpu" else 10
+image = pipe("a cat reading a book, flat illustration", num_inference_steps=steps).images[0]
 image.save("cat.png")
+print("已保存生成图片：cat.png（当前运行设备：", device, "）")

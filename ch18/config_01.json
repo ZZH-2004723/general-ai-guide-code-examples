@@ -1,0 +1,7 @@
+{
+  "answer": "已拟定提醒：2026-12-17 整理交付物（待人工确认）",
+  "sources": ["profile/projects.md"],
+  "source_chunks": ["projects.md#1"],
+  "need_human": true,
+  "pending_action": {"tool": "create_todo", "title": "整理交付物", "due": "2026-12-17"}
+}

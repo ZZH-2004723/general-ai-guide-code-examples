@@ -1,14 +1,20 @@
-# 第30章 · 示例01 · 来源：主稿第4035行
-# 功能：def moe_active_params(total_params, num_experts, top…
-# 依赖：见 ../requirements.lock.txt 与文件实际 import
+# 第30章 · 示例 example_01 · 来源：新版完整正文对应小节
+# 功能：def moe_active_params(total_params, num_experts,…
+# 依赖：Python 标准库
 # 运行：python example_01.py
-# 预期输出：见书稿第30章对应段落
-# 实跑状态：A 已实跑（2026-12-22，Python 3.12.14，EXIT=0；Mixtral 8x7B 每 token 约激活 11.8B 参数）
-# 注意：模型名、API ID、价格为 2026-12 快照，调用前核对第6章价格与政策附表
-# MoE 激活参数粗估：8 个专家，每 token 选 2 个（top-2）
+# 预期输出：见书稿第30章对应段落（本次实跑摘要：只按专家比例粗估（不计共享层）：激活约 11.8B | 计入共享层（示意值1.67B）：激活约 13.0B）
+# 实跑状态：A｜在本环境隔离目录实跑通过（Python 3.12.14）（核验日期 2026-12-23）
+# 注意：模型名、API ID、价格为写作时示例快照，调用前核对第6章当期说明与官网文档
+# 估算 MoE 每个 Token 的激活参数量（B 表示十亿，1e9 = 10 亿）
 def moe_active_params(total_params, num_experts, top_k, shared_params=0):
-    # 示意片段：仅按专家比例粗估，未计入共享层，官方口径约 13B
-    active = (total_params - shared_params) * top_k / num_experts + shared_params
-    return int(active)
+    expert_params = total_params - shared_params  # 扣除所有专家共享的注意力、嵌入等部分
+    per_expert = expert_params / num_experts       # 平均每个专家子层的参数量
+    return shared_params + top_k * per_expert      # 共享部分全部计入 + 激活的 top_k 个专家
 
-print(f"Mixtral 8x7B 每 token 约激活 {moe_active_params(47e9, 8, 2)/1e9:.1f}B 参数（粗估，不含共享层细分）")
+active_rough = moe_active_params(47e9, 8, 2)          # 仅按专家数比例粗分
+active_exact = moe_active_params(47e9, 8, 2, 1.67e9)  # 显式计入共享层（1.67B 为示意值）
+
+print(f"只按专家比例粗估（不计共享层）：激活约 {active_rough/1e9:.1f}B")
+# 实际输出：只按专家比例粗估（不计共享层）：激活约 11.8B
+print(f"计入共享层（示意值1.67B）：激活约 {active_exact/1e9:.1f}B")
+# 实际输出：计入共享层（示意值1.67B）：激活约 13.0B
