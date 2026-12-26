@@ -19,7 +19,7 @@ model = nn.Sequential(nn.Linear(4, 16), nn.ReLU(), nn.Linear(16, 3))
 opt = torch.optim.SGD(model.parameters(), lr=0.1)
 loss_fn = nn.CrossEntropyLoss()
 
-for step in range(200):  # 完整迭代 200 轮（epoch 等术语见 10.3 节）
+for step in range(200):  # 完整迭代 200 轮（epoch 等术语详见第 10.3 节）
     logits = model(X_tr)
     loss = loss_fn(logits, y_tr)
     opt.zero_grad()   # 清空上一批累加的梯度缓存

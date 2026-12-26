@@ -15,7 +15,7 @@ Q, K, V = X @ Wq, X @ Wk, X @ Wv          # 由输入线性投影得到 Q/K/V，
 
 mask = np.triu(np.full((seq_len, seq_len), -np.inf), k=1)  # 因果掩码，形状 (seq_len, seq_len)
 scores = Q @ K.T / np.sqrt(d_k) + mask     # 相关度 / √dₖ 再加掩码，形状 (seq_len, seq_len)
-scores -= scores.max(axis=1, keepdims=True)  # 每行减去最大值防 exp 上溢（见第10.1节）
+scores -= scores.max(axis=1, keepdims=True)  # 每行减去最大值防 exp 上溢（详见第 10.1 节）
 weights = np.exp(scores) / np.exp(scores).sum(axis=1, keepdims=True)  # 按行 Softmax
 out = weights @ V                          # 按权重加权取内容，形状 (seq_len, d_k)
 
