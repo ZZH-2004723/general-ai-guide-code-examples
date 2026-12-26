@@ -3,8 +3,9 @@
 # 依赖：anthropic（参考版本见 ../requirements.lock.txt）
 # 运行：python example_06.py
 # 预期输出：见书稿第15章对应段落
-# 实跑状态：C｜需 anthropic 包、ANTHROPIC_API_KEY 与网络调用，本环境未实跑（核验日期 2026-12-24）
+# 实跑状态：C｜需 anthropic 包、ANTHROPIC_API_KEY 与 ANTHROPIC_MODEL 环境变量及网络调用；已补 import os 修复 NameError
 # 注意：模型名、API ID、价格为写作时示例快照，调用前核对第6章当期说明与官网文档
+import os
 from anthropic import Anthropic
 message = Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"]).messages.create(
     model=os.environ["ANTHROPIC_MODEL"], max_tokens=300,

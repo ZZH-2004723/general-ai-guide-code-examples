@@ -1,5 +1,28 @@
 # CHANGELOG
 
+## 2026-12-25：对照全书审读报告同步修订代码与贯穿案例
+
+- 与书稿审读核查同步修改代码（对应书稿修改清单条目编号）：
+  - `ch12/` NER 示例：书稿代码明确说明 CLUENER 模型真实标签为 `name`/`address`/`organization` 等（非 `PER`/`LOC`），仓库对应脚本同步更新。
+  - `ch13/transfer_resnet_cpu.py`（新增）：冻结 ResNet18 主干、只训二分类头的迁移学习对照脚本（预训练 vs 随机初始化），已在 CPU（Python 3.12.14）实跑通过（约 7 秒，A 组准确率 100%、B 组 50%）。
+  - `ch14/example_03.py`：OCR 依赖与代码从已停更的 `rapidocr_onnxruntime` 更新为官方现行 `rapidocr`（3.x）API。
+  - `ch15/example_06.py`：补上缺失的 `import os`（原样运行会 `NameError`）。
+  - `ch15/example_07.py`：`parse_result` 增加 `answer` 字段存在性与类型校验、按异常类型有限重试、网络异常不重试、多轮历史正确切片不重复；Mock 客户端实测通过。
+  - `ch16/example_02.py`：新增 `format_docs`（带 `[序号]（来源：…）` 与提示词编号要求）和 `ask_with_sources()` 由程序回填 `sources` 列表，已用真实 `PromptTemplate` + LCEL 管道离线 Mock 实测通过。
+  - `ch21/example_01.py`：DPO 数据从纯字符串改为 `messages` 对话列表（触发 TRL 自动套用模型 chat template），并设 `tokenizer.padding_side="left"`。
+  - `ch23/example_01.py`：网关改为 `async def` + `httpx.AsyncClient` 异步流式转发，Pydantic `Body` 接收 JSON `prompt`，返回 `StreamingResponse` 前先检查上游状态码（失败抛真实非 200 状态码）；已用 `FastAPI TestClient` 离线 Mock 通过 6 项测试。
+  - `ch23/gateway.py`（新增）：与 `example_01.py` 内容一致，对应书稿 `uvicorn gateway:app --port 9000` 命令。
+  - `ch23/script_02.sh`：`UPSTREAM_MODEL` 改为 `${MODEL:-Qwen/Qwen2.5-7B-Instruct}` 判空回退，避免跨终端 `$MODEL` 未定义导出空串导致上游 404。
+  - `ch26/example_01.py`：蜜罐探针不再把 `CANARY` 拼进用户输入，消除回显假阳性，并补充安全口径说明。
+  - `ch30/example_01.py`：MoE 共享层参数按配置正向估算（约 1.6B）、明确“单个专家”指跨全部 32 层的完整 FFN 模块集合（约 5.6B），代码注释实测输出同步为约 12.9B。
+- 贯穿案例 `case_study/` 升级：
+  - `common.py`：块对象统一为嵌套 `metadata`（`source`/`owner`/`updated_at`），`retrieve` 支持 `filter` 元数据过滤，`format_sources` 只返回纯文件路径，新增 `format_source_chunks` 返回块号。
+  - `profile/notes.md`：`#1` 改为交付规范（验收清单要求），`#2` 写任务名与时限，让验收题②真正需要两段信息。
+  - `run_case.py`：第 19 章 `stage19_workflow` 真实串联 `retrieve`/`stage17_vector`、`stage16_rag`、`stage18_agent` 与人工确认闸门，实现真实 `retries` 状态字段、查询改写回环（上限 2 次后拒答退出）与真实 `max_steps` 工具预算熔断；`--debug` 新增回环成功与重查 2 次拒答两个实测演示。
+  - `profile_agent_api.py`（新增）：封装 `search_profile`/`get_calendar`/`create_todo` 三个工具的 `TOOLS_SCHEMA` 与真实模型循环（含审批闸门拦截），支持命令行单题运行与 `--confirm`。
+- 全部 `ch*/` Python 脚本重新通过 `py_compile`；更新 `README.md`、`代码索引.md`、`运行状态汇总.md`。
+- 同步后 `ch*/` 归档文件共 **70** 个（Python 脚本 **35** 个），Python 脚本状态统计 A=14、B=7、C=14（另有 35 个非 Python 归档文件按结构核对标 B）；贯穿案例离线实跑通过。
+
 ## 2026-12-24：以用户 Word 定稿为准的全仓同步
 
 - 以用户 2026-12-24 05:03 保存的 `AI：从认知到创造_图书版.docx` 为唯一真源反向同步全部格式与本仓库；书稿 DOCX 一字未改（同步前后 SHA256 一致）。本次共 68 个归档文件（其中 33 个 Python 脚本），另有贯穿案例 `case_study/`；删除的 5 个旧模板为第5章 prompt_01、第17章 config_01/prompt_01、第20章 example_01/script_01，新增第16章 script_01.sh 与 script_02.sh。
