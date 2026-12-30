@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# 实跑状态：C｜2026-12-29 未在离线隔离环境实跑通过（退出码 1）：ModuleNotFoundError: No module named 'transformers'；py_compile 通过
+# 实跑状态：C｜2026-12-29 语法编译通过；本机离线环境未具备完整运行条件（退出码 1），需对应 GPU/模型/密钥或服务环境实跑
 """第12章 · 中文命名实体识别（NER）与英文/中文情感分类、少样本提示对照脚本（整理自原稿 12.3 与动手试一试）。
 
 依赖：pip install transformers torch（首次运行自动联网下载数百 MB 模型权重，普通 CPU 可推理）

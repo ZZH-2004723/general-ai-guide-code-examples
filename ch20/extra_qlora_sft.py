@@ -1,4 +1,4 @@
-# 实跑状态：C｜2026-12-29 离线环境缺少依赖库或 OPENAI_API_KEY，脚本自我保护跳过核心演示（退出码 0，py_compile 通过；[缺少依赖] No module named 'torch' / 请先执行：pip install torch tran）
+# 实跑状态：C｜2026-12-29 语法编译通过；本机离线环境未具备完整运行条件（命中脚本前置条件保护跳过），需对应 GPU/模型/密钥或服务环境实跑
 """完整 QLoRA SFT 训练脚本（PEFT + transformers Trainer，completion-only loss）。
 
 对应章节：第 20 章（20.2、20.3、20.4）

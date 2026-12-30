@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# 实跑状态：B｜2026-12-29 py_compile 通过；离线运行退出码 0 但核心 HNSW 对照子演示因未安装 hnswlib 跳过（numpy 内存索引对照已运行）
+# 实跑状态：C｜2026-12-29 语法编译通过；本机离线环境未具备完整运行条件（命中脚本前置条件保护跳过），需对应 GPU/模型/密钥或服务环境实跑
 """第17章配套：FAISS(IVF-PQ/nprobe) 与 hnswlib 完整示例，含未安装依赖时的优雅退出。
 
 安装依赖（Windows 上 FAISS 包名也是 faiss-cpu，不要写成 faiss）：

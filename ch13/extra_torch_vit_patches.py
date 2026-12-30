@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# 实跑状态：C｜2026-12-29 未在离线隔离环境实跑通过（退出码 1）：ModuleNotFoundError: No module named 'torch'；py_compile 通过
+# 实跑状态：C｜2026-12-29 语法编译通过；本机离线环境未具备完整运行条件（退出码 1），需对应 GPU/模型/密钥或服务环境实跑
 """第13章 · ViT 图像切块、线性投影、cls token 与位置编码完整流程（PyTorch，CPU 可运行）。
 
 在原稿 unfold/permute/reshape 演示基础上补齐 proj、cls 拼接与位置编码，并核对 patch 顺序与直接切片一致。

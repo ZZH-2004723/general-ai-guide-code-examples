@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# 实跑状态：C｜2026-12-29 未在离线隔离环境实跑通过（退出码 1）：ModuleNotFoundError: No module named 'torch'；py_compile 通过
+# 实跑状态：C｜2026-12-29 语法编译通过；本机离线环境未具备完整运行条件（退出码 1），需对应 GPU/模型/密钥或服务环境实跑
 """
 第11章配套脚本：用 PyTorch 标准 API 实现多头自注意力、因果掩码与 RoPE（代替手写全部反向传播）。
 对应正文 11.1、11.2、11.3。原稿纯矩阵手算核对见同目录 extra_attention_numpy.py。

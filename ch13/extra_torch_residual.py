@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# 实跑状态：C｜2026-12-29 未在离线隔离环境实跑通过（退出码 1）：ModuleNotFoundError: No module named 'torch'；py_compile 通过
+# 实跑状态：C｜2026-12-29 语法编译通过；本机离线环境未具备完整运行条件（退出码 1），需对应 GPU/模型/密钥或服务环境实跑
 """第13章 · 原稿 PyTorch 20 子层残差对照脚本（来自原稿 13.1）。
 
 依赖：pip install torch（纯 CPU 即可运行）
