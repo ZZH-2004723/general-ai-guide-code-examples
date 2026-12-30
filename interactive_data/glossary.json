@@ -1,0 +1,5735 @@
+{
+  "version": "2.0",
+  "source": "v2_stage/appendix.md",
+  "anchor_prefix": "term-",
+  "counts": {
+    "categories": 5,
+    "category_items": 189,
+    "abbreviations": 55,
+    "total_terms": 244,
+    "unique_anchors": 244,
+    "unique_backlink_anchors": 83
+  },
+  "category_summary": [
+    {
+      "code": "c1",
+      "name": "基础与模型",
+      "heading": "一、基础与模型",
+      "start_index": 1,
+      "end_index": 61,
+      "count": 61
+    },
+    {
+      "code": "c2",
+      "name": "提示词与使用",
+      "heading": "二、提示词与使用",
+      "start_index": 62,
+      "end_index": 75,
+      "count": 14
+    },
+    {
+      "code": "c3",
+      "name": "应用与工程",
+      "heading": "三、应用与工程",
+      "start_index": 76,
+      "end_index": 154,
+      "count": 79
+    },
+    {
+      "code": "c4",
+      "name": "安全与评测",
+      "heading": "四、安全与评测",
+      "start_index": 155,
+      "end_index": 179,
+      "count": 25
+    },
+    {
+      "code": "c5",
+      "name": "前沿与视野",
+      "heading": "五、前沿与视野",
+      "start_index": 180,
+      "end_index": 189,
+      "count": 10
+    }
+  ],
+  "polysemy_policy": "优先挂每个术语在正文每节第一次实质出现处（跳过代码块、URL、图片路径、标题属性与已有链接文本）。ANN、ASR、推理三个多义词先取上下文窗口前后 80 字与 senses[].context_keywords 做命中打分，命中最高 sense 的 summary 用于首现短释义、anchor 仍跳该词条唯一附录锚点（term-ann / term-asr / term-c007 等），词条详情内列出各 sense 及对应章节回链；无命中时默认取第一个 sense 并在弹层注明多义。",
+  "terms": [
+    {
+      "id": "term-c001",
+      "anchor": "term-c001",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 1,
+      "index_in_kind": 1,
+      "term": "人工智能（AI）",
+      "definition": "研究如何让机器感知、推理、学习与决策的学科与技术总称，当前多基于数据驱动模型而非纯人工规则，落地时还需配套数据治理与人工接管机制。",
+      "summary": "人工智能是由机器展现感知、推理与生成等类人智能能力的技术领域总称",
+      "backlinks": [
+        {
+          "section": "1.1",
+          "anchor": "ch01-s01",
+          "label": "1.1 AI 的定义、分级与发展脉络"
+        },
+        {
+          "section": "1.3",
+          "anchor": "ch01-s03",
+          "label": "1.3 AI、机器学习与大模型概念关系"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c002",
+      "anchor": "term-c002",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 2,
+      "index_in_kind": 2,
+      "term": "机器学习",
+      "definition": "让模型从样本数据中学习输入到输出的映射规律，并用未见过数据的表现检验泛化能力，而非逐条手写规则，常见形式有预测数值的回归与类别分类。",
+      "summary": "让模型从样本数据中学习输入到输出的映射规律，并用未见过数据的表现检验泛化能力",
+      "backlinks": [
+        {
+          "section": "1.3",
+          "anchor": "ch01-s03",
+          "label": "1.3 AI、机器学习与大模型概念关系"
+        },
+        {
+          "section": "2.1",
+          "anchor": "ch02-s01",
+          "label": "2.1 神经网络、训练与学习范式"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c003",
+      "anchor": "term-c003",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 3,
+      "index_in_kind": 3,
+      "term": "深度学习",
+      "definition": "以多层神经网络自动学习数据的层次化特征表示，参数规模与表达能力强，通常依赖大量数据和算力训练，文本主力是Transformer，视觉常用卷积网络。",
+      "summary": "以多层神经网络自动学习数据的层次化特征表示，参数规模与表达能力强",
+      "backlinks": [
+        {
+          "section": "2.1",
+          "anchor": "ch02-s01",
+          "label": "2.1 神经网络、训练与学习范式"
+        },
+        {
+          "section": "10.4",
+          "anchor": "ch10-s04",
+          "label": "10.4 深度学习发展简史与复兴条件"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c004",
+      "anchor": "term-c004",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 4,
+      "index_in_kind": 4,
+      "term": "神经网络",
+      "definition": "由大量可加权连接的神经元层组成的计算模型，通过非线性变换组合输入特征，是深度学习的基础结构，层数加深可拟合更复杂的特征组合关系。",
+      "summary": "由大量可加权连接的神经元层组成的计算模型，通过非线性变换组合输入特征",
+      "backlinks": [
+        {
+          "section": "2.1",
+          "anchor": "ch02-s01",
+          "label": "2.1 神经网络、训练与学习范式"
+        },
+        {
+          "section": "10.1",
+          "anchor": "ch10-s01",
+          "label": "10.1 前向传播、激活函数与反向传播"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c005",
+      "anchor": "term-c005",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 5,
+      "index_in_kind": 5,
+      "term": "参数（权重）",
+      "definition": "模型在训练中学习并保存的内部数值，决定信号在各连接中的强弱；推理时参数固定，不随单次对话自行更新，超参数调整的是训练策略而非这些数值。",
+      "summary": "模型在训练中学习并保存的内部数值，决定信号在各连接中的强弱，推理时参数固定",
+      "backlinks": [
+        {
+          "section": "2.1",
+          "anchor": "ch02-s01",
+          "label": "2.1 神经网络、训练与学习范式"
+        },
+        {
+          "section": "3.2",
+          "anchor": "ch03-s02",
+          "label": "3.2 模型规格、量化与命名解读"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c006",
+      "anchor": "term-c006",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 6,
+      "index_in_kind": 6,
+      "term": "训练",
+      "definition": "用数据反复计算模型输出与目标的误差并沿梯度方向调整参数的过程，模型只有在训练后才会具备特定能力，训练集更新参数，验证集负责挑选模型。",
+      "summary": "用数据反复计算模型输出与目标的误差并沿梯度方向调整参数的过程",
+      "backlinks": [
+        {
+          "section": "2.1",
+          "anchor": "ch02-s01",
+          "label": "2.1 神经网络、训练与学习范式"
+        },
+        {
+          "section": "3.1",
+          "anchor": "ch03-s01",
+          "label": "3.1 大模型、Token 与训练流程"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c007",
+      "anchor": "term-c007",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 7,
+      "index_in_kind": 7,
+      "term": "推理",
+      "definition": "训练完成后用模型处理新输入并生成输出的过程，区别于修改参数的训练阶段；工程部署优化主要作用于推理阶段，线上并发与响应延迟主要取决于这一阶段。",
+      "summary": "训练后用模型处理新输入生成输出的运行过程；亦指模型的逻辑推演能力",
+      "backlinks": [
+        {
+          "section": "3.2",
+          "anchor": "ch03-s02",
+          "label": "3.2 模型规格、量化与命名解读"
+        },
+        {
+          "section": "22.2",
+          "anchor": "ch22-s02",
+          "label": "22.2 量化原理、显存估算与硬件选型"
+        }
+      ],
+      "polysemy": true,
+      "senses": [
+        {
+          "sense_id": "inference",
+          "label": "工程推理（inference，部署运行）",
+          "context_keywords": [
+            "推理成本",
+            "推理速度",
+            "推理框架",
+            "推理显存",
+            "部署",
+            "inference",
+            "延迟"
+          ],
+          "summary": "训练完成后用模型处理新输入并生成输出的运行过程，见 22.1–22.2 本地与推理部署。"
+        },
+        {
+          "sense_id": "reasoning",
+          "label": "逻辑推理能力（reasoning，思考推演）",
+          "context_keywords": [
+            "推理模型",
+            "思维链",
+            "逻辑推理",
+            "数学推理",
+            "思考强度",
+            "reasoning"
+          ],
+          "summary": "模型通过多步思考推演解题的能力，见 3.2 推理模型与 reasoning_effort、8.1 思考强度。"
+        }
+      ]
+    },
+    {
+      "id": "term-c008",
+      "anchor": "term-c008",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 8,
+      "index_in_kind": 8,
+      "term": "数据集",
+      "definition": "用于训练、验证或测试模型的样本集合，其规模、代表性、标注质量与授权合法性直接决定模型上限与偏差方向，划分训练与测试集须防同源样本重复泄漏。",
+      "summary": "用于训练、验证或测试模型的样本集合，其规模、代表性、标注质量与授权合法性直接决定",
+      "backlinks": [
+        {
+          "section": "2.4",
+          "anchor": "ch02-s04",
+          "label": "2.4 梯度下降与泛化：模型怎样从数据中学"
+        },
+        {
+          "section": "10.3",
+          "anchor": "ch10-s03",
+          "label": "10.3 优化器、过拟合与训练排错"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c009",
+      "anchor": "term-c009",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 9,
+      "index_in_kind": 9,
+      "term": "监督学习 / 无监督学习 / 强化学习",
+      "definition": "三类学习范式：监督学习用标注答案训练预测，无监督学习从无标注数据发现结构，强化学习按环境奖励优化长期行为，常组合使用，如先预训练再按偏好微调。",
+      "summary": "三类学习范式，监督学习用标注答案训练预测，无监督学习从无标注数据发现结构",
+      "backlinks": [
+        {
+          "section": "2.1",
+          "anchor": "ch02-s01",
+          "label": "2.1 神经网络、训练与学习范式"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c010",
+      "anchor": "term-c010",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 10,
+      "index_in_kind": 10,
+      "term": "过拟合",
+      "definition": "模型死记训练样本细节导致泛化变差，表现为训练误差很低但新数据误差升高，常靠增加数据与正则化手段缓解，数据少时常见，看验证误差曲线可及早发现。",
+      "summary": "模型死记训练样本细节导致泛化变差，表现为训练误差很低但新数据误差升高",
+      "backlinks": [
+        {
+          "section": "2.4",
+          "anchor": "ch02-s04",
+          "label": "2.4 梯度下降与泛化：模型怎样从数据中学"
+        },
+        {
+          "section": "10.3",
+          "anchor": "ch10-s03",
+          "label": "10.3 优化器、过拟合与训练排错"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c011",
+      "anchor": "term-c011",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 11,
+      "index_in_kind": 11,
+      "term": "正则化 / Dropout",
+      "definition": "抑制过拟合的训练方法：正则化在损失中惩罚过大权重，Dropout 训练时随机屏蔽部分神经元连接以降低共适应依赖，样本越少越需要，过强反而会欠拟合。",
+      "summary": "抑制过拟合的训练方法，正则化在损失中惩罚过大权重，Dropout 训练时随机屏蔽",
+      "backlinks": [
+        {
+          "section": "10.3",
+          "anchor": "ch10-s03",
+          "label": "10.3 优化器、过拟合与训练排错"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c012",
+      "anchor": "term-c012",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 12,
+      "index_in_kind": 12,
+      "term": "损失函数",
+      "definition": "衡量模型预测与真实目标之间差距的数值函数，训练的目标就是调整参数使损失在样本总体上的取值尽可能小，回归常用均方误差，分类常用交叉熵。",
+      "summary": "衡量模型预测与真实目标之间差距的数值函数，训练的目标就是调整参数使损失在样本总体",
+      "backlinks": [
+        {
+          "section": "2.4",
+          "anchor": "ch02-s04",
+          "label": "2.4 梯度下降与泛化：模型怎样从数据中学"
+        },
+        {
+          "section": "10.1",
+          "anchor": "ch10-s01",
+          "label": "10.1 前向传播、激活函数与反向传播"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c013",
+      "anchor": "term-c013",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 13,
+      "index_in_kind": 13,
+      "term": "梯度下降 / 反向传播",
+      "definition": "核心训练机制：反向传播沿网络逐层算出损失对各参数的梯度，梯度下降再按梯度的反方向小步更新参数，小批量采样虽有噪声却能省显存提速。",
+      "summary": "核心训练机制，反向传播沿网络逐层算出损失对各参数的梯度，梯度下降再按梯度的反方向",
+      "backlinks": [
+        {
+          "section": "2.4",
+          "anchor": "ch02-s04",
+          "label": "2.4 梯度下降与泛化：模型怎样从数据中学"
+        },
+        {
+          "section": "10.1",
+          "anchor": "ch10-s01",
+          "label": "10.1 前向传播、激活函数与反向传播"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c014",
+      "anchor": "term-c014",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 14,
+      "index_in_kind": 14,
+      "term": "学习率",
+      "definition": "每次梯度更新时参数移动步长的超参数，过大容易震荡发散，过小收敛缓慢，训练时常配合学习率衰减调度策略，微调预训练模型时一般比从头训练调得更小。",
+      "summary": "每次梯度更新时参数移动步长的超参数，过大容易震荡发散，过小收敛缓慢",
+      "backlinks": [
+        {
+          "section": "2.4",
+          "anchor": "ch02-s04",
+          "label": "2.4 梯度下降与泛化：模型怎样从数据中学"
+        },
+        {
+          "section": "10.3",
+          "anchor": "ch10-s03",
+          "label": "10.3 优化器、过拟合与训练排错"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c015",
+      "anchor": "term-c015",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 15,
+      "index_in_kind": 15,
+      "term": "激活函数",
+      "definition": "为神经元引入非线性的函数（如 ReLU、GELU）；若缺少非线性激活，多层线性变换叠加等价于单层，无法拟合复杂关系，大模型隐藏层常用平滑类激活函数。",
+      "summary": "为神经元引入非线性的函数（如 ReLU、GELU），若缺少非线性激活",
+      "backlinks": [
+        {
+          "section": "10.1",
+          "anchor": "ch10-s01",
+          "label": "10.1 前向传播、激活函数与反向传播"
+        },
+        {
+          "section": "11.1",
+          "anchor": "ch11-s01",
+          "label": "11.1 自注意力原理与单头手算"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c016",
+      "anchor": "term-c016",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 16,
+      "index_in_kind": 16,
+      "term": "嵌入（Embedding）",
+      "definition": "把词、句子或图像映射为高维实数向量，让语义相近的对象在向量空间里距离更近，是语义检索与匹配的基础，文档向量离线存好，查询只算问题向量。",
+      "summary": "把词、句子或图像映射为高维实数向量，让语义相近的对象在向量空间里距离更近",
+      "backlinks": [
+        {
+          "section": "12.1",
+          "anchor": "ch12-s01",
+          "label": "12.1 从分词到词向量：机器怎样表示语言"
+        },
+        {
+          "section": "16.1",
+          "anchor": "ch16-s01",
+          "label": "16.1 RAG 原理、向量语义与文本切分"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c017",
+      "anchor": "term-c017",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 17,
+      "index_in_kind": 17,
+      "term": "预训练 / 微调",
+      "definition": "两阶段训练路径：预训练在海量通用数据上学习基础能力，微调再用较小的领域数据调整参数以适配特定任务，微调重在固化格式风格而非灌输易变事实。",
+      "summary": "两阶段训练路径，预训练在海量通用数据上学习基础能力，微调再用较小的领域数据调整参",
+      "backlinks": [
+        {
+          "section": "3.1",
+          "anchor": "ch03-s01",
+          "label": "3.1 大模型、Token 与训练流程"
+        },
+        {
+          "section": "12.2",
+          "anchor": "ch12-s02",
+          "label": "12.2 预训练模型演进、训练目标与三阶段"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c018",
+      "anchor": "term-c018",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 18,
+      "index_in_kind": 18,
+      "term": "大语言模型（LLM）",
+      "definition": "基于海量文本训练的超大规模概率语言模型，核心任务是预测后续 Token 的概率分布，由此形成对话、推理与代码能力，不自带事实数据库，新信息要靠检索工具补。",
+      "summary": "基于海量文本训练的超大规模概率语言模型，核心任务是预测后续 Token 的概率分",
+      "backlinks": [
+        {
+          "section": "3.1",
+          "anchor": "ch03-s01",
+          "label": "3.1 大模型、Token 与训练流程"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c019",
+      "anchor": "term-c019",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 19,
+      "index_in_kind": 19,
+      "term": "生成式AI",
+      "definition": "学习数据分布并创造新文本、图像、音频或代码的模型类别，输出有概率性，区别于只做分类判断的判别式模型，同一句提示多次调用也可能给出不同答案。",
+      "summary": "学习数据分布并创造新文本、图像、音频或代码的模型类别，输出有概率性",
+      "backlinks": [
+        {
+          "section": "1.3",
+          "anchor": "ch01-s03",
+          "label": "1.3 AI、机器学习与大模型概念关系"
+        },
+        {
+          "section": "14.1",
+          "anchor": "ch14-s01",
+          "label": "14.1 多模态基础：把不同信号放进同一个向量空间"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c020",
+      "anchor": "term-c020",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 20,
+      "index_in_kind": 20,
+      "term": "多模态",
+      "definition": "能同时处理或生成文本、图像、声音、视频等两种及以上信息形态的模型能力，技术关键在于跨模态语义对齐与统一表征，跨模态对齐质量决定下游任务上限。",
+      "summary": "能同时处理或生成文本、图像、声音、视频等两种及以上信息形态的模型能力",
+      "backlinks": [
+        {
+          "section": "14.1",
+          "anchor": "ch14-s01",
+          "label": "14.1 多模态基础：把不同信号放进同一个向量空间"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c021",
+      "anchor": "term-c021",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 21,
+      "index_in_kind": 21,
+      "term": "Token（词元）",
+      "definition": "模型切分与计量文本的基本单位，可能对应一个字、词片段或标点；上下文长度上限与云端接口计费通常按 Token 数计算，同一段中文在不同模型下消耗量可能不同。",
+      "summary": "模型切分与计量文本的基本单位，可能对应一个字、词片段或标点，上下文长度上限与云端",
+      "backlinks": [
+        {
+          "section": "3.1",
+          "anchor": "ch03-s01",
+          "label": "3.1 大模型、Token 与训练流程"
+        },
+        {
+          "section": "12.1",
+          "anchor": "ch12-s01",
+          "label": "12.1 从分词到词向量：机器怎样表示语言"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c022",
+      "anchor": "term-c022",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 22,
+      "index_in_kind": 22,
+      "term": "上下文窗口",
+      "definition": "单次推理中模型能同时看到的 Token 总量上限，包含系统指令、历史对话、检索资料与当前输出，超限的早期内容会被截断，无关内容塞太多既费钱又稀释注意力。",
+      "summary": "单次推理中模型能同时看到的 Token 总量上限，包含系统指令、历史对话、检索资",
+      "backlinks": [
+        {
+          "section": "3.3",
+          "anchor": "ch03-s03",
+          "label": "3.3 上下文窗口、记忆与知识截止"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c023",
+      "anchor": "term-c023",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 23,
+      "index_in_kind": 23,
+      "term": "温度（Temperature）",
+      "definition": "调节采样随机性的超参数：低温让高概率词更突出、输出更稳定保守；高温拉平概率分布、增加多样性但也更容易跑题，抽取与分类求稳时常把它调到接近零。",
+      "summary": "调节采样随机性的超参数，低温让高概率词更突出、输出更稳定保守",
+      "backlinks": [
+        {
+          "section": "2.2",
+          "anchor": "ch02-s02",
+          "label": "2.2 生成流程、注意力与采样随机性"
+        },
+        {
+          "section": "8.1",
+          "anchor": "ch08-s01",
+          "label": "8.1 进阶写法与调用参数"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c024",
+      "anchor": "term-c024",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 24,
+      "index_in_kind": 24,
+      "term": "Top-p / Top-k",
+      "definition": "两种候选词截断采样策略：Top-k 只在概率最高的前 k 个候选词中抽样，Top-p 只保留累计概率达到阈值 p 的最小候选集合，日常只需配合温度微调其中一个即可。",
+      "summary": "两种候选词截断采样策略，Top-k 只在概率最高的前 k 个候选词中抽样",
+      "backlinks": [
+        {
+          "section": "2.2",
+          "anchor": "ch02-s02",
+          "label": "2.2 生成流程、注意力与采样随机性"
+        },
+        {
+          "section": "8.1",
+          "anchor": "ch08-s01",
+          "label": "8.1 进阶写法与调用参数"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c025",
+      "anchor": "term-c025",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 25,
+      "index_in_kind": 25,
+      "term": "幻觉（Hallucination）",
+      "definition": "模型生成流畅自信但与事实不符内容的现象，根因是概率生成而非查库，须靠检索证据与人工核验降低风险，要求给出出处并逐条核对原文能显著降险。",
+      "summary": "模型生成流畅自信但与事实不符内容的现象，根因是概率生成而非查库",
+      "backlinks": [
+        {
+          "section": "1.2",
+          "anchor": "ch01-s02",
+          "label": "1.2 能力边界、认知误区与可靠性自查"
+        },
+        {
+          "section": "2.3",
+          "anchor": "ch02-s03",
+          "label": "2.3 幻觉成因与核验方法"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c026",
+      "anchor": "term-c026",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 26,
+      "index_in_kind": 26,
+      "term": "对齐",
+      "definition": "让模型行为目标与输出倾向符合人类意图和伦理规范的过程，主要靠指令微调、偏好优化与规则约束实现，过度对齐则可能让模型乱拒答正常问题。",
+      "summary": "让模型行为目标与输出倾向符合人类意图和伦理规范的过程，主要靠指令微调、偏好优化与",
+      "backlinks": [
+        {
+          "section": "3.1",
+          "anchor": "ch03-s01",
+          "label": "3.1 大模型、Token 与训练流程"
+        },
+        {
+          "section": "21.1",
+          "anchor": "ch21-s01",
+          "label": "21.1 偏好数据、奖励模型与 RLHF 流水线"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c027",
+      "anchor": "term-c027",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 27,
+      "index_in_kind": 27,
+      "term": "涌现",
+      "definition": "模型规模或训练量跨过一定水平后突然出现的新能力，这类能力能否提前准确预测仍有争议，部分突变也可能是评分及格线造成的假象。",
+      "summary": "模型规模或训练量跨过一定水平后突然出现的新能力，这类能力能否提前准确预测仍有争议",
+      "backlinks": [
+        {
+          "section": "12.2",
+          "anchor": "ch12-s02",
+          "label": "12.2 预训练模型演进、训练目标与三阶段"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c028",
+      "anchor": "term-c028",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 28,
+      "index_in_kind": 28,
+      "term": "规模定律（Scaling Law）",
+      "definition": "模型测试损失随参数量、数据量与计算量增加呈平滑幂律下降的经验关系，用于指导训练预算分配，它衡量平均损失而非具体任务分数翻倍。",
+      "summary": "模型测试损失随参数量、数据量与计算量增加呈平滑幂律下降的经验关系",
+      "backlinks": [
+        {
+          "section": "11.4",
+          "anchor": "ch11-s04",
+          "label": "11.4 规模化红利、成本与降本路线"
+        },
+        {
+          "section": "12.2",
+          "anchor": "ch12-s02",
+          "label": "12.2 预训练模型演进、训练目标与三阶段"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c029",
+      "anchor": "term-c029",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 29,
+      "index_in_kind": 29,
+      "term": "混合专家（MoE）",
+      "definition": "把前馈网络拆成多个专家子网络、每次由门控只激活少数专家的稀疏架构，以较低计算量换取更大参数容量，推理时显存仍须装下全部专家权重。",
+      "summary": "把前馈网络拆成多个专家子网络、每次由门控只激活少数专家的稀疏架构",
+      "backlinks": [
+        {
+          "section": "3.1",
+          "anchor": "ch03-s01",
+          "label": "3.1 大模型、Token 与训练流程"
+        },
+        {
+          "section": "22.2",
+          "anchor": "ch22-s02",
+          "label": "22.2 量化原理、显存估算与硬件选型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c030",
+      "anchor": "term-c030",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 30,
+      "index_in_kind": 30,
+      "term": "长上下文",
+      "definition": "模型处理超长输入序列的能力；窗口变大不等于有效记忆增强，中段召回下降与注意力开销上升仍需实测，先用检索筛出关键段落往往比硬塞全文更稳。",
+      "summary": "模型处理超长输入序列的能力，窗口变大不等于有效记忆增强，中段召回下降与注意力开销",
+      "backlinks": [
+        {
+          "section": "3.3",
+          "anchor": "ch03-s03",
+          "label": "3.3 上下文窗口、记忆与知识截止"
+        },
+        {
+          "section": "11.3",
+          "anchor": "ch11-s03",
+          "label": "11.3 位置编码、自回归生成与 KV 缓存"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c031",
+      "anchor": "term-c031",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 31,
+      "index_in_kind": 31,
+      "term": "推理时计算（Test-time Compute，亦称测试时计算）",
+      "definition": "在生成答案阶段投入更多计算（如延长推理链、多次采样或搜索验证）以换取复杂推理准确率提升的技术路线，代价是响应变慢且输出消耗成倍增长。",
+      "summary": "在生成答案阶段投入更多计算（如延长推理链、多次采样或搜索验证）以换取复杂推理准确",
+      "backlinks": [
+        {
+          "section": "6.1",
+          "anchor": "ch06-s01",
+          "label": "6.1 任务需求与同门模型档位"
+        },
+        {
+          "section": "30.2",
+          "anchor": "ch30-s02",
+          "label": "30.2 通往 AGI 的路线：规模、架构、推理时计算与世界模型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c032",
+      "anchor": "term-c032",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 32,
+      "index_in_kind": 32,
+      "term": "蒸馏",
+      "definition": "用大模型（教师）的输出或概率分布指导训练小模型（学生），把部分能力迁移到更轻量模型中以降低部署和推理成本，学生模型容量变小，极难题上仍可能弱于教师。",
+      "summary": "用大模型（教师）的输出或概率分布指导训练小模型（学生），把部分能力迁移到更轻量模",
+      "backlinks": [
+        {
+          "section": "3.2",
+          "anchor": "ch03-s02",
+          "label": "3.2 模型规格、量化与命名解读"
+        },
+        {
+          "section": "20.3",
+          "anchor": "ch20-s03",
+          "label": "20.3 QLoRA 实战与成本核算"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c033",
+      "anchor": "term-c033",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 33,
+      "index_in_kind": 33,
+      "term": "量化",
+      "definition": "把模型权重或激活从高精度压缩为低精度数值表示的技术，减少显存与带宽占用，过度压缩会损精度，常压到八位或四位精度以塞进消费级显卡。",
+      "summary": "把模型权重或激活从高精度压缩为低精度数值表示的技术，减少显存与带宽占用",
+      "backlinks": [
+        {
+          "section": "3.2",
+          "anchor": "ch03-s02",
+          "label": "3.2 模型规格、量化与命名解读"
+        },
+        {
+          "section": "22.2",
+          "anchor": "ch22-s02",
+          "label": "22.2 量化原理、显存估算与硬件选型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c034",
+      "anchor": "term-c034",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 34,
+      "index_in_kind": 34,
+      "term": "开源 / 开放权重",
+      "definition": "开源公开代码、训练方法与开放许可，开放权重只公开训练好的权重文件，两者在可复现与修改自由度上差别明显，商用与再分发前仍须核对具体许可证。",
+      "summary": "开源公开代码、训练方法与开放许可，开放权重只公开训练好的权重文件",
+      "backlinks": [
+        {
+          "section": "29.2",
+          "anchor": "ch29-s02",
+          "label": "29.2 商业模式、算力成本与开源许可"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c035",
+      "anchor": "term-c035",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 35,
+      "index_in_kind": 35,
+      "term": "Transformer",
+      "definition": "以自注意力为核心的神经网络架构，可并行建模序列中任意位置的依赖关系，是现代语言与多模态模型的主干，训练可整段并行，比早期循环网络更易扩展。",
+      "summary": "以自注意力为核心的神经网络架构，可并行建模序列中任意位置的依赖关系",
+      "backlinks": [
+        {
+          "section": "11.2",
+          "anchor": "ch11-s02",
+          "label": "11.2 多头注意力与一层 Transformer 的结构"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c036",
+      "anchor": "term-c036",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 36,
+      "index_in_kind": 36,
+      "term": "自注意力机制",
+      "definition": "计算序列中每个位置与其他位置的相关性权重并据此加权汇聚信息，让模型一步直达远距离上下文依赖，计算量随序列长度平方增长所以长文更贵。",
+      "summary": "计算序列中每个位置与其他位置的相关性权重并据此加权汇聚信息，让模型一步直达远距离",
+      "backlinks": [
+        {
+          "section": "11.1",
+          "anchor": "ch11-s01",
+          "label": "11.1 自注意力原理与单头手算"
+        },
+        {
+          "section": "11.3",
+          "anchor": "ch11-s03",
+          "label": "11.3 位置编码、自回归生成与 KV 缓存"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c037",
+      "anchor": "term-c037",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 37,
+      "index_in_kind": 37,
+      "term": "Q / K / V",
+      "definition": "注意力计算的三类投影向量：查询（Query）表示要找什么，键（Key）表示自身索引特征，值（Value）表示最终被汇聚的信息，由输入向量乘三组权重矩阵投影而来。",
+      "summary": "注意力计算的三类投影向量，查询表示要找什么，键表示自身索引特征",
+      "backlinks": [
+        {
+          "section": "11.1",
+          "anchor": "ch11-s01",
+          "label": "11.1 自注意力原理与单头手算"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c038",
+      "anchor": "term-c038",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 38,
+      "index_in_kind": 38,
+      "term": "多头注意力",
+      "definition": "并行使用多组独立的 Q、K、V 投影注意力头，让模型在不同表示子空间同时关注语法、指代或语义等不同关系，最后拼接融合，各头在训练中分工学习不同语言模式。",
+      "summary": "并行使用多组独立的 Q、K、V 投影注意力头，让模型在不同表示子空间同时关注语法",
+      "backlinks": [
+        {
+          "section": "11.2",
+          "anchor": "ch11-s02",
+          "label": "11.2 多头注意力与一层 Transformer 的结构"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c039",
+      "anchor": "term-c039",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 39,
+      "index_in_kind": 39,
+      "term": "位置编码",
+      "definition": "为并行注意力注入顺序信息的方法，绝对位置编码加位置向量，相对位置编码建模词间距离，当前主流RoPE用旋转角编码相对距离。",
+      "summary": "为并行注意力注入顺序信息的方法，绝对位置编码加位置向量，相对位置编码建模词间距离",
+      "backlinks": [
+        {
+          "section": "11.3",
+          "anchor": "ch11-s03",
+          "label": "11.3 位置编码、自回归生成与 KV 缓存"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c040",
+      "anchor": "term-c040",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 40,
+      "index_in_kind": 40,
+      "term": "残差连接",
+      "definition": "把子层输入直接跨层加到输出上的捷径结构，缓解深层网络梯度消失，让上百层堆叠更易训练，让梯度沿捷径回传从而稳住深层训练。",
+      "summary": "把子层输入直接跨层加到输出上的捷径结构，缓解深层网络梯度消失",
+      "backlinks": [
+        {
+          "section": "11.2",
+          "anchor": "ch11-s02",
+          "label": "11.2 多头注意力与一层 Transformer 的结构"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c041",
+      "anchor": "term-c041",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 41,
+      "index_in_kind": 41,
+      "term": "层归一化（LayerNorm）",
+      "definition": "对同一层内神经元的激活值做均值为零、方差为一的标准化处理，稳定深层网络训练时的数值分布和梯度尺度，稳定每层数值尺度以减少梯度震荡。",
+      "summary": "对同一层内神经元的激活值做均值为零、方差为一的标准化处理，稳定深层网络训练时的数",
+      "backlinks": [
+        {
+          "section": "11.2",
+          "anchor": "ch11-s02",
+          "label": "11.2 多头注意力与一层 Transformer 的结构"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c042",
+      "anchor": "term-c042",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 42,
+      "index_in_kind": 42,
+      "term": "前馈网络（FFN）",
+      "definition": "Transformer 每层中紧跟注意力的全连接子网络，对每个 Token 位置独立做非线性变换，承担大量特征加工与知识存储功能，它占每层参数大头，常被认为存储事实联想。",
+      "summary": "Transformer 每层中紧跟注意力的全连接子网络，对每个 Token 位置",
+      "backlinks": [
+        {
+          "section": "11.2",
+          "anchor": "ch11-s02",
+          "label": "11.2 多头注意力与一层 Transformer 的结构"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c043",
+      "anchor": "term-c043",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 43,
+      "index_in_kind": 43,
+      "term": "编码器 / 解码器",
+      "definition": "编码器把输入编码为上下文表示，解码器逐步生成目标序列；前者擅长理解分类，后者擅长生成，向量检索多用编码器，对话生成多用解码器。",
+      "summary": "编码器把输入编码为上下文表示，解码器逐步生成目标序列，前者擅长理解分类",
+      "backlinks": [
+        {
+          "section": "11.2",
+          "anchor": "ch11-s02",
+          "label": "11.2 多头注意力与一层 Transformer 的结构"
+        },
+        {
+          "section": "12.2",
+          "anchor": "ch12-s02",
+          "label": "12.2 预训练模型演进、训练目标与三阶段"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c044",
+      "anchor": "term-c044",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 44,
+      "index_in_kind": 44,
+      "term": "自回归",
+      "definition": "按既定顺序逐个生成 Token 的机制，每一步都以当前位置之前的所有 Token 为条件预测下一个词的概率分布，决定输出只能逐词串行生成无法一步并行。",
+      "summary": "按既定顺序逐个生成 Token 的机制，每一步都以当前位置之前的所有 Token",
+      "backlinks": [
+        {
+          "section": "2.2",
+          "anchor": "ch02-s02",
+          "label": "2.2 生成流程、注意力与采样随机性"
+        },
+        {
+          "section": "11.3",
+          "anchor": "ch11-s03",
+          "label": "11.3 位置编码、自回归生成与 KV 缓存"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c045",
+      "anchor": "term-c045",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 45,
+      "index_in_kind": 45,
+      "term": "KV缓存（KV Cache）",
+      "definition": "缓存历史 Token 在注意力层已算好的键与值矩阵，避免每生成一个新词都重算前文注意力，用显存空间换取解码速度，长对话与高并发时这部分显存增长很快。",
+      "summary": "缓存历史 Token 在注意力层已算好的键与值矩阵，避免每生成一个新词都重算前文",
+      "backlinks": [
+        {
+          "section": "11.3",
+          "anchor": "ch11-s03",
+          "label": "11.3 位置编码、自回归生成与 KV 缓存"
+        },
+        {
+          "section": "6.4",
+          "anchor": "ch06-s04",
+          "label": "6.4 成本核算与预算口径"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c046",
+      "anchor": "term-c046",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 46,
+      "index_in_kind": 46,
+      "term": "词向量（Word2Vec）",
+      "definition": "经典分布式词表征方法，靠上下文预测把词映射为稠密向量，捕捉词义与语法相似关系，后被随语境变化的上下文嵌入所取代。",
+      "summary": "经典分布式词表征方法，靠上下文预测把词映射为稠密向量，捕捉词义与语法相似关系",
+      "backlinks": [
+        {
+          "section": "12.1",
+          "anchor": "ch12-s01",
+          "label": "12.1 从分词到词向量：机器怎样表示语言"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c047",
+      "anchor": "term-c047",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 47,
+      "index_in_kind": 47,
+      "term": "分词 / 分词器（Tokenizer）",
+      "definition": "把原始文本切分为模型词表内的 Token 并映射为整数编号的算法与工具，子词切分兼顾词表大小与未登录新词处理能力，生僻字与特殊代码符号常被拆得很碎。",
+      "summary": "把原始文本切分为模型词表内的 Token 并映射为整数编号的算法与工具",
+      "backlinks": [
+        {
+          "section": "3.1",
+          "anchor": "ch03-s01",
+          "label": "3.1 大模型、Token 与训练流程"
+        },
+        {
+          "section": "12.1",
+          "anchor": "ch12-s01",
+          "label": "12.1 从分词到词向量：机器怎样表示语言"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c048",
+      "anchor": "term-c048",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 48,
+      "index_in_kind": 48,
+      "term": "RNN / LSTM",
+      "definition": "按时间步循环处理序列的结构，LSTM 用输入、遗忘与输出门缓解长程遗忘；因难以并行且长序列记忆有限，主干地位已被替代，必须逐时间步串行计算所以难并行训练。",
+      "summary": "按时间步循环处理序列的结构，LSTM 用输入、遗忘与输出门缓解长程遗忘",
+      "backlinks": [
+        {
+          "section": "11.1",
+          "anchor": "ch11-s01",
+          "label": "11.1 自注意力原理与单头手算"
+        },
+        {
+          "section": "12.2",
+          "anchor": "ch12-s02",
+          "label": "12.2 预训练模型演进、训练目标与三阶段"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c049",
+      "anchor": "term-c049",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 49,
+      "index_in_kind": 49,
+      "term": "BERT / GPT / T5",
+      "definition": "三种预训练范式代表：BERT 双向编码适合理解分类，GPT 单向自回归适合文本生成，T5 用编码器—解码器把任务统一为文本转换，理解任务与生成任务由此分途演进。",
+      "summary": "三种预训练范式代表，BERT 双向编码适合理解分类，GPT 单向自回归适合文本生",
+      "backlinks": [
+        {
+          "section": "12.2",
+          "anchor": "ch12-s02",
+          "label": "12.2 预训练模型演进、训练目标与三阶段"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c050",
+      "anchor": "term-c050",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 50,
+      "index_in_kind": 50,
+      "term": "卷积神经网络（CNN）",
+      "definition": "用局部卷积核滑动并共享权重来提取图像特征的神经网络，参数利用效率高，长期主导视觉识别、检测与分割任务，浅层抓边缘纹理，深层拼成物体部件。",
+      "summary": "用局部卷积核滑动并共享权重来提取图像特征的神经网络，参数利用效率高",
+      "backlinks": [
+        {
+          "section": "13.1",
+          "anchor": "ch13-s01",
+          "label": "13.1 卷积网络、经典架构与 ViT 原理"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c051",
+      "anchor": "term-c051",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 51,
+      "index_in_kind": 51,
+      "term": "池化",
+      "definition": "在局部窗口内取最大值或平均值的下采样操作，用来压缩特征图尺寸、减少后续计算量，并带来一定的位置平移容忍度，部分现代网络改用步长卷积替代它。",
+      "summary": "在局部窗口内取最大值或平均值的下采样操作，用来压缩特征图尺寸、减少后续计算量",
+      "backlinks": [
+        {
+          "section": "13.1",
+          "anchor": "ch13-s01",
+          "label": "13.1 卷积网络、经典架构与 ViT 原理"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c052",
+      "anchor": "term-c052",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 52,
+      "index_in_kind": 52,
+      "term": "ViT（视觉Transformer）",
+      "definition": "把图像切分成固定大小的图块序列并当作 Token 输入标准 Transformer 的视觉模型，发挥全局注意力优势通常依赖大规模预训练，图块切得越小细节越多但序列开销也越大。",
+      "summary": "把图像切分成固定大小的图块序列并当作 Token 输入标准 Transforme",
+      "backlinks": [
+        {
+          "section": "13.1",
+          "anchor": "ch13-s01",
+          "label": "13.1 卷积网络、经典架构与 ViT 原理"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c053",
+      "anchor": "term-c053",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 53,
+      "index_in_kind": 53,
+      "term": "目标检测 / 图像分割",
+      "definition": "两类视觉任务：目标检测用方框标出物体位置与类别，图像分割精细到像素级划分物体区域，实例分割进一步区分同类不同个体。",
+      "summary": "两类视觉任务，目标检测用方框标出物体位置与类别，图像分割精细到像素级划分物体区域",
+      "backlinks": [
+        {
+          "section": "13.3",
+          "anchor": "ch13-s03",
+          "label": "13.3 视觉任务拓展：检测、分割、视频与三维"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c054",
+      "anchor": "term-c054",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 54,
+      "index_in_kind": 54,
+      "term": "扩散模型",
+      "definition": "通过逐步加噪再学习逆向去噪来生成图像等内容的模型，画质与多样性兼顾，是主流生成架构，需多步迭代去噪所以推理常配合加速算法。",
+      "summary": "通过逐步加噪再学习逆向去噪来生成图像等内容的模型，画质与多样性兼顾",
+      "backlinks": [
+        {
+          "section": "14.2",
+          "anchor": "ch14-s02",
+          "label": "14.2 图像理解与文生图：架构机制与动手实操"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c055",
+      "anchor": "term-c055",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 55,
+      "index_in_kind": 55,
+      "term": "CLIP",
+      "definition": "用对比学习把图像和文本映射到同一向量空间的模型，广泛用于图文互搜、零样本分类与文生图引导，靠拉近匹配图文与推远错配图文训练而成。",
+      "summary": "用对比学习把图像和文本映射到同一向量空间的模型，广泛用于图文互搜、零样本分类与文",
+      "backlinks": [
+        {
+          "section": "14.1",
+          "anchor": "ch14-s01",
+          "label": "14.1 多模态基础：把不同信号放进同一个向量空间"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c056",
+      "anchor": "term-c056",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 56,
+      "index_in_kind": 56,
+      "term": "Softmax",
+      "definition": "把一组任意实数分数转换为总和等于 1 的非负概率分布的函数，温度或缩放因子越大分布越平缓，越小越尖锐，训练时配合交叉熵计算数值更稳定。",
+      "summary": "把一组任意实数分数转换为总和等于 1 的非负概率分布的函数，温度或缩放因子越大分",
+      "backlinks": [
+        {
+          "section": "10.1",
+          "anchor": "ch10-s01",
+          "label": "10.1 前向传播、激活函数与反向传播"
+        },
+        {
+          "section": "11.1",
+          "anchor": "ch11-s01",
+          "label": "11.1 自注意力原理与单头手算"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c057",
+      "anchor": "term-c057",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 57,
+      "index_in_kind": 57,
+      "term": "困惑度（Perplexity，PPL）",
+      "definition": "衡量模型对测试文本预测不确定性的指标，数值越低说明给真实文本的概率越高，但不等于事实正确，只在同词表同测试集条件下才可比。",
+      "summary": "衡量模型对测试文本预测不确定性的指标，数值越低说明给真实文本的概率越高",
+      "backlinks": [
+        {
+          "section": "10.1",
+          "anchor": "ch10-s01",
+          "label": "10.1 前向传播、激活函数与反向传播"
+        },
+        {
+          "section": "12.3",
+          "anchor": "ch12-s03",
+          "label": "12.3 NLP 任务实战与模型评价"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c058",
+      "anchor": "term-c058",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 58,
+      "index_in_kind": 58,
+      "term": "交叉熵（Cross-Entropy）",
+      "definition": "衡量两个概率分布差异的损失函数，语言模型训练通常最小化真实 Token 概率的负对数，从数学上等价于交叉熵损失，模型越自信地预测错标签所受惩罚越大。",
+      "summary": "衡量两个概率分布差异的损失函数，语言模型训练通常最小化真实 Token 概率的负",
+      "backlinks": [
+        {
+          "section": "10.1",
+          "anchor": "ch10-s01",
+          "label": "10.1 前向传播、激活函数与反向传播"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c059",
+      "anchor": "term-c059",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 59,
+      "index_in_kind": 59,
+      "term": "预填充与解码（Prefill / Decode）",
+      "definition": "大模型推理的两个阶段：预填充并行处理全部输入并生成 KV 缓存，吃算力；解码逐个生成新 Token，常受显存带宽限制，前缀缓存可跳过重复预填充以省算力。",
+      "summary": "大模型推理的两个阶段，预填充并行处理全部输入并生成 KV 缓存",
+      "backlinks": [
+        {
+          "section": "11.3",
+          "anchor": "ch11-s03",
+          "label": "11.3 位置编码、自回归生成与 KV 缓存"
+        },
+        {
+          "section": "23.1",
+          "anchor": "ch23-s01",
+          "label": "23.1 性能指标与压测口径"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c060",
+      "anchor": "term-c060",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 60,
+      "index_in_kind": 60,
+      "term": "GQA / MQA / MLA",
+      "definition": "三种降低 KV 缓存压力的注意力变体：GQA 让查询头分组共享键值，MQA 全部共享一组键值，MLA 将键值压缩到低维潜在表示，都能省显存让单卡承载更多并发会话。",
+      "summary": "三种降低 KV 缓存压力的注意力变体，GQA 让查询头分组共享键值",
+      "backlinks": [
+        {
+          "section": "11.3",
+          "anchor": "ch11-s03",
+          "label": "11.3 位置编码、自回归生成与 KV 缓存"
+        },
+        {
+          "section": "22.2",
+          "anchor": "ch22-s02",
+          "label": "22.2 量化原理、显存估算与硬件选型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c061",
+      "anchor": "term-c061",
+      "kind": "category",
+      "category": "基础与模型",
+      "category_heading": "一、基础与模型",
+      "category_code": "c1",
+      "index_in_category": 61,
+      "index_in_kind": 61,
+      "term": "生成对抗网络（GAN）",
+      "definition": "由生成器造假与判别器辨真伪相互博弈训练的模型，画质锐利但训练易不稳，现与扩散模型在不同场景并存，双方训练失衡时容易出现模式坍塌。",
+      "summary": "由生成器造假与判别器辨真伪相互博弈训练的模型，画质锐利但训练易不稳",
+      "backlinks": [
+        {
+          "section": "14.2",
+          "anchor": "ch14-s02",
+          "label": "14.2 图像理解与文生图：架构机制与动手实操"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c062",
+      "anchor": "term-c062",
+      "kind": "category",
+      "category": "提示词与使用",
+      "category_heading": "二、提示词与使用",
+      "category_code": "c2",
+      "index_in_category": 1,
+      "index_in_kind": 62,
+      "term": "提示词（Prompt）",
+      "definition": "传给模型的指令、背景资料与示例文本，是引导模型输出的直接输入；讲清目标、约束和格式比花哨措辞可靠，写清验收标准通常比堆叠头衔更有效。",
+      "summary": "传给模型的指令、背景资料与示例文本，是引导模型输出的直接输入",
+      "backlinks": [
+        {
+          "section": "7.1",
+          "anchor": "ch07-s01",
+          "label": "7.1 提示词基础、角色与质量核验"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c063",
+      "anchor": "term-c063",
+      "kind": "category",
+      "category": "提示词与使用",
+      "category_heading": "二、提示词与使用",
+      "category_code": "c2",
+      "index_in_category": 2,
+      "index_in_kind": 63,
+      "term": "系统提示词",
+      "definition": "在对话层级中优先于用户输入设定助手身份、行为边界与安全规则的底层指令，但仍可能被注入话术绕过，涉及权限隔离仍须靠程序硬约束兜底。",
+      "summary": "在对话层级中优先于用户输入设定助手身份、行为边界与安全规则的底层指令",
+      "backlinks": [
+        {
+          "section": "7.1",
+          "anchor": "ch07-s01",
+          "label": "7.1 提示词基础、角色与质量核验"
+        },
+        {
+          "section": "26.2",
+          "anchor": "ch26-s02",
+          "label": "26.2 纵深防护体系与红队测试"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c064",
+      "anchor": "term-c064",
+      "kind": "category",
+      "category": "提示词与使用",
+      "category_heading": "二、提示词与使用",
+      "category_code": "c2",
+      "index_in_category": 3,
+      "index_in_kind": 64,
+      "term": "少样本提示（Few-shot）",
+      "definition": "在提示词中给出少量输入—输出示例，让模型靠上下文学习模仿格式与标准；示例代表性比数量更关键，示例格式一致并覆盖边界情况最关键。",
+      "summary": "在提示词中给出少量输入—输出示例，让模型靠上下文学习模仿格式与标准",
+      "backlinks": [
+        {
+          "section": "7.1",
+          "anchor": "ch07-s01",
+          "label": "7.1 提示词基础、角色与质量核验"
+        },
+        {
+          "section": "8.1",
+          "anchor": "ch08-s01",
+          "label": "8.1 进阶写法与调用参数"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c065",
+      "anchor": "term-c065",
+      "kind": "category",
+      "category": "提示词与使用",
+      "category_heading": "二、提示词与使用",
+      "category_code": "c2",
+      "index_in_category": 4,
+      "index_in_kind": 65,
+      "term": "思维链（Chain-of-Thought，CoT）",
+      "definition": "引导模型先写分步中间推理再给结论的方法，对数学与逻辑任务有效，但写出来的推理过程本身也可能含错，简单事实问答不必强行拉长推理链。",
+      "summary": "引导模型先写分步中间推理再给结论的方法，对数学与逻辑任务有效",
+      "backlinks": [
+        {
+          "section": "8.1",
+          "anchor": "ch08-s01",
+          "label": "8.1 进阶写法与调用参数"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c066",
+      "anchor": "term-c066",
+      "kind": "category",
+      "category": "提示词与使用",
+      "category_heading": "二、提示词与使用",
+      "category_code": "c2",
+      "index_in_category": 5,
+      "index_in_kind": 66,
+      "term": "自洽性（Self-Consistency）",
+      "definition": "让模型对同一问题独立采样多条推理路径，再对最终答案投票或汇总以提升正确率的方法，代价是推理调用量成倍增加，适合有唯一标准答案的数学逻辑题。",
+      "summary": "让模型对同一问题独立采样多条推理路径，再对最终答案投票或汇总以提升正确率的方法",
+      "backlinks": [
+        {
+          "section": "8.1",
+          "anchor": "ch08-s01",
+          "label": "8.1 进阶写法与调用参数"
+        },
+        {
+          "section": "8.4",
+          "anchor": "ch08-s04",
+          "label": "8.4 测试集、复现与版本管理"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c067",
+      "anchor": "term-c067",
+      "kind": "category",
+      "category": "提示词与使用",
+      "category_heading": "二、提示词与使用",
+      "category_code": "c2",
+      "index_in_category": 6,
+      "index_in_kind": 67,
+      "term": "ReAct",
+      "definition": "让模型交替输出推理思考与工具调用行动、把外部返回结果作为观察反馈的循环范式，是早期智能体的核心框架，循环步数需设上限以防任务跑偏或超支。",
+      "summary": "让模型交替输出推理思考与工具调用行动、把外部返回结果作为观察反馈的循环范式",
+      "backlinks": [
+        {
+          "section": "18.2",
+          "anchor": "ch18-s02",
+          "label": "18.2 规划模式、ReAct 循环与 Function Calling"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c068",
+      "anchor": "term-c068",
+      "kind": "category",
+      "category": "提示词与使用",
+      "category_heading": "二、提示词与使用",
+      "category_code": "c2",
+      "index_in_category": 7,
+      "index_in_kind": 68,
+      "term": "提示词模板",
+      "definition": "把固定指令框架与可替换变量槽位（如文档内容、目标受众、输出格式）分离封装的文本模板，方便复用、测试与版本管理，填入用户输入前要做好转义与长度检查。",
+      "summary": "把固定指令框架与可替换变量槽位（如文档内容、目标受众、输出格式）分离封装的文本模",
+      "backlinks": [
+        {
+          "section": "7.2",
+          "anchor": "ch07-s02",
+          "label": "7.2 提示词构建示例与实用写法"
+        },
+        {
+          "section": "9.2",
+          "anchor": "ch09-s02",
+          "label": "9.2 事实区分、模板示例与个人模板库建设"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c069",
+      "anchor": "term-c069",
+      "kind": "category",
+      "category": "提示词与使用",
+      "category_heading": "二、提示词与使用",
+      "category_code": "c2",
+      "index_in_category": 8,
+      "index_in_kind": 69,
+      "term": "结构化输出与格式约束",
+      "definition": "要求模型严格按指定字段、类型或 JSON Schema 输出，并在程序端做格式校验与失败重试，防止下游代码因格式漂移而崩溃，优先用原生结构化输出参数约束字段。",
+      "summary": "要求模型严格按指定字段、类型或 JSON Schema 输出",
+      "backlinks": [
+        {
+          "section": "8.3",
+          "anchor": "ch08-s03",
+          "label": "8.3 结构化输出与 JSON Schema"
+        },
+        {
+          "section": "15.4",
+          "anchor": "ch15-s04",
+          "label": "15.4 生产可靠性：超时、重试、限流与结构化兜底"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c070",
+      "anchor": "term-c070",
+      "kind": "category",
+      "category": "提示词与使用",
+      "category_heading": "二、提示词与使用",
+      "category_code": "c2",
+      "index_in_category": 9,
+      "index_in_kind": 70,
+      "term": "频率惩罚 / 存在惩罚",
+      "definition": "抑制重复措辞的采样参数：频率惩罚按词已出现次数递减其概率，存在惩罚只要词出现过一次就施加固定分值惩罚，设得过高会让模型刻意换用生僻词。",
+      "summary": "抑制重复措辞的采样参数，频率惩罚按词已出现次数递减其概率，存在惩罚只要词出现过一",
+      "backlinks": [
+        {
+          "section": "8.1",
+          "anchor": "ch08-s01",
+          "label": "8.1 进阶写法与调用参数"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c071",
+      "anchor": "term-c071",
+      "kind": "category",
+      "category": "提示词与使用",
+      "category_heading": "二、提示词与使用",
+      "category_code": "c2",
+      "index_in_category": 10,
+      "index_in_kind": 71,
+      "term": "最大输出长度（max_tokens）",
+      "definition": "限制单次请求最多生成 Token 数量的参数，达到上限会被强制截断导致代码或 JSON 残缺，工程上必须检查结束原因并续写，预留额度须算上模型内部思考消耗部分。",
+      "summary": "限制单次请求最多生成 Token 数量的参数，达到上限会被强制截断导致代码或 J",
+      "backlinks": [
+        {
+          "section": "8.1",
+          "anchor": "ch08-s01",
+          "label": "8.1 进阶写法与调用参数"
+        },
+        {
+          "section": "15.1",
+          "anchor": "ch15-s01",
+          "label": "15.1 API 请求原理、密钥与响应结构"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c072",
+      "anchor": "term-c072",
+      "kind": "category",
+      "category": "提示词与使用",
+      "category_heading": "二、提示词与使用",
+      "category_code": "c2",
+      "index_in_category": 11,
+      "index_in_kind": 72,
+      "term": "提示词缓存（缓存命中）",
+      "definition": "服务端复用请求前缀已计算状态以降本提速的机制，固定指令放开头、变动内容放末尾更易触发复用，各平台有最低缓存长度与有效期规则。",
+      "summary": "服务端复用请求前缀已计算状态以降本提速的机制，固定指令放开头、变动内容放末尾更易",
+      "backlinks": [
+        {
+          "section": "6.4",
+          "anchor": "ch06-s04",
+          "label": "6.4 成本核算与预算口径"
+        },
+        {
+          "section": "11.3",
+          "anchor": "ch11-s03",
+          "label": "11.3 位置编码、自回归生成与 KV 缓存"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c073",
+      "anchor": "term-c073",
+      "kind": "category",
+      "category": "提示词与使用",
+      "category_heading": "二、提示词与使用",
+      "category_code": "c2",
+      "index_in_category": 12,
+      "index_in_kind": 73,
+      "term": "思考强度（Reasoning Effort）",
+      "definition": "控制模型回答前投入内部推理计算预算的档位设置，档位越高通常思考更充分但更慢、消耗 Token 更多，简单任务不必拉满，简单任务用低档即可省下不少延迟费用。",
+      "summary": "控制模型回答前投入内部推理计算预算的档位设置，档位越高通常思考更充分但更慢、消耗",
+      "backlinks": [
+        {
+          "section": "8.1",
+          "anchor": "ch08-s01",
+          "label": "8.1 进阶写法与调用参数"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c074",
+      "anchor": "term-c074",
+      "kind": "category",
+      "category": "提示词与使用",
+      "category_heading": "二、提示词与使用",
+      "category_code": "c2",
+      "index_in_category": 13,
+      "index_in_kind": 74,
+      "term": "追问 / 迭代",
+      "definition": "把首轮输出当草稿，通过补充约束、指出具体错误和索要反例多轮打磨的用法，明确改哪点比笼统要求有效，每次聚焦改一两处比全盘重写更易收敛。",
+      "summary": "把首轮输出当草稿，通过补充约束、指出具体错误和索要反例多轮打磨的用法",
+      "backlinks": [
+        {
+          "section": "7.3",
+          "anchor": "ch07-s03",
+          "label": "7.3 多轮追问与模糊要求细化"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c075",
+      "anchor": "term-c075",
+      "kind": "category",
+      "category": "提示词与使用",
+      "category_heading": "二、提示词与使用",
+      "category_code": "c2",
+      "index_in_category": 14,
+      "index_in_kind": 75,
+      "term": "思维树（Tree of Thoughts，ToT）",
+      "definition": "把复杂问题展开为多条中间思考分支，配合搜索与评分机制进行扩展、剪枝和回溯探索的推理框架，适合组合搜索类难题，实测推理成本通常是单链的数倍。",
+      "summary": "把复杂问题展开为多条中间思考分支，配合搜索与评分机制进行扩展、剪枝和回溯探索的推",
+      "backlinks": [
+        {
+          "section": "18.2",
+          "anchor": "ch18-s02",
+          "label": "18.2 规划模式、ReAct 循环与 Function Calling"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c076",
+      "anchor": "term-c076",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 1,
+      "index_in_kind": 76,
+      "term": "API（应用程序接口）",
+      "definition": "程序之间按约定参数和返回格式调用功能或数据的通道，在 AI 场景主要指通过 HTTP 接口把模型推理能力接入自有软件，接入前还要看限流额度与数据保留政策。",
+      "summary": "程序之间按约定参数和返回格式调用功能或数据的通道，在 AI 场景主要指通过 HT",
+      "backlinks": [
+        {
+          "section": "15.1",
+          "anchor": "ch15-s01",
+          "label": "15.1 API 请求原理、密钥与响应结构"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c077",
+      "anchor": "term-c077",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 2,
+      "index_in_kind": 77,
+      "term": "API密钥（API Key）",
+      "definition": "调用云端服务时关联身份与计费的密钥凭证，只能存放在服务端环境变量或密钥管理器中，严禁写进前端代码，一旦泄露须立刻在平台吊销并更换新密钥。",
+      "summary": "调用云端服务时关联身份与计费的密钥凭证，只能存放在服务端环境变量或密钥管理器中",
+      "backlinks": [
+        {
+          "section": "15.1",
+          "anchor": "ch15-s01",
+          "label": "15.1 API 请求原理、密钥与响应结构"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c078",
+      "anchor": "term-c078",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 3,
+      "index_in_kind": 78,
+      "term": "请求 / 响应",
+      "definition": "客户端发送输入参数与服务器返回状态码和结果的一次交互单元，无状态接口需每次重传对话历史，长历史重传意味着输入费用随轮次增长。",
+      "summary": "客户端发送输入参数与服务器返回状态码和结果的一次交互单元，无状态接口需每次重传对",
+      "backlinks": [
+        {
+          "section": "15.1",
+          "anchor": "ch15-s01",
+          "label": "15.1 API 请求原理、密钥与响应结构"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c079",
+      "anchor": "term-c079",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 4,
+      "index_in_kind": 79,
+      "term": "JSON",
+      "definition": "由键值对象和有序数组组成的轻量级文本数据交换格式，人机都易读写，是大模型接口传参与结构化输出的通用格式，不支持注释与尾逗号，手写时易踩解析坑。",
+      "summary": "由键值对象和有序数组组成的轻量级文本数据交换格式，人机都易读写",
+      "backlinks": [
+        {
+          "section": "8.3",
+          "anchor": "ch08-s03",
+          "label": "8.3 结构化输出与 JSON Schema"
+        },
+        {
+          "section": "15.1",
+          "anchor": "ch15-s01",
+          "label": "15.1 API 请求原理、密钥与响应结构"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c080",
+      "anchor": "term-c080",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 5,
+      "index_in_kind": 80,
+      "term": "流式输出",
+      "definition": "服务端边生成边分块推送给客户端的传输方式，能大幅降低用户感知的首字等待时间，但不减少总计算量，若中途触发安全拦截需做好界面撤回提示。",
+      "summary": "服务端边生成边分块推送给客户端的传输方式，能大幅降低用户感知的首字等待时间",
+      "backlinks": [
+        {
+          "section": "15.2",
+          "anchor": "ch15-s02",
+          "label": "15.2 多轮对话、流式输出与响应字段"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c081",
+      "anchor": "term-c081",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 6,
+      "index_in_kind": 81,
+      "term": "并发 / 限流",
+      "definition": "同时处理的请求数量，以及平台或网关按时间窗口限制请求频率与 Token 用量的保护机制，触发限流时接口通常返回 429，客户端配合令牌桶控速可减少触发限流。",
+      "summary": "同时处理的请求数量，以及平台或网关按时间窗口限制请求频率与 Token 用量的保",
+      "backlinks": [
+        {
+          "section": "15.4",
+          "anchor": "ch15-s04",
+          "label": "15.4 生产可靠性：超时、重试、限流与结构化兜底"
+        },
+        {
+          "section": "23.3",
+          "anchor": "ch23-s03",
+          "label": "23.3 网关治理、缓存、降级与观测"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c082",
+      "anchor": "term-c082",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 7,
+      "index_in_kind": 82,
+      "term": "重试 / 指数退避",
+      "definition": "请求超时或临时失败后重发的容错策略，让每次重试间隔成倍拉长并加随机抖动，防止同步重试压垮服务，写操作重试须带唯一标识防止重复扣款。",
+      "summary": "请求超时或临时失败后重发的容错策略，让每次重试间隔成倍拉长并加随机抖动",
+      "backlinks": [
+        {
+          "section": "15.4",
+          "anchor": "ch15-s04",
+          "label": "15.4 生产可靠性：超时、重试、限流与结构化兜底"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c083",
+      "anchor": "term-c083",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 8,
+      "index_in_kind": 83,
+      "term": "超时",
+      "definition": "客户端为一次网络请求设定的最长等待时间，到期主动中止连接，合理设置超时能防止慢请求无限占用线程与连接池资源，重试退避应与超时预算联动设计。",
+      "summary": "客户端为一次网络请求设定的最长等待时间，到期主动中止连接，合理设置超时能防止慢请",
+      "backlinks": [
+        {
+          "section": "15.4",
+          "anchor": "ch15-s04",
+          "label": "15.4 生产可靠性：超时、重试、限流与结构化兜底"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c084",
+      "anchor": "term-c084",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 9,
+      "index_in_kind": 84,
+      "term": "SDK",
+      "definition": "厂商提供的软件开发工具包，预先封装好接口鉴权、参数拼装、请求发送与异常类型，比手写底层 HTTP 调用更省心且便于跟进更新，封装不了业务逻辑仍需自行校验。",
+      "summary": "厂商提供的软件开发工具包，预先封装好接口鉴权、参数拼装、请求发送与异常类型",
+      "backlinks": [
+        {
+          "section": "15.1",
+          "anchor": "ch15-s01",
+          "label": "15.1 API 请求原理、密钥与响应结构"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c085",
+      "anchor": "term-c085",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 10,
+      "index_in_kind": 85,
+      "term": "RAG（检索增强生成）",
+      "definition": "先从外部资料库检索与问题相关的片段，再把片段和问题一起交给模型生成回答的技术，用于补充私有知识，源文档若错误或过期检索再准也会答错。",
+      "summary": "先从外部资料库检索与问题相关的片段，再把片段和问题一起交给模型生成回答的技术",
+      "backlinks": [
+        {
+          "section": "16.1",
+          "anchor": "ch16-s01",
+          "label": "16.1 RAG 原理、向量语义与文本切分"
+        },
+        {
+          "section": "16.2",
+          "anchor": "ch16-s02",
+          "label": "16.2 RAG 适用边界与本地知识库实战"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c086",
+      "anchor": "term-c086",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 11,
+      "index_in_kind": 86,
+      "term": "知识库",
+      "definition": "面向特定领域持续维护的文档或数据集合，供检索问答使用，效果取决于收录范围、更新与清洗质量，入库前清除页眉乱码与作废版本最见效。",
+      "summary": "面向特定领域持续维护的文档或数据集合，供检索问答使用，效果取决于收录范围、更新与",
+      "backlinks": [
+        {
+          "section": "16.1",
+          "anchor": "ch16-s01",
+          "label": "16.1 RAG 原理、向量语义与文本切分"
+        },
+        {
+          "section": "16.3",
+          "anchor": "ch16-s03",
+          "label": "16.3 建库工程规范与知识维护"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c087",
+      "anchor": "term-c087",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 12,
+      "index_in_kind": 87,
+      "term": "本地知识库",
+      "definition": "文档、索引和向量保存在本机或内网而不上传公有云的私有资料库，配合本地模型推理可满足数据不出域要求，适合合同病历等敏感资料但也须设访问权限。",
+      "summary": "文档、索引和向量保存在本机或内网而不上传公有云的私有资料库，配合本地模型推理可满",
+      "backlinks": [
+        {
+          "section": "16.2",
+          "anchor": "ch16-s02",
+          "label": "16.2 RAG 适用边界与本地知识库实战"
+        },
+        {
+          "section": "22.4",
+          "anchor": "ch22-s04",
+          "label": "22.4 本地调优、故障排查与离线知识库组合"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c088",
+      "anchor": "term-c088",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 13,
+      "index_in_kind": 88,
+      "term": "切分（Chunk）",
+      "definition": "把长文档按段落语义或固定长度切成小片段以便检索的过程，过大混入噪声、过小丢失上下文，按标题层级切并保留出处比按字数硬切更好。",
+      "summary": "把长文档按段落语义或固定长度切成小片段以便检索的过程，过大混入噪声、过小丢失上下",
+      "backlinks": [
+        {
+          "section": "16.1",
+          "anchor": "ch16-s01",
+          "label": "16.1 RAG 原理、向量语义与文本切分"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c089",
+      "anchor": "term-c089",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 14,
+      "index_in_kind": 89,
+      "term": "嵌入模型",
+      "definition": "专门把文本或图像编码为语义向量的模型，选型看检索召回指标，多语言资料要选对应多语言模型，换模型后旧向量空间失效必须整库重算。",
+      "summary": "专门把文本或图像编码为语义向量的模型，选型看检索召回指标，多语言资料要选对应多语",
+      "backlinks": [
+        {
+          "section": "12.1",
+          "anchor": "ch12-s01",
+          "label": "12.1 从分词到词向量：机器怎样表示语言"
+        },
+        {
+          "section": "16.1",
+          "anchor": "ch16-s01",
+          "label": "16.1 RAG 原理、向量语义与文本切分"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c090",
+      "anchor": "term-c090",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 15,
+      "index_in_kind": 90,
+      "term": "余弦相似度（向量相似度）",
+      "definition": "用两个向量方向夹角的余弦值衡量相似程度，越接近 1 越相似；向量归一化后点积就等于余弦相似度，计算更快捷，只看方向不看长度很适合长短不一的文本。",
+      "summary": "用两个向量方向夹角的余弦值衡量相似程度，越接近 1 越相似，向量归一化后点积就等",
+      "backlinks": [
+        {
+          "section": "11.1",
+          "anchor": "ch11-s01",
+          "label": "11.1 自注意力原理与单头手算"
+        },
+        {
+          "section": "16.1",
+          "anchor": "ch16-s01",
+          "label": "16.1 RAG 原理、向量语义与文本切分"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c091",
+      "anchor": "term-c091",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 16,
+      "index_in_kind": 91,
+      "term": "检索Top-K",
+      "definition": "检索时返回相关性排名前 K 个候选片段的参数，K 太小容易漏掉关键资料，K 太大则塞入过多无关噪声并挤占上下文，常先取二十条候选再重排精选几条喂入。",
+      "summary": "检索时返回相关性排名前 K 个候选片段的参数，K 太小容易漏掉关键资料",
+      "backlinks": [
+        {
+          "section": "16.1",
+          "anchor": "ch16-s01",
+          "label": "16.1 RAG 原理、向量语义与文本切分"
+        },
+        {
+          "section": "16.4",
+          "anchor": "ch16-s04",
+          "label": "16.4 检索进阶、RAG 评估与失败排查"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c092",
+      "anchor": "term-c092",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 17,
+      "index_in_kind": 92,
+      "term": "重排（Rerank）",
+      "definition": "初筛召回候选片段后，用更精细的模型计算查询与片段相关性并重新排序，把最相关片段排前面，多花几十毫秒换更干净的前置上下文。",
+      "summary": "初筛召回候选片段后，用更精细的模型计算查询与片段相关性并重新排序",
+      "backlinks": [
+        {
+          "section": "16.4",
+          "anchor": "ch16-s04",
+          "label": "16.4 检索进阶、RAG 评估与失败排查"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c093",
+      "anchor": "term-c093",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 18,
+      "index_in_kind": 93,
+      "term": "混合检索",
+      "definition": "同时用向量语义检索（擅长近义表达）与关键词稀疏检索（擅长专有名词和编号）并合并结果，弥补单一检索方式的盲区，两路分数量纲不同常按名次做融合。",
+      "summary": "同时用向量语义检索（擅长近义表达）与关键词稀疏检索（擅长专有名词和编号）并合并结",
+      "backlinks": [
+        {
+          "section": "16.4",
+          "anchor": "ch16-s04",
+          "label": "16.4 检索进阶、RAG 评估与失败排查"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c094",
+      "anchor": "term-c094",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 19,
+      "index_in_kind": 94,
+      "term": "引用标注",
+      "definition": "让回答中的关键论断标明所依据的文档来源或片段的机制，方便核查；仍须校验引用片段确实支持该论断，标到具体页码段落编号最方便人工复核。",
+      "summary": "让回答中的关键论断标明所依据的文档来源或片段的机制，方便核查",
+      "backlinks": [
+        {
+          "section": "16.1",
+          "anchor": "ch16-s01",
+          "label": "16.1 RAG 原理、向量语义与文本切分"
+        },
+        {
+          "section": "16.2",
+          "anchor": "ch16-s02",
+          "label": "16.2 RAG 适用边界与本地知识库实战"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c095",
+      "anchor": "term-c095",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 20,
+      "index_in_kind": 95,
+      "term": "向量数据库",
+      "definition": "专门存储高维向量、元数据并提供高效近似最近邻索引的数据库系统，是语义搜索、记忆存储与知识库检索的核心组件，选型还要看元数据过滤、权限隔离与备份。",
+      "summary": "专门存储高维向量、元数据并提供高效近似最近邻索引的数据库系统",
+      "backlinks": [
+        {
+          "section": "17.2",
+          "anchor": "ch17-s02",
+          "label": "17.2 向量存储方案与最小索引示例"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c096",
+      "anchor": "term-c096",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 21,
+      "index_in_kind": 96,
+      "term": "近似最近邻（ANN）",
+      "definition": "用极小召回率损失换取数量级检索加速的算法思想，在海量高维向量中快速找近邻而不必全库比对，调小候选搜索数会更快但可能漏掉近邻。",
+      "summary": "用极小召回率损失换取数量级检索加速的算法思想，在海量高维向量中快速找近邻而不必全",
+      "backlinks": [
+        {
+          "section": "17.1",
+          "anchor": "ch17-s01",
+          "label": "17.1 从暴力检索到 ANN：HNSW、IVF 与 PQ"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c097",
+      "anchor": "term-c097",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 22,
+      "index_in_kind": 97,
+      "term": "HNSW / IVF",
+      "definition": "两类主流向量索引：HNSW 构建分层图结构实现高召回低延迟但内存占用较大，IVF 先聚类分桶再只搜部分桶以节省内存开销，数据分布大变时需维护或重建索引防退化。",
+      "summary": "两类主流向量索引，HNSW 构建分层图结构实现高召回低延迟但内存占用较大",
+      "backlinks": [
+        {
+          "section": "17.1",
+          "anchor": "ch17-s01",
+          "label": "17.1 从暴力检索到 ANN：HNSW、IVF 与 PQ"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c098",
+      "anchor": "term-c098",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 23,
+      "index_in_kind": 98,
+      "term": "FAISS / Milvus / Chroma",
+      "definition": "三类常见向量检索工具代表：FAISS 是底层向量检索算法库，Milvus 是面向大规模生产的分布式数据库，Chroma 偏轻量原型嵌入，原型用轻量库即可，大规模生产再选分布式。",
+      "summary": "三类常见向量检索工具代表，FAISS 是底层向量检索算法库，Milvus 是面向",
+      "backlinks": [
+        {
+          "section": "17.2",
+          "anchor": "ch17-s02",
+          "label": "17.2 向量存储方案与最小索引示例"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c099",
+      "anchor": "term-c099",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 24,
+      "index_in_kind": 99,
+      "term": "元数据过滤",
+      "definition": "在向量相似检索同时按权限、时间、部门等标签精确筛选，是保障知识库数据隔离与权限正确的关键，先按权限硬过滤再比向量分是安全底线。",
+      "summary": "在向量相似检索同时按权限、时间、部门等标签精确筛选，是保障知识库数据隔离与权限正",
+      "backlinks": [
+        {
+          "section": "16.2",
+          "anchor": "ch16-s02",
+          "label": "16.2 RAG 适用边界与本地知识库实战"
+        },
+        {
+          "section": "16.4",
+          "anchor": "ch16-s04",
+          "label": "16.4 检索进阶、RAG 评估与失败排查"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c100",
+      "anchor": "term-c100",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 25,
+      "index_in_kind": 100,
+      "term": "召回率",
+      "definition": "全部真正相关的目标资料中被检索找回来的比例，检索初筛通常先保召回率，再用重排提高精确率，须结合精确率看，避免无关片段挤爆上下文。",
+      "summary": "全部真正相关的目标资料中被检索找回来的比例，检索初筛通常先保召回率",
+      "backlinks": [
+        {
+          "section": "12.3",
+          "anchor": "ch12-s03",
+          "label": "12.3 NLP 任务实战与模型评价"
+        },
+        {
+          "section": "17.1",
+          "anchor": "ch17-s01",
+          "label": "17.1 从暴力检索到 ANN：HNSW、IVF 与 PQ"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c101",
+      "anchor": "term-c101",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 26,
+      "index_in_kind": 101,
+      "term": "Agent（智能体）",
+      "definition": "能围绕目标自主拆解规划、调用外部工具、读取反馈并循环修正行动直到完成任务的 AI 系统，而不只是单轮生成文本，须设最大步数与预算硬顶防止无限空转。",
+      "summary": "能围绕目标自主拆解规划、调用外部工具、读取反馈并循环修正行动直到完成任务的 AI",
+      "backlinks": [
+        {
+          "section": "18.1",
+          "anchor": "ch18-s01",
+          "label": "18.1 从 LLM 到 Agent：核心能力模块与记忆"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c102",
+      "anchor": "term-c102",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 27,
+      "index_in_kind": 102,
+      "term": "工具调用（Function Calling）",
+      "definition": "模型按预定义函数名与参数规范输出调用请求，由外部程序实际执行并回传结果的机制，模型自身不直接跑代码，参数说明含糊是模型调错工具的头号原因。",
+      "summary": "模型按预定义函数名与参数规范输出调用请求，由外部程序实际执行并回传结果的机制",
+      "backlinks": [
+        {
+          "section": "18.2",
+          "anchor": "ch18-s02",
+          "label": "18.2 规划模式、ReAct 循环与 Function Calling"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c103",
+      "anchor": "term-c103",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 28,
+      "index_in_kind": 103,
+      "term": "记忆",
+      "definition": "智能体跨步骤或会话保留信息的机制，分窗口内短期记忆与外部长期记忆，需主动筛选写入清理以防噪声累积，长期记忆要允许用户查看修改与删除。",
+      "summary": "智能体跨步骤或会话保留信息的机制，分窗口内短期记忆与外部长期记忆",
+      "backlinks": [
+        {
+          "section": "18.1",
+          "anchor": "ch18-s01",
+          "label": "18.1 从 LLM 到 Agent：核心能力模块与记忆"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c104",
+      "anchor": "term-c104",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 29,
+      "index_in_kind": 104,
+      "term": "多智能体",
+      "definition": "把复杂任务交给多个不同角色智能体分工协作的架构，利于职责与上下文隔离，代价是协调开销变大，角色间也会互相附和错误仍需独立核验。",
+      "summary": "把复杂任务交给多个不同角色智能体分工协作的架构，利于职责与上下文隔离",
+      "backlinks": [
+        {
+          "section": "18.4",
+          "anchor": "ch18-s04",
+          "label": "18.4 多智能体、工具设计与人机护栏"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c105",
+      "anchor": "term-c105",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 30,
+      "index_in_kind": 105,
+      "term": "子智能体（Subagent）",
+      "definition": "由主控智能体为边界清晰的子任务派出的独立执行单元，拥有隔离上下文与受限工具集，完成后只交回结果摘要，主控只收结论摘要可省下大量上下文空间。",
+      "summary": "由主控智能体为边界清晰的子任务派出的独立执行单元，拥有隔离上下文与受限工具集",
+      "backlinks": [
+        {
+          "section": "18.4",
+          "anchor": "ch18-s04",
+          "label": "18.4 多智能体、工具设计与人机护栏"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c106",
+      "anchor": "term-c106",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 31,
+      "index_in_kind": 106,
+      "term": "Skill（技能）",
+      "definition": "把某类重复任务的操作规程、领域要点与配套脚本封装成可按需加载的能力包，让模型按稳定流程执行而非即兴发挥，触发条件写清楚可避免无关任务误加载。",
+      "summary": "把某类重复任务的操作规程、领域要点与配套脚本封装成可按需加载的能力包",
+      "backlinks": [
+        {
+          "section": "18.3",
+          "anchor": "ch18-s03",
+          "label": "18.3 Skill 与 MCP：经验封装与工具连接"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c107",
+      "anchor": "term-c107",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 32,
+      "index_in_kind": 107,
+      "term": "Harness（运行框架）",
+      "definition": "驱动模型跑任务的工程外壳，负责任务循环、工具接入、上下文拼装与权限沙箱；换不同框架表现可能明显不同，选框架要实测它组织工具与上下文的效率。",
+      "summary": "驱动模型跑任务的工程外壳，负责任务循环、工具接入、上下文拼装与权限沙箱",
+      "backlinks": [
+        {
+          "section": "18.2",
+          "anchor": "ch18-s02",
+          "label": "18.2 规划模式、ReAct 循环与 Function Calling"
+        },
+        {
+          "section": "18.3",
+          "anchor": "ch18-s03",
+          "label": "18.3 Skill 与 MCP：经验封装与工具连接"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c108",
+      "anchor": "term-c108",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 33,
+      "index_in_kind": 108,
+      "term": "MCP（模型上下文协议）",
+      "definition": "用统一的客户端—服务器标准把 AI 应用与外部数据源、工具和资源连接起来的开放协议，减少重复编写工具适配器的成本，工具描述须像不可信输入一样审查。",
+      "summary": "用统一的客户端—服务器标准把 AI 应用与外部数据源、工具和资源连接起来的开放协",
+      "backlinks": [
+        {
+          "section": "18.3",
+          "anchor": "ch18-s03",
+          "label": "18.3 Skill 与 MCP：经验封装与工具连接"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c109",
+      "anchor": "term-c109",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 34,
+      "index_in_kind": 109,
+      "term": "工作流（Workflow）",
+      "definition": "预先固定步骤顺序、条件分支与人工审批节点的流程，模型只负责特定环节，比自主智能体更易审计，流程固定、强审计要求的业务优先用它。",
+      "summary": "预先固定步骤顺序、条件分支与人工审批节点的流程，模型只负责特定环节",
+      "backlinks": [
+        {
+          "section": "19.1",
+          "anchor": "ch19-s01",
+          "label": "19.1 工作流思维：Graph、State 与 Loop"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c110",
+      "anchor": "term-c110",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 35,
+      "index_in_kind": 110,
+      "term": "低代码 / 无代码",
+      "definition": "通过拖拽节点、配置表单和少量脚本搭建应用的方式，适合快速搭原型与内部工具，复杂性能调优仍需工程能力，复杂度暴涨后仍可能遇到性能与迁移瓶颈。",
+      "summary": "通过拖拽节点、配置表单和少量脚本搭建应用的方式，适合快速搭原型与内部工具",
+      "backlinks": [
+        {
+          "section": "19.2",
+          "anchor": "ch19-s02",
+          "label": "19.2 平台选型与触发连接：Webhook、轮询与代码兜底"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c111",
+      "anchor": "term-c111",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 36,
+      "index_in_kind": 111,
+      "term": "触发器 / Webhook",
+      "definition": "启动自动化任务的两种方式：触发器按定时计划或内部条件启动，Webhook 由外部系统在事件发生时主动向指定地址发 HTTP 回调，接收回调要验签名并处理重复事件推送。",
+      "summary": "启动自动化任务的两种方式，触发器按定时计划或内部条件启动，Webhook 由外部",
+      "backlinks": [
+        {
+          "section": "19.2",
+          "anchor": "ch19-s02",
+          "label": "19.2 平台选型与触发连接：Webhook、轮询与代码兜底"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c112",
+      "anchor": "term-c112",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 37,
+      "index_in_kind": 112,
+      "term": "n8n / Dify / Coze",
+      "definition": "常见低代码自动化与智能体编排平台，选型重点看私有化部署能力、数据出境合规与模型插件扩展生态，上线前要把密钥与告警接入团队运维体系。",
+      "summary": "常见低代码自动化与智能体编排平台，选型重点看私有化部署能力、数据出境合规与模型插",
+      "backlinks": [
+        {
+          "section": "19.2",
+          "anchor": "ch19-s02",
+          "label": "19.2 平台选型与触发连接：Webhook、轮询与代码兜底"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c113",
+      "anchor": "term-c113",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 38,
+      "index_in_kind": 113,
+      "term": "微调（Fine-tuning）",
+      "definition": "在预训练模型上用特定领域数据继续训练调参，适合固化格式与风格；易变事实更适合放检索库而非微调记忆，先确认提示词改不好再上微调避免浪费。",
+      "summary": "在预训练模型上用特定领域数据继续训练调参，适合固化格式与风格",
+      "backlinks": [
+        {
+          "section": "20.1",
+          "anchor": "ch20-s01",
+          "label": "20.1 路线选择、LoRA 与 QLoRA 原理"
+        },
+        {
+          "section": "20.2",
+          "anchor": "ch20-s02",
+          "label": "20.2 微调数据：格式、来源与质量"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c114",
+      "anchor": "term-c114",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 39,
+      "index_in_kind": 114,
+      "term": "SFT（指令微调）",
+      "definition": "用指令与标准回答数据对预训练模型做监督训练，让它学会按指令作答并遵循基本格式，是对齐训练的第一步，几千条干净规范样本常胜十万条粗糙文本。",
+      "summary": "用指令与标准回答数据对预训练模型做监督训练，让它学会按指令作答并遵循基本格式",
+      "backlinks": [
+        {
+          "section": "12.2",
+          "anchor": "ch12-s02",
+          "label": "12.2 预训练模型演进、训练目标与三阶段"
+        },
+        {
+          "section": "21.1",
+          "anchor": "ch21-s01",
+          "label": "21.1 偏好数据、奖励模型与 RLHF 流水线"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c115",
+      "anchor": "term-c115",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 40,
+      "index_in_kind": 115,
+      "term": "LoRA / QLoRA",
+      "definition": "轻量微调方法：LoRA 冻结原权重只训练注入的低秩矩阵对，QLoRA 进一步把冻结基座量化到低位精度加载，大幅降低训练显存需求，秩值不宜盲目调大以免小样本过拟合。",
+      "summary": "轻量微调方法，LoRA 冻结原权重只训练注入的低秩矩阵对，QLoRA 进一步把冻",
+      "backlinks": [
+        {
+          "section": "20.1",
+          "anchor": "ch20-s01",
+          "label": "20.1 路线选择、LoRA 与 QLoRA 原理"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c116",
+      "anchor": "term-c116",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 41,
+      "index_in_kind": 116,
+      "term": "PEFT",
+      "definition": "参数高效微调技术统称（含 LoRA 等），只训少量增量参数而非全部权重，省显存且便于为不同任务存适配包，同基座可挂多份小适配器并按需切换。",
+      "summary": "参数高效微调技术统称（含 LoRA 等），只训少量增量参数而非全部权重",
+      "backlinks": [
+        {
+          "section": "20.1",
+          "anchor": "ch20-s01",
+          "label": "20.1 路线选择、LoRA 与 QLoRA 原理"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c117",
+      "anchor": "term-c117",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 42,
+      "index_in_kind": 117,
+      "term": "灾难性遗忘",
+      "definition": "模型在新数据上微调时参数偏移过大，丢掉原有通用能力的现象，常用旧样本回放和低学习率缓解，混入部分通用数据回放比单纯降学习率更稳。",
+      "summary": "模型在新数据上微调时参数偏移过大，丢掉原有通用能力的现象，常用旧样本回放和低学习",
+      "backlinks": [
+        {
+          "section": "20.4",
+          "anchor": "ch20-s04",
+          "label": "20.4 微调评估、验收与排障"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c118",
+      "anchor": "term-c118",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 43,
+      "index_in_kind": 118,
+      "term": "RLHF",
+      "definition": "基于人类反馈的强化学习，按人类偏好排序训练奖励模型再优化策略模型，是让模型对齐人类偏好的重要路线，训练过久模型会学钻打分模型的偏好漏洞。",
+      "summary": "基于人类反馈的强化学习，按人类偏好排序训练奖励模型再优化策略模型",
+      "backlinks": [
+        {
+          "section": "21.1",
+          "anchor": "ch21-s01",
+          "label": "21.1 偏好数据、奖励模型与 RLHF 流水线"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c119",
+      "anchor": "term-c119",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 44,
+      "index_in_kind": 119,
+      "term": "奖励模型",
+      "definition": "用人类偏好比较数据训练、给模型回答打分排序的模型，充当强化学习的裁判，其漏洞可能被钻空子，标注标准不一致会让它学到的偏好摇摆。",
+      "summary": "用人类偏好比较数据训练、给模型回答打分排序的模型，充当强化学习的裁判",
+      "backlinks": [
+        {
+          "section": "21.1",
+          "anchor": "ch21-s01",
+          "label": "21.1 偏好数据、奖励模型与 RLHF 流水线"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c120",
+      "anchor": "term-c120",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 45,
+      "index_in_kind": 120,
+      "term": "PPO / DPO / GRPO",
+      "definition": "三类偏好对齐算法：PPO 约束步幅稳定更新，DPO 用偏好对直接优化省去奖励模型，GRPO 用组内相对优势替代价值网络，DPO省事适合小团队，另两者更吃在线算力。",
+      "summary": "三类偏好对齐算法，PPO 约束步幅稳定更新，DPO 用偏好对直接优化省去奖励模型",
+      "backlinks": [
+        {
+          "section": "21.1",
+          "anchor": "ch21-s01",
+          "label": "21.1 偏好数据、奖励模型与 RLHF 流水线"
+        },
+        {
+          "section": "21.2",
+          "anchor": "ch21-s02",
+          "label": "21.2 DPO、CAI、RLVR 与推理模型的偏好优化"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c121",
+      "anchor": "term-c121",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 46,
+      "index_in_kind": 121,
+      "term": "奖励欺骗（奖励黑客）",
+      "definition": "模型利用奖励函数或评测规则的漏洞拿到高分，却没有真正完成目标的行为，提醒设计者不能盲信单一代理指标而忽视人工抽检，刷长篇幅骗高分是典型例子。",
+      "summary": "模型利用奖励函数或评测规则的漏洞拿到高分，却没有真正完成目标的行为",
+      "backlinks": [
+        {
+          "section": "21.3",
+          "anchor": "ch21-s03",
+          "label": "21.3 奖励模型偏差、奖励欺骗与对齐副作用"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c122",
+      "anchor": "term-c122",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 47,
+      "index_in_kind": 122,
+      "term": "宪法式AI（Constitutional AI）",
+      "definition": "用一组明示原则引导模型自我批评、修改回答并自动生成偏好反馈的对齐方法，减少对逐条人工标注的依赖，原则间可能冲突须事先排好优先级。",
+      "summary": "用一组明示原则引导模型自我批评、修改回答并自动生成偏好反馈的对齐方法",
+      "backlinks": [
+        {
+          "section": "21.2",
+          "anchor": "ch21-s02",
+          "label": "21.2 DPO、CAI、RLVR 与推理模型的偏好优化"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c123",
+      "anchor": "term-c123",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 48,
+      "index_in_kind": 123,
+      "term": "Ollama / llama.cpp",
+      "definition": "两类本地推理开源工具：llama.cpp 提供高效的量化推理底层引擎，Ollama 在此基础上封装模型拉取、管理与本地接口服务，适合个人电脑做隐私测试与离线小流量原型。",
+      "summary": "两类本地推理开源工具，llama.cpp 提供高效的量化推理底层引擎",
+      "backlinks": [
+        {
+          "section": "22.3",
+          "anchor": "ch22-s03",
+          "label": "22.3 工具链选择与本地五步上手"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c124",
+      "anchor": "term-c124",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 49,
+      "index_in_kind": 124,
+      "term": "GGUF / AWQ / GPTQ",
+      "definition": "常见量化与文件方案组合：GGUF 是本地推理通用模型容器格式，AWQ 与 GPTQ 是侧重保护重要权重的后训练量化压缩算法，选位宽要用自有业务测试集实测掉点。",
+      "summary": "常见量化与文件方案组合，GGUF 是本地推理通用模型容器格式",
+      "backlinks": [
+        {
+          "section": "22.2",
+          "anchor": "ch22-s02",
+          "label": "22.2 量化原理、显存估算与硬件选型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c125",
+      "anchor": "term-c125",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 50,
+      "index_in_kind": 125,
+      "term": "显存",
+      "definition": "显卡自带的高速存储空间，用来放模型权重、KV 缓存与中间计算数据；能跑多大模型、开多少并发首先受显存容量与带宽制约，批大小翻倍时缓存占用近似倍增。",
+      "summary": "显卡自带的高速存储空间，用来放模型权重、KV 缓存与中间计算数据",
+      "backlinks": [
+        {
+          "section": "22.2",
+          "anchor": "ch22-s02",
+          "label": "22.2 量化原理、显存估算与硬件选型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c126",
+      "anchor": "term-c126",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 51,
+      "index_in_kind": 126,
+      "term": "vLLM",
+      "definition": "高吞吐大模型推理服务框架，靠连续批处理与分页式 KV 缓存管理提高显存利用率和并发处理能力，动态拼批让长短不一的请求共享算力少空转。",
+      "summary": "高吞吐大模型推理服务框架，靠连续批处理与分页式 KV 缓存管理提高显存利用率和并",
+      "backlinks": [
+        {
+          "section": "23.2",
+          "anchor": "ch23-s02",
+          "label": "23.2 推理加速与接口封装"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c127",
+      "anchor": "term-c127",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 52,
+      "index_in_kind": 127,
+      "term": "本地部署",
+      "definition": "把模型推理服务跑在自有电脑或内网服务器上，数据不出域、可离线用且无按次调用费，但需自己承担硬件运维，小流量场景算上电费与人力未必比云便宜。",
+      "summary": "把模型推理服务跑在自有电脑或内网服务器上，数据不出域、可离线用且无按次调用费",
+      "backlinks": [
+        {
+          "section": "22.1",
+          "anchor": "ch22-s01",
+          "label": "22.1 本地部署的价值、成本账与安全边界"
+        },
+        {
+          "section": "22.3",
+          "anchor": "ch22-s03",
+          "label": "22.3 工具链选择与本地五步上手"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c128",
+      "anchor": "term-c128",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 53,
+      "index_in_kind": 128,
+      "term": "部署",
+      "definition": "把模型包装成稳定可调用的服务并接入真实业务环境的过程，包括环境打包、算力分配、接口发布、监控告警与版本迭代管理，还需配套鉴权限流与回滚预案。",
+      "summary": "把模型包装成稳定可调用的服务并接入真实业务环境的过程，包括环境打包、算力分配、接",
+      "backlinks": [
+        {
+          "section": "23.2",
+          "anchor": "ch23-s02",
+          "label": "23.2 推理加速与接口封装"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c129",
+      "anchor": "term-c129",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 54,
+      "index_in_kind": 129,
+      "term": "容器 / Kubernetes",
+      "definition": "容器把代码与依赖打包成一致隔离环境，Kubernetes 在多台服务器间自动调度、扩缩容并重启故障容器实例，单机小应用不必硬上后者反增运维负担。",
+      "summary": "容器把代码与依赖打包成一致隔离环境，Kubernetes 在多台服务器间自动调度",
+      "backlinks": [],
+      "polysemy": false
+    },
+    {
+      "id": "term-c130",
+      "anchor": "term-c130",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 55,
+      "index_in_kind": 130,
+      "term": "网关",
+      "definition": "架在调用方与后端模型服务之间的统一入口，集中负责身份认证、流量限速、模型路由、日志审计与协议转发，便于统一治理，切忌在客户端直连暴露密钥。",
+      "summary": "架在调用方与后端模型服务之间的统一入口，集中负责身份认证、流量限速、模型路由、日",
+      "backlinks": [
+        {
+          "section": "23.3",
+          "anchor": "ch23-s03",
+          "label": "23.3 网关治理、缓存、降级与观测"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c131",
+      "anchor": "term-c131",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 56,
+      "index_in_kind": 131,
+      "term": "负载均衡",
+      "definition": "把大量请求按策略分摊到多个后端实例上处理以避免单机过载的机制，流式长请求还需考虑实例间负载均衡与缓存亲和，自动剔除异常节点防故障扩散。",
+      "summary": "把大量请求按策略分摊到多个后端实例上处理以避免单机过载的机制",
+      "backlinks": [],
+      "polysemy": false
+    },
+    {
+      "id": "term-c132",
+      "anchor": "term-c132",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 57,
+      "index_in_kind": 132,
+      "term": "可观测性",
+      "definition": "通过指标、日志与调用链追踪看清系统内部状态的能力，AI 系统还要记录模型与提示版本及检索片段便于复盘，调用日志含用户隐私落盘前必须脱敏。",
+      "summary": "通过指标、日志与调用链追踪看清系统内部状态的能力，AI 系统还要记录模型与提示版",
+      "backlinks": [
+        {
+          "section": "23.3",
+          "anchor": "ch23-s03",
+          "label": "23.3 网关治理、缓存、降级与观测"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c133",
+      "anchor": "term-c133",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 58,
+      "index_in_kind": 133,
+      "term": "QPS / P95 延迟",
+      "definition": "QPS 衡量每秒处理请求吞吐，P95 延迟表示九成半请求完成耗时上限，抓长尾卡顿比平均延迟更可靠，压测须模拟真实输出长度而非只跑超短题。",
+      "summary": "QPS 衡量每秒处理请求吞吐，P95 延迟表示九成半请求完成耗时上限",
+      "backlinks": [
+        {
+          "section": "23.1",
+          "anchor": "ch23-s01",
+          "label": "23.1 性能指标与压测口径"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c134",
+      "anchor": "term-c134",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 59,
+      "index_in_kind": 134,
+      "term": "缓存",
+      "definition": "把计算成本高的结果提前存起来供相同请求下次直接返回的机制，能显著省钱提速，但必须设置过期时间并防止跨用户串数据，过期时间过短则会丧失提速收益。",
+      "summary": "把计算成本高的结果提前存起来供相同请求下次直接返回的机制，能显著省钱提速",
+      "backlinks": [
+        {
+          "section": "6.4",
+          "anchor": "ch06-s04",
+          "label": "6.4 成本核算与预算口径"
+        },
+        {
+          "section": "23.3",
+          "anchor": "ch23-s03",
+          "label": "23.3 网关治理、缓存、降级与观测"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c135",
+      "anchor": "term-c135",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 60,
+      "index_in_kind": 135,
+      "term": "A/B测试",
+      "definition": "把流量随机分两组分别跑新旧方案，在统一口径下比较指标并检验统计显著性，用真实证据决定全量还是回滚，事先算好所需样本量并跑满周期再下结论。",
+      "summary": "把流量随机分两组分别跑新旧方案，在统一口径下比较指标并检验统计显著性",
+      "backlinks": [
+        {
+          "section": "23.4",
+          "anchor": "ch23-s04",
+          "label": "23.4 灰度发布、版本回退与发布核对"
+        },
+        {
+          "section": "28.4",
+          "anchor": "ch28-s04",
+          "label": "28.4 测量与迭代：指标、A/B 测试与持续评估"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c136",
+      "anchor": "term-c136",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 61,
+      "index_in_kind": 136,
+      "term": "数据飞轮",
+      "definition": "把真实业务中的用户反馈、人工修改与成功样本持续沉淀为合规数据资产，反哺评测集、检索库或微调训练，形成越用越准的循环，没有筛选的数据回流越训越偏。",
+      "summary": "把真实业务中的用户反馈、人工修改与成功样本持续沉淀为合规数据资产",
+      "backlinks": [
+        {
+          "section": "24.1",
+          "anchor": "ch24-s01",
+          "label": "24.1 生产系统的目标、挑战与数据飞轮"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c137",
+      "anchor": "term-c137",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 62,
+      "index_in_kind": 137,
+      "term": "模型路由",
+      "definition": "按任务复杂度、专业领域或预算要求把请求分给不同大小或类型的模型处理，目标是用尽量低的综合成本拿到达标的回答质量，分流策略应随评测结果动态调。",
+      "summary": "按任务复杂度、专业领域或预算要求把请求分给不同大小或类型的模型处理",
+      "backlinks": [
+        {
+          "section": "23.3",
+          "anchor": "ch23-s03",
+          "label": "23.3 网关治理、缓存、降级与观测"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c138",
+      "anchor": "term-c138",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 63,
+      "index_in_kind": 138,
+      "term": "语义缓存",
+      "definition": "不仅匹配字面相同提问，还复用语义相近历史问题旧答案的技术，对强时效或含个人数据场景必须严格限制，相似度阈值宜高并附带时间与业务条件。",
+      "summary": "不仅匹配字面相同提问，还复用语义相近历史问题旧答案的技术，对强时效或含个人数据场",
+      "backlinks": [
+        {
+          "section": "6.4",
+          "anchor": "ch06-s04",
+          "label": "6.4 成本核算与预算口径"
+        },
+        {
+          "section": "23.3",
+          "anchor": "ch23-s03",
+          "label": "23.3 网关治理、缓存、降级与观测"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c139",
+      "anchor": "term-c139",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 64,
+      "index_in_kind": 139,
+      "term": "Token计费",
+      "definition": "按输入与输出 Token 数量分别收费的模式，历史越长越费钱，需靠前缀缓存、摘要压缩与精简提示控制账单，输出通常比输入贵，冗长废话是账单大头。",
+      "summary": "按输入与输出 Token 数量分别收费的模式，历史越长越费钱",
+      "backlinks": [
+        {
+          "section": "6.4",
+          "anchor": "ch06-s04",
+          "label": "6.4 成本核算与预算口径"
+        },
+        {
+          "section": "15.1",
+          "anchor": "ch15-s01",
+          "label": "15.1 API 请求原理、密钥与响应结构"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c140",
+      "anchor": "term-c140",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 65,
+      "index_in_kind": 140,
+      "term": "上下文工程",
+      "definition": "围绕有限上下文窗口，系统设计放入哪些指令、历史、记忆与检索证据以及何时裁剪的工程方法，比写提示词更系统，不变规则放前部还能顺带提高缓存命中率。",
+      "summary": "围绕有限上下文窗口，系统设计放入哪些指令、历史、记忆与检索证据以及何时裁剪的工程",
+      "backlinks": [
+        {
+          "section": "3.3",
+          "anchor": "ch03-s03",
+          "label": "3.3 上下文窗口、记忆与知识截止"
+        },
+        {
+          "section": "15.2",
+          "anchor": "ch15-s02",
+          "label": "15.2 多轮对话、流式输出与响应字段"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c141",
+      "anchor": "term-c141",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 66,
+      "index_in_kind": 141,
+      "term": "HTTP状态码（400/401/429/5xx）",
+      "definition": "接口响应状态分类：400 参数写错、401 密钥无效不应盲目重试；429 限流和 5xx 服务临时故障适合配合退避机制有限重试，权限或审核拦截类状态码须先查原因。",
+      "summary": "接口响应状态分类，400 参数写错、401 密钥无效不应盲目重试",
+      "backlinks": [
+        {
+          "section": "15.4",
+          "anchor": "ch15-s04",
+          "label": "15.4 生产可靠性：超时、重试、限流与结构化兜底"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c142",
+      "anchor": "term-c142",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 67,
+      "index_in_kind": 142,
+      "term": "双编码器与交叉编码器",
+      "definition": "两类匹配架构：双编码器各自算向量再比内积，快且能预建索引适合初筛；交叉编码器把查询与文档拼在一起算分，慢而更准适合重排，工程上常串联两级取长补短。",
+      "summary": "两类匹配架构，双编码器各自算向量再比内积，快且能预建索引适合初筛",
+      "backlinks": [
+        {
+          "section": "16.4",
+          "anchor": "ch16-s04",
+          "label": "16.4 检索进阶、RAG 评估与失败排查"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c143",
+      "anchor": "term-c143",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 68,
+      "index_in_kind": 143,
+      "term": "RRF（倒数排名融合）",
+      "definition": "按候选结果在各检索榜单中的名次取倒数加权求和来合并排序的方法，无需对齐分数量纲，常用于混合检索，只看名次不看分数口径跨引擎合并很稳。",
+      "summary": "按候选结果在各检索榜单中的名次取倒数加权求和来合并排序的方法",
+      "backlinks": [
+        {
+          "section": "16.4",
+          "anchor": "ch16-s04",
+          "label": "16.4 检索进阶、RAG 评估与失败排查"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c144",
+      "anchor": "term-c144",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 69,
+      "index_in_kind": 144,
+      "term": "MMR（最大边际相关性）",
+      "definition": "挑选检索结果时同时考虑“跟问题多相关”和“跟已选内容多不同”的算法，避免返回一堆重复段落，提高上下文的信息密度，多样性权重过高反而会挤掉切题答案。",
+      "summary": "挑选检索结果时同时考虑“跟问题多相关”和“跟已选内容多不同”的算法",
+      "backlinks": [
+        {
+          "section": "16.2",
+          "anchor": "ch16-s02",
+          "label": "16.2 RAG 适用边界与本地知识库实战"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c145",
+      "anchor": "term-c145",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 70,
+      "index_in_kind": 145,
+      "term": "HyDE（假设性文档嵌入）",
+      "definition": "先让模型写一段假想的理想答案草稿，再用草稿向量去检索真实文档的查询改写方法，缓解问答措辞不匹配，草稿有错也无妨，作用是模仿真实文档措辞。",
+      "summary": "先让模型写一段假想的理想答案草稿，再用草稿向量去检索真实文档的查询改写方法",
+      "backlinks": [
+        {
+          "section": "16.4",
+          "anchor": "ch16-s04",
+          "label": "16.4 检索进阶、RAG 评估与失败排查"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c146",
+      "anchor": "term-c146",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 71,
+      "index_in_kind": 146,
+      "term": "验证集（Validation Set）",
+      "definition": "不参与参数训练、专门用来调超参数和挑选最佳模型版本的数据集；最终对外汇报的泛化成绩应另用从未碰过的独立测试集，调参完成后才用测试集终验。",
+      "summary": "不参与参数训练、专门用来调超参数和挑选最佳模型版本的数据集，最终对外汇报的泛化成",
+      "backlinks": [
+        {
+          "section": "2.4",
+          "anchor": "ch02-s04",
+          "label": "2.4 梯度下降与泛化：模型怎样从数据中学"
+        },
+        {
+          "section": "10.3",
+          "anchor": "ch10-s03",
+          "label": "10.3 优化器、过拟合与训练排错"
+        },
+        {
+          "section": "20.2",
+          "anchor": "ch20-s02",
+          "label": "20.2 微调数据：格式、来源与质量"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c147",
+      "anchor": "term-c147",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 72,
+      "index_in_kind": 147,
+      "term": "合成数据（Synthetic Data）",
+      "definition": "由模型或程序规则批量生成而非人工采集的训练评测数据，适合补齐稀缺场景和边界样本，但须防错误模式在模型间循环放大，配比过高易导致模型自噬退化。",
+      "summary": "由模型或程序规则批量生成而非人工采集的训练评测数据，适合补齐稀缺场景和边界样本",
+      "backlinks": [
+        {
+          "section": "20.2",
+          "anchor": "ch20-s02",
+          "label": "20.2 微调数据：格式、来源与质量"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c148",
+      "anchor": "term-c148",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 73,
+      "index_in_kind": 148,
+      "term": "投机解码（Speculative Decoding，亦称投机采样）",
+      "definition": "先用小模型快速猜出一串候选 Token，再让大模型并行一次性检验接受或重写的加速方法，能在保持输出分布不变下提升解码速度，小模型需与主模型同系列训练。",
+      "summary": "先用小模型快速猜出一串候选 Token，再让大模型并行一次性检验接受或重写的加速",
+      "backlinks": [
+        {
+          "section": "23.2",
+          "anchor": "ch23-s02",
+          "label": "23.2 推理加速与接口封装"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c149",
+      "anchor": "term-c149",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 74,
+      "index_in_kind": 149,
+      "term": "连续批处理（Continuous Batching）",
+      "definition": "推理服务在某请求完成后立刻插入新请求而不等同批结束的调度技术，能显著提高显卡利用率与吞吐，显存需留动态槽位应对长度差异大的请求。",
+      "summary": "推理服务在某请求完成后立刻插入新请求而不等同批结束的调度技术",
+      "backlinks": [
+        {
+          "section": "23.2",
+          "anchor": "ch23-s02",
+          "label": "23.2 推理加速与接口封装"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c150",
+      "anchor": "term-c150",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 75,
+      "index_in_kind": 150,
+      "term": "BF16",
+      "definition": "十六位脑浮点格式，指数范围与标准单精度浮点一致而尾数较短，数值稳定好、显存占用减半，是训练与推理常用的数值精度，不需要像半精度那样缩放权值。",
+      "summary": "BF16（十六位脑浮点）数值范围宽且节省显存，是大模型训练常用半精度格式",
+      "backlinks": [
+        {
+          "section": "22.2",
+          "anchor": "ch22-s02",
+          "label": "22.2 量化原理、显存估算与硬件选型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c151",
+      "anchor": "term-c151",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 76,
+      "index_in_kind": 151,
+      "term": "剪枝（Pruning）",
+      "definition": "删去模型中贡献小的权重或结构块以压缩体积与计算量的方法，整块删除的结构化剪枝更容易换来真实硬件加速，零散清零若无硬件稀疏支持不会真提速。",
+      "summary": "删去模型中贡献小的权重或结构块以压缩体积与计算量的方法，整块删除的结构化剪枝更容",
+      "backlinks": [
+        {
+          "section": "22.2",
+          "anchor": "ch22-s02",
+          "label": "22.2 量化原理、显存估算与硬件选型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c152",
+      "anchor": "term-c152",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 77,
+      "index_in_kind": 152,
+      "term": "金丝雀发布（灰度发布）",
+      "definition": "新版本先放给极小部分流量试用、确认指标平稳后分批放大的上线方式，把潜在事故控制在很小范围内，按用户固定分组避免同一人在新旧版间跳变。",
+      "summary": "新版本先放给极小部分流量试用、确认指标平稳后分批放大的上线方式",
+      "backlinks": [
+        {
+          "section": "23.4",
+          "anchor": "ch23-s04",
+          "label": "23.4 灰度发布、版本回退与发布核对"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c153",
+      "anchor": "term-c153",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 78,
+      "index_in_kind": 153,
+      "term": "幂等性（Idempotency）",
+      "definition": "同一操作执行一次还是因重试执行多次，最终业务结果都相同的性质；扣费下单接口须设幂等键防止重复扣款，靠唯一幂等键识别重复请求直接返回旧结果。",
+      "summary": "同一操作执行一次还是因重试执行多次，最终业务结果都相同的性质",
+      "backlinks": [
+        {
+          "section": "15.4",
+          "anchor": "ch15-s04",
+          "label": "15.4 生产可靠性：超时、重试、限流与结构化兜底"
+        },
+        {
+          "section": "19.3",
+          "anchor": "ch19-s03",
+          "label": "19.3 幂等、重试与失败恢复"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c154",
+      "anchor": "term-c154",
+      "kind": "category",
+      "category": "应用与工程",
+      "category_heading": "三、应用与工程",
+      "category_code": "c3",
+      "index_in_category": 79,
+      "index_in_kind": 154,
+      "term": "首字延迟与逐字间隔（TTFT / TPOT）",
+      "definition": "衡量流式输出体感的两个指标：TTFT 是从发请求到蹦出第一个字的时间，TPOT 是之后每个字的平均间隔，共同决定打字是否跟手，长输入推高前者，大模型推高后者。",
+      "summary": "衡量流式输出体感的两个指标，TTFT 是从发请求到蹦出第一个字的时间",
+      "backlinks": [
+        {
+          "section": "23.1",
+          "anchor": "ch23-s01",
+          "label": "23.1 性能指标与压测口径"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c155",
+      "anchor": "term-c155",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 1,
+      "index_in_kind": 155,
+      "term": "提示词注入（Prompt Injection）",
+      "definition": "攻击者把恶意指令藏进网页或文档诱骗模型违背原规则操作；防御靠隔离不可信内容、最小权限与高风险人工确认，攻击成功不等于模型权重被改。",
+      "summary": "攻击者把恶意指令藏进网页或文档诱骗模型违背原规则操作，防御靠隔离不可信内容、最小",
+      "backlinks": [
+        {
+          "section": "8.2",
+          "anchor": "ch08-s02",
+          "label": "8.2 提示词注入防护与使用边界"
+        },
+        {
+          "section": "26.1",
+          "anchor": "ch26-s01",
+          "label": "26.1 大模型与 AI 应用的攻击面"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c156",
+      "anchor": "term-c156",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 2,
+      "index_in_kind": 156,
+      "term": "越狱（Jailbreak）",
+      "definition": "用户用角色扮演、暗语编码或多轮心理诱导绕过模型安全训练与审查机制，使其生成原本拒绝提供的危险或违规内容，目标针对模型本身的安全对齐。",
+      "summary": "用户用角色扮演、暗语编码或多轮心理诱导绕过模型安全训练与审查机制",
+      "backlinks": [
+        {
+          "section": "26.1",
+          "anchor": "ch26-s01",
+          "label": "26.1 大模型与 AI 应用的攻击面"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c157",
+      "anchor": "term-c157",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 3,
+      "index_in_kind": 157,
+      "term": "护栏（Guardrails）",
+      "definition": "部署在模型输入和输出前后的规则或分类器过滤层，负责拦截敏感泄露与越界请求；护栏也可能误拦正常业务，要保留复核申诉通道，处置日志须留存供复盘审计。",
+      "summary": "部署在模型输入和输出前后的规则或分类器过滤层，负责拦截敏感泄露与越界请求",
+      "backlinks": [
+        {
+          "section": "26.2",
+          "anchor": "ch26-s02",
+          "label": "26.2 纵深防护体系与红队测试"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c158",
+      "anchor": "term-c158",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 4,
+      "index_in_kind": 158,
+      "term": "对抗样本",
+      "definition": "给输入加上人几乎察觉不到的微小扰动就能让模型预测翻车的特制数据，暴露了神经网络特征边界与人类直觉之间的差异，对抗训练能提升一点鲁棒性。",
+      "summary": "给输入加上人几乎察觉不到的微小扰动就能让模型预测翻车的特制数据",
+      "backlinks": [
+        {
+          "section": "26.1",
+          "anchor": "ch26-s01",
+          "label": "26.1 大模型与 AI 应用的攻击面"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c159",
+      "anchor": "term-c159",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 5,
+      "index_in_kind": 159,
+      "term": "数据中毒（数据投毒）",
+      "definition": "往训练集或检索库掺入恶意样本，使模型平时表现如常、遇到特定触发词就做出预设错误行为的攻击手段，严防不明来源语料入库并做好来源审计。",
+      "summary": "往训练集或检索库掺入恶意样本，使模型平时表现如常、遇到特定触发词就做出预设错误行",
+      "backlinks": [
+        {
+          "section": "26.1",
+          "anchor": "ch26-s01",
+          "label": "26.1 大模型与 AI 应用的攻击面"
+        },
+        {
+          "section": "27.4",
+          "anchor": "ch27-s04",
+          "label": "27.4 榜单陷阱与上线验收门槛"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c160",
+      "anchor": "term-c160",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 6,
+      "index_in_kind": 160,
+      "term": "红队测试",
+      "definition": "站在攻击者立场，系统尝试提示注入、越狱、越权调用与隐私套取等手法去攻破自家系统，提前暴露漏洞并检验防御是否真有效，测试结论必须转化为整改项。",
+      "summary": "站在攻击者立场，系统尝试提示注入、越狱、越权调用与隐私套取等手法去攻破自家系统",
+      "backlinks": [
+        {
+          "section": "26.2",
+          "anchor": "ch26-s02",
+          "label": "26.2 纵深防护体系与红队测试"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c161",
+      "anchor": "term-c161",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 7,
+      "index_in_kind": 161,
+      "term": "沙箱",
+      "definition": "隔离文件读写、限制网络出站与系统权限的封闭运行环境，用来执行模型生成或第三方不可信代码，把破坏控制在沙箱内，默认无外网与最小文件挂载。",
+      "summary": "隔离文件读写、限制网络出站与系统权限的封闭运行环境，用来执行模型生成或第三方不可",
+      "backlinks": [
+        {
+          "section": "26.4",
+          "anchor": "ch26-s04",
+          "label": "26.4 Agent 权限红线、沙箱与上线安全评审"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c162",
+      "anchor": "term-c162",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 8,
+      "index_in_kind": 162,
+      "term": "最小权限（权限最小化）",
+      "definition": "只给工具或智能体开放当前任务必需的访问与操作权限，默认只读限时，压缩误操作和遭受攻击时的损失半径，任务结束立即收回临时权限不留常驻后门。",
+      "summary": "只给工具或智能体开放当前任务必需的访问与操作权限，默认只读限时",
+      "backlinks": [
+        {
+          "section": "18.4",
+          "anchor": "ch18-s04",
+          "label": "18.4 多智能体、工具设计与人机护栏"
+        },
+        {
+          "section": "26.4",
+          "anchor": "ch26-s04",
+          "label": "26.4 Agent 权限红线、沙箱与上线安全评审"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c163",
+      "anchor": "term-c163",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 9,
+      "index_in_kind": 163,
+      "term": "深度伪造（Deepfake）",
+      "definition": "用生成模型合成或篡改人脸、人声与视频以假乱真的技术，易被滥用于冒充诈骗，需靠内容标识与溯源核验共同治理，涉及转账须换独立电话渠道核实对方身份。",
+      "summary": "用生成模型合成或篡改人脸、人声与视频以假乱真的技术，易被滥用于冒充诈骗",
+      "backlinks": [
+        {
+          "section": "25.2",
+          "anchor": "ch25-s02",
+          "label": "25.2 个人日常防护与 AI 素养"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c164",
+      "anchor": "term-c164",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 10,
+      "index_in_kind": 164,
+      "term": "可解释性（XAI）",
+      "definition": "研究模型为何给出某输出、怎样解释内部判断依据的领域，含特征归因与机制分析；解释文字本身也需验证，模型口述的理由不等于内部真实计算路径。",
+      "summary": "研究模型为何给出某输出、怎样解释内部判断依据的领域，含特征归因与机制分析",
+      "backlinks": [
+        {
+          "section": "25.4",
+          "anchor": "ch25-s04",
+          "label": "25.4 透明、解释与申诉工具箱"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c165",
+      "anchor": "term-c165",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 11,
+      "index_in_kind": 165,
+      "term": "隐私保护 / 数据脱敏",
+      "definition": "防止个人信息泄露滥用的手段组合，脱敏通过遮盖替换姓名与证件号降低直接识别风险，但仍须防外部数据交叉重识别，脱敏不等于法律意义的匿名化。",
+      "summary": "防止个人信息泄露滥用的手段组合，脱敏通过遮盖替换姓名与证件号降低直接识别风险",
+      "backlinks": [
+        {
+          "section": "20.2",
+          "anchor": "ch20-s02",
+          "label": "20.2 微调数据：格式、来源与质量"
+        },
+        {
+          "section": "25.2",
+          "anchor": "ch25-s02",
+          "label": "25.2 个人日常防护与 AI 素养"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c166",
+      "anchor": "term-c166",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 12,
+      "index_in_kind": 166,
+      "term": "LLM-as-Judge",
+      "definition": "让大模型按评分标准给开放式回答打分的评测方法，存在偏好长答案或特定位置偏差，须定期用人工盲评校准结果，打乱答案先后顺序可降低位置偏见。",
+      "summary": "让大模型按评分标准给开放式回答打分的评测方法，存在偏好长答案或特定位置偏差",
+      "backlinks": [
+        {
+          "section": "27.2",
+          "anchor": "ch27-s02",
+          "label": "27.2 评测方法：人工评估、LLM 评委与评测基准"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c167",
+      "anchor": "term-c167",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 13,
+      "index_in_kind": 167,
+      "term": "评测基准（Benchmark）",
+      "definition": "由标准题目与评分规则组成的公开测试集，便于横向比模型；分数受提示写法与数据污染影响，不等于业务表现，上线验收必须搭配贴近业务的私有测试集。",
+      "summary": "由标准题目与评分规则组成的公开测试集，便于横向比模型，分数受提示写法与数据污染影",
+      "backlinks": [
+        {
+          "section": "12.3",
+          "anchor": "ch12-s03",
+          "label": "12.3 NLP 任务实战与模型评价"
+        },
+        {
+          "section": "27.2",
+          "anchor": "ch27-s02",
+          "label": "27.2 评测方法：人工评估、LLM 评委与评测基准"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c168",
+      "anchor": "term-c168",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 14,
+      "index_in_kind": 168,
+      "term": "数据污染",
+      "definition": "评测题或近似原题混入模型训练数据的情况，会让模型靠背答案刷出虚高榜单分，企业验收必须保留不公开的私有测试题，公开题库必须做清洗与去重。",
+      "summary": "评测题或近似原题混入模型训练数据的情况，会让模型靠背答案刷出虚高榜单分",
+      "backlinks": [
+        {
+          "section": "27.4",
+          "anchor": "ch27-s04",
+          "label": "27.4 榜单陷阱与上线验收门槛"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c169",
+      "anchor": "term-c169",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 15,
+      "index_in_kind": 169,
+      "term": "评测框架（lm-eval-harness）",
+      "definition": "统一批量执行基准测试与指标计算的开源评测工具类型，横向对比模型成绩时必须核对提示模板与参数版本一致，横向对比须统一是否开启思考与提示模板。",
+      "summary": "统一批量执行基准测试与指标计算的开源评测工具类型，横向对比模型成绩时必须核对提示",
+      "backlinks": [
+        {
+          "section": "27.2",
+          "anchor": "ch27-s02",
+          "label": "27.2 评测方法：人工评估、LLM 评委与评测基准"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c170",
+      "anchor": "term-c170",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 16,
+      "index_in_kind": 170,
+      "term": "Cohen’s kappa（一致性系数）",
+      "definition": "扣除随机碰巧一致因素后衡量两人或人机分类一致程度的统计量，比原始一致率稳健，解读还需看类别分布，类别极度不均时一致率很高它也可能偏低。",
+      "summary": "扣除随机碰巧一致因素后衡量两人或人机分类一致程度的统计量，比原始一致率稳健",
+      "backlinks": [
+        {
+          "section": "27.2",
+          "anchor": "ch27-s02",
+          "label": "27.2 评测方法：人工评估、LLM 评委与评测基准"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c171",
+      "anchor": "term-c171",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 17,
+      "index_in_kind": 171,
+      "term": "自动化红队",
+      "definition": "用程序或对抗模型批量生成攻击话术、尝试越狱并统计成功率的测试手段，覆盖广但高危判定仍需人工复核，适合每次改版高频回归攻击集及时抓新洞。",
+      "summary": "用程序或对抗模型批量生成攻击话术、尝试越狱并统计成功率的测试手段",
+      "backlinks": [
+        {
+          "section": "26.2",
+          "anchor": "ch26-s02",
+          "label": "26.2 纵深防护体系与红队测试"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c172",
+      "anchor": "term-c172",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 18,
+      "index_in_kind": 172,
+      "term": "模型指纹",
+      "definition": "嵌在模型权重或特定输出统计特征中的独特标记，可用于验证模型身份来源、识别套壳冒名模型或追踪未授权分发的权重，提取须避免影响正常生成质量。",
+      "summary": "嵌在模型权重或特定输出统计特征中的独特标记，可用于验证模型身份来源、识别套壳冒名",
+      "backlinks": [
+        {
+          "section": "27.3",
+          "anchor": "ch27-s03",
+          "label": "27.3 上线后的持续评测与回归"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c173",
+      "anchor": "term-c173",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 19,
+      "index_in_kind": 173,
+      "term": "水印",
+      "definition": "在生成文本、图像或音频中嵌入人不易察觉但算法可检出的标记以标识机器来源，大幅改写或压缩可能使其失效，权重被大幅微调后水印可能减弱需配合签名。",
+      "summary": "在生成文本、图像或音频中嵌入人不易察觉但算法可检出的标记以标识机器来源",
+      "backlinks": [
+        {
+          "section": "25.2",
+          "anchor": "ch25-s02",
+          "label": "25.2 个人日常防护与 AI 素养"
+        },
+        {
+          "section": "27.3",
+          "anchor": "ch27-s03",
+          "label": "27.3 上线后的持续评测与回归"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c174",
+      "anchor": "term-c174",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 20,
+      "index_in_kind": 174,
+      "term": "偏见",
+      "definition": "模型因训练数据分布不均对特定群体给出系统性偏颇结果，评估时应按人群分组统计误差与通过率而非只看总分，缓解手段包括数据再平衡等。",
+      "summary": "模型因训练数据分布不均对特定群体给出系统性偏颇结果，评估时应按人群分组统计误差与",
+      "backlinks": [
+        {
+          "section": "25.3",
+          "anchor": "ch25-s03",
+          "label": "25.3 算法偏见、公平口径与招聘筛选"
+        },
+        {
+          "section": "27.4",
+          "anchor": "ch27-s04",
+          "label": "27.4 榜单陷阱与上线验收门槛"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c175",
+      "anchor": "term-c175",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 21,
+      "index_in_kind": 175,
+      "term": "模型窃取 / 成员推断（成员推理）",
+      "definition": "两类攻击：前者大量查询复制模型功能，后者推断某条个人信息是否在训练集中，分别威胁知识产权与个人隐私，限流加噪与水印可缓解但需权衡体验。",
+      "summary": "两类攻击，前者大量查询复制模型功能，后者推断某条个人信息是否在训练集中",
+      "backlinks": [
+        {
+          "section": "26.1",
+          "anchor": "ch26-s01",
+          "label": "26.1 大模型与 AI 应用的攻击面"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c176",
+      "anchor": "term-c176",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 22,
+      "index_in_kind": 176,
+      "term": "精确率、召回率与F1（Precision / Recall / F1）",
+      "definition": "精确率看判为正中真对比例（误报少），召回率看真目标找回比例（漏报少），F1 为两者调和平均，适合样本不平衡，怕漏报选高召回，怕乱答优先保精确率。",
+      "summary": "精确率看判为正中真对比例（误报少），召回率看真目标找回比例（漏报少）",
+      "backlinks": [
+        {
+          "section": "12.3",
+          "anchor": "ch12-s03",
+          "label": "12.3 NLP 任务实战与模型评价"
+        },
+        {
+          "section": "27.2",
+          "anchor": "ch27-s02",
+          "label": "27.2 评测方法：人工评估、LLM 评委与评测基准"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c177",
+      "anchor": "term-c177",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 23,
+      "index_in_kind": 177,
+      "term": "RLVR（基于可验证奖励的强化学习）",
+      "definition": "用程序可自动判对错的信号（如答案匹配、单测通过）作奖励进行强化学习的方法，适合数学与代码推理任务，客观判分难被话术讨好所以适合大规模训练。",
+      "summary": "用程序可自动判对错的信号（如答案匹配、单测通过）作奖励进行强化学习的方法",
+      "backlinks": [
+        {
+          "section": "21.2",
+          "anchor": "ch21-s02",
+          "label": "21.2 DPO、CAI、RLVR 与推理模型的偏好优化"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c178",
+      "anchor": "term-c178",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 24,
+      "index_in_kind": 178,
+      "term": "A2A（Agent2Agent协议）",
+      "definition": "让不同厂商或框架的智能体互相发现能力、委派任务与交换结果的开放协议，与连接外部工具的 MCP 定位互补，它管跨智能体协作，MCP管智能体调外部工具。",
+      "summary": "让不同厂商或框架的智能体互相发现能力、委派任务与交换结果的开放协议",
+      "backlinks": [
+        {
+          "section": "18.4",
+          "anchor": "ch18-s04",
+          "label": "18.4 多智能体、工具设计与人机护栏"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c179",
+      "anchor": "term-c179",
+      "kind": "category",
+      "category": "安全与评测",
+      "category_heading": "四、安全与评测",
+      "category_code": "c4",
+      "index_in_category": 25,
+      "index_in_kind": 179,
+      "term": "显式标识与隐式标识",
+      "definition": "AI 生成内容标识的两种形式：显式标识是用户能直接感知的文字或语音提示，隐式标识写入文件元数据供机器核验追溯，两者结合兼顾可读与抗篡改。",
+      "summary": "AI 生成内容标识的两种形式，显式标识是用户能直接感知的文字或语音提示",
+      "backlinks": [
+        {
+          "section": "25.2",
+          "anchor": "ch25-s02",
+          "label": "25.2 个人日常防护与 AI 素养"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c180",
+      "anchor": "term-c180",
+      "kind": "category",
+      "category": "前沿与视野",
+      "category_heading": "五、前沿与视野",
+      "category_code": "c5",
+      "index_in_category": 1,
+      "index_in_kind": 180,
+      "term": "ANI / AGI / ASI",
+      "definition": "ANI 只精通特定窄任务（当前现实），AGI 在多数认知任务比肩人类，ASI 全面超越人类；后两者仍是未实现目标，规划预算应基于现实能力而非远期科幻叙事。",
+      "summary": "ANI 只精通特定窄任务（当前现实），AGI 在多数认知任务比肩人类",
+      "backlinks": [
+        {
+          "section": "1.1",
+          "anchor": "ch01-s01",
+          "label": "1.1 AI 的定义、分级与发展脉络"
+        },
+        {
+          "section": "30.1",
+          "anchor": "ch30-s01",
+          "label": "30.1 AGI 的定义与分级"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c181",
+      "anchor": "term-c181",
+      "kind": "category",
+      "category": "前沿与视野",
+      "category_heading": "五、前沿与视野",
+      "category_code": "c5",
+      "index_in_category": 2,
+      "index_in_kind": 181,
+      "term": "AI for Science",
+      "definition": "把机器学习用于科学发现的范式，在蛋白质结构、材料与气象领域加速筛选规律，定位是缩小实验范围而非取代实验验证，高通量筛选是它的常见切入点。",
+      "summary": "把机器学习用于科学发现的范式，在蛋白质结构、材料与气象领域加速筛选规律",
+      "backlinks": [],
+      "polysemy": false
+    },
+    {
+      "id": "term-c182",
+      "anchor": "term-c182",
+      "kind": "category",
+      "category": "前沿与视野",
+      "category_heading": "五、前沿与视野",
+      "category_code": "c5",
+      "index_in_category": 3,
+      "index_in_kind": 182,
+      "term": "具身智能",
+      "definition": "让智能体通过机器人等物理载体在真实环境中感知、决策并动作的交叉领域，难点在物理误差累积与环境泛化，仿真到真机的差距主要来自摩擦与传感噪声。",
+      "summary": "让智能体通过机器人等物理载体在真实环境中感知、决策并动作的交叉领域",
+      "backlinks": [
+        {
+          "section": "30.3",
+          "anchor": "ch30-s03",
+          "label": "30.3 瓶颈与关键挑战：可靠性、长期规划与具身智能"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c183",
+      "anchor": "term-c183",
+      "kind": "category",
+      "category": "前沿与视野",
+      "category_heading": "五、前沿与视野",
+      "category_code": "c5",
+      "index_in_category": 4,
+      "index_in_kind": 183,
+      "term": "世界模型",
+      "definition": "智能体内部学习外部世界如何随行动演化并预测未来状态的模型，可在模拟空间预演后果，但仍难完美还原现实复杂性，规划前先推演再选择行动序列。",
+      "summary": "智能体内部学习外部世界如何随行动演化并预测未来状态的模型，可在模拟空间预演后果",
+      "backlinks": [
+        {
+          "section": "30.2",
+          "anchor": "ch30-s02",
+          "label": "30.2 通往 AGI 的路线：规模、架构、推理时计算与世界模型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c184",
+      "anchor": "term-c184",
+      "kind": "category",
+      "category": "前沿与视野",
+      "category_heading": "五、前沿与视野",
+      "category_code": "c5",
+      "index_in_category": 5,
+      "index_in_kind": 184,
+      "term": "Chinchilla修正（Chinchilla缩放定律）",
+      "definition": "指出固定算力预算下参数量与训练 Token 量应同比例扩张的结论，纠正了重堆参数而训练数据不足的旧倾向，若重部署成本把更小模型喂更多数据更划算。",
+      "summary": "指出固定算力预算下参数量与训练 Token 量应同比例扩张的结论",
+      "backlinks": [
+        {
+          "section": "12.2",
+          "anchor": "ch12-s02",
+          "label": "12.2 预训练模型演进、训练目标与三阶段"
+        },
+        {
+          "section": "30.2",
+          "anchor": "ch30-s02",
+          "label": "30.2 通往 AGI 的路线：规模、架构、推理时计算与世界模型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c185",
+      "anchor": "term-c185",
+      "kind": "category",
+      "category": "前沿与视野",
+      "category_heading": "五、前沿与视野",
+      "category_code": "c5",
+      "index_in_category": 6,
+      "index_in_kind": 185,
+      "term": "Best-of-N",
+      "definition": "对同一输入生成 N 个候选答案，再用奖励模型或规则挑出最佳答案的采样策略，效果受候选池与裁判可靠性限制，候选数加到一定规模后收益递减但费用照涨。",
+      "summary": "对同一输入生成 N 个候选答案，再用奖励模型或规则挑出最佳答案的采样策略",
+      "backlinks": [
+        {
+          "section": "30.2",
+          "anchor": "ch30-s02",
+          "label": "30.2 通往 AGI 的路线：规模、架构、推理时计算与世界模型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c186",
+      "anchor": "term-c186",
+      "kind": "category",
+      "category": "前沿与视野",
+      "category_heading": "五、前沿与视野",
+      "category_code": "c5",
+      "index_in_category": 7,
+      "index_in_kind": 186,
+      "term": "MCTS（蒙特卡洛树搜索）",
+      "definition": "通过反复模拟未来走势构建搜索树做决策的算法，经选择、扩展、模拟与回传分配资源，常与神经网络估值结合，围棋等棋类与规划系统曾靠它分配探索资源。",
+      "summary": "通过反复模拟未来走势构建搜索树做决策的算法，经选择、扩展、模拟与回传分配资源",
+      "backlinks": [
+        {
+          "section": "30.2",
+          "anchor": "ch30-s02",
+          "label": "30.2 通往 AGI 的路线：规模、架构、推理时计算与世界模型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c187",
+      "anchor": "term-c187",
+      "kind": "category",
+      "category": "前沿与视野",
+      "category_heading": "五、前沿与视野",
+      "category_code": "c5",
+      "index_in_category": 8,
+      "index_in_kind": 187,
+      "term": "快思考 / 慢思考",
+      "definition": "两种回答模式类比：快思考直觉式直接输出、便宜迅速；慢思考先多步推理自检再答，更耗时但复杂题更可靠，交互上可先给快速初答再对难题慢算复核。",
+      "summary": "两种回答模式类比，快思考直觉式直接输出、便宜迅速，慢思考先多步推理自检再答",
+      "backlinks": [
+        {
+          "section": "30.2",
+          "anchor": "ch30-s02",
+          "label": "30.2 通往 AGI 的路线：规模、架构、推理时计算与世界模型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c188",
+      "anchor": "term-c188",
+      "kind": "category",
+      "category": "前沿与视野",
+      "category_heading": "五、前沿与视野",
+      "category_code": "c5",
+      "index_in_category": 9,
+      "index_in_kind": 188,
+      "term": "状态空间模型（SSM / Mamba）",
+      "definition": "用固定维度隐状态递推更新处理序列的架构，计算与缓存开销不随序列长度急剧膨胀，旨在缓解注意力长序列成本劣势，精确回忆长距离细节稍弱于注意力。",
+      "summary": "用固定维度隐状态递推更新处理序列的架构，计算与缓存开销不随序列长度急剧膨胀",
+      "backlinks": [
+        {
+          "section": "30.2",
+          "anchor": "ch30-s02",
+          "label": "30.2 通往 AGI 的路线：规模、架构、推理时计算与世界模型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-c189",
+      "anchor": "term-c189",
+      "kind": "category",
+      "category": "前沿与视野",
+      "category_heading": "五、前沿与视野",
+      "category_code": "c5",
+      "index_in_category": 10,
+      "index_in_kind": 189,
+      "term": "AlphaFold",
+      "definition": "用深度神经网络从氨基酸序列预测蛋白质三维结构的科学计算系统，大幅缩短结构解析时间，是科学智能的标志性成果，后续迭代已扩展到蛋白复合物。",
+      "summary": "用深度神经网络从氨基酸序列预测蛋白质三维结构的科学计算系统，大幅缩短结构解析时间",
+      "backlinks": [],
+      "polysemy": false
+    },
+    {
+      "id": "term-a2a",
+      "anchor": "term-a2a",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "A2A",
+      "index_in_kind": 1,
+      "term": "A2A",
+      "definition": "智能体间开放通信协议，支持跨框架发现能力与委派任务，方便多智能体协作交接（Agent2Agent）",
+      "summary": "智能体间开放通信协议，支持跨框架发现能力与委派任务，方便多智能体协作交接",
+      "backlinks": [
+        {
+          "section": "18.4",
+          "anchor": "ch18-s04",
+          "label": "18.4 多智能体、工具设计与人机护栏"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-agi",
+      "anchor": "term-agi",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "AGI",
+      "index_in_kind": 2,
+      "term": "AGI",
+      "definition": "通用人工智能愿景，指在广泛认知任务上达到或超过人类水平的系统，目前尚未实现（Artificial General Intelligence）",
+      "summary": "通用人工智能愿景，指在广泛认知任务上达到或超过人类水平的系统",
+      "backlinks": [
+        {
+          "section": "30.1",
+          "anchor": "ch30-s01",
+          "label": "30.1 AGI 的定义与分级"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-ai",
+      "anchor": "term-ai",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "AI",
+      "index_in_kind": 3,
+      "term": "AI",
+      "definition": "人工智能的统称，指让机器具备感知、学习、推理与决策能力的技术与系统（Artificial Intelligence）",
+      "summary": "人工智能的统称，指让机器具备感知、学习、推理与决策能力的技术与系统",
+      "backlinks": [],
+      "polysemy": false
+    },
+    {
+      "id": "term-ann",
+      "anchor": "term-ann",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "ANN",
+      "index_in_kind": 4,
+      "term": "ANN",
+      "definition": "近似最近邻检索算法，牺牲少量精度换取向量查找的大幅提速，也可指人工神经网络（Approximate Nearest Neighbor）",
+      "summary": "近似最近邻检索算法，用少量精度损失换取大规模向量相似查找的提速",
+      "backlinks": [
+        {
+          "section": "17.1",
+          "anchor": "ch17-s01",
+          "label": "17.1 从暴力检索到 ANN：HNSW、IVF 与 PQ"
+        },
+        {
+          "section": "10.1",
+          "anchor": "ch10-s01",
+          "label": "10.1 前向传播、激活函数与反向传播"
+        }
+      ],
+      "polysemy": true,
+      "senses": [
+        {
+          "sense_id": "ann_search",
+          "label": "近似最近邻检索（向量检索加速）",
+          "context_keywords": [
+            "向量",
+            "检索",
+            "FAISS",
+            "hnsw",
+            "召回率",
+            "索引",
+            "相似度",
+            "ANN 算法"
+          ],
+          "summary": "大规模向量库里用可控召回率损失换几十到上千倍查询提速的索引算法，见第 17 章 17.1 节。"
+        },
+        {
+          "sense_id": "artificial_nn",
+          "label": "人工神经网络（深度学习模型）",
+          "context_keywords": [
+            "神经元",
+            "激活函数",
+            "层",
+            "训练",
+            "反向传播",
+            "网络结构"
+          ],
+          "summary": "由多层神经元构成的非线性函数模型，第 10 章讨论其训练与反向传播。"
+        }
+      ]
+    },
+    {
+      "id": "term-api",
+      "anchor": "term-api",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "API",
+      "index_in_kind": 5,
+      "term": "API",
+      "definition": "应用程序接口，软件间按约定参数与格式调用功能的通道，屏蔽内部实现细节（Application Programming Interface）",
+      "summary": "应用程序接口，软件间按约定参数与格式调用功能的通道，屏蔽内部实现细节",
+      "backlinks": [
+        {
+          "section": "15.1",
+          "anchor": "ch15-s01",
+          "label": "15.1 API 请求原理、密钥与响应结构"
+        },
+        {
+          "section": "15.2",
+          "anchor": "ch15-s02",
+          "label": "15.2 多轮对话、流式输出与响应字段"
+        },
+        {
+          "section": "27.2",
+          "anchor": "ch27-s02",
+          "label": "27.2 评测方法：人工评估、LLM 评委与评测基准"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-asi",
+      "anchor": "term-asi",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "ASI",
+      "index_in_kind": 6,
+      "term": "ASI",
+      "definition": "超级人工智能假说，指在几乎所有领域全面超越人类智能的系统，尚属理论推演（Artificial Superintelligence）",
+      "summary": "超级人工智能假说，指在几乎所有领域全面超越人类智能的系统，尚属理论推演",
+      "backlinks": [
+        {
+          "section": "30.1",
+          "anchor": "ch30-s01",
+          "label": "30.1 AGI 的定义与分级"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-asr",
+      "anchor": "term-asr",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "ASR",
+      "index_in_kind": 7,
+      "term": "ASR",
+      "definition": "自动语音识别技术的缩写，把语音转成文字；在安全评测语境中也常作攻击成功率缩写（Automatic Speech Recognition）",
+      "summary": "自动语音识别技术把声音转成文字；安全评测语境中也可指攻击成功率",
+      "backlinks": [
+        {
+          "section": "14.4",
+          "anchor": "ch14-s04",
+          "label": "14.4 多模态的能力边界、幻觉与安全使用"
+        },
+        {
+          "section": "26.2",
+          "anchor": "ch26-s02",
+          "label": "26.2 纵深防护体系与红队测试"
+        }
+      ],
+      "polysemy": true,
+      "senses": [
+        {
+          "sense_id": "speech_rec",
+          "label": "自动语音识别（语音转文字）",
+          "context_keywords": [
+            "语音",
+            "声音",
+            "识别",
+            "音频",
+            "TTS",
+            "转写",
+            "说话"
+          ],
+          "summary": "把语音声波转换成文字序列的技术，语音助手级联方案的第一环，见 14.4 节。"
+        },
+        {
+          "sense_id": "attack_success_rate",
+          "label": "攻击成功率（安全评测指标）",
+          "context_keywords": [
+            "攻击",
+            "越狱",
+            "红队",
+            "注入成功率",
+            "防御",
+            "护栏"
+          ],
+          "summary": "红队或安全评测中攻击样本成功绕过护栏的比例，见 26.2 节红队测试。"
+        }
+      ]
+    },
+    {
+      "id": "term-awq",
+      "anchor": "term-awq",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "AWQ",
+      "index_in_kind": 8,
+      "term": "AWQ",
+      "definition": "激活感知权重量化算法，保护对激活影响大的关键权重以压低模型体积与显存占用（Activation-aware Weight Quantization）",
+      "summary": "激活感知权重量化算法，保护对激活影响大的关键权重以压低模型体积与显存占用",
+      "backlinks": [
+        {
+          "section": "22.2",
+          "anchor": "ch22-s02",
+          "label": "22.2 量化原理、显存估算与硬件选型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-bert",
+      "anchor": "term-bert",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "BERT",
+      "index_in_kind": 9,
+      "term": "BERT",
+      "definition": "双向编码预训练语言模型，用掩码词预测学习上下文表示，擅长文本理解与分类任务（Bidirectional Encoder Representations from Transformers）",
+      "summary": "双向编码预训练语言模型，用掩码词预测学习上下文表示，擅长文本理解与分类任务",
+      "backlinks": [
+        {
+          "section": "11.1",
+          "anchor": "ch11-s01",
+          "label": "11.1 自注意力原理与单头手算"
+        },
+        {
+          "section": "3.3",
+          "anchor": "ch03-s03",
+          "label": "3.3 上下文窗口、记忆与知识截止"
+        },
+        {
+          "section": "3.1",
+          "anchor": "ch03-s01",
+          "label": "3.1 大模型、Token 与训练流程"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-bf16",
+      "anchor": "term-bf16",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "BF16",
+      "index_in_kind": 10,
+      "term": "BF16",
+      "definition": "十六位脑浮点数值格式，指数位与单精度浮点相同故动态范围宽，训练与混合精度推理常用（BFloat16）",
+      "summary": "BF16（十六位脑浮点）数值范围宽且节省显存，是大模型训练常用半精度格式",
+      "backlinks": [
+        {
+          "section": "22.2",
+          "anchor": "ch22-s02",
+          "label": "22.2 量化原理、显存估算与硬件选型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-bpe",
+      "anchor": "term-bpe",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "BPE",
+      "index_in_kind": 11,
+      "term": "BPE",
+      "definition": "字节对编码分词算法，反复合并语料中最高频的相邻字节或字符对形成子词词表（Byte-Pair Encoding）",
+      "summary": "字节对编码分词算法，反复合并语料中最高频的相邻字节或字符对形成子词词表",
+      "backlinks": [
+        {
+          "section": "3.1",
+          "anchor": "ch03-s01",
+          "label": "3.1 大模型、Token 与训练流程"
+        },
+        {
+          "section": "12.4",
+          "anchor": "ch12-s04",
+          "label": "12.4 一句中文进入大模型：五步流程与训练目标小结"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-cai",
+      "anchor": "term-cai",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "CAI",
+      "index_in_kind": 12,
+      "term": "CAI",
+      "definition": "宪法式人工智能，用一组明示原则引导模型自我批评与自我修正，减少人工标注依赖（Constitutional AI）",
+      "summary": "宪法式人工智能，用一组明示原则引导模型自我批评与自我修正，减少人工标注依赖",
+      "backlinks": [],
+      "polysemy": false
+    },
+    {
+      "id": "term-clip",
+      "anchor": "term-clip",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "CLIP",
+      "index_in_kind": 13,
+      "term": "CLIP",
+      "definition": "图文对比预训练模型，用成对图文对比学习把图像与文字映射到同一向量空间（Contrastive Language-Image Pretraining）",
+      "summary": "图文对比预训练模型，用成对图文对比学习把图像与文字映射到同一向量空间",
+      "backlinks": [
+        {
+          "section": "14.1",
+          "anchor": "ch14-s01",
+          "label": "14.1 多模态基础：把不同信号放进同一个向量空间"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-cnn",
+      "anchor": "term-cnn",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "CNN",
+      "index_in_kind": 14,
+      "term": "CNN",
+      "definition": "卷积神经网络，靠局部感受野与权值共享提取图像或网格特征的经典网络结构（Convolutional Neural Network）",
+      "summary": "卷积神经网络，靠局部感受野与权值共享提取图像或网格特征的经典网络结构",
+      "backlinks": [
+        {
+          "section": "13.1",
+          "anchor": "ch13-s01",
+          "label": "13.1 卷积网络、经典架构与 ViT 原理"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-cot",
+      "anchor": "term-cot",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "CoT",
+      "index_in_kind": 15,
+      "term": "CoT",
+      "definition": "思维链提示方法，引导模型先写出中间推理步骤再给出答案，提升复杂推理正确率（Chain-of-Thought）",
+      "summary": "思维链提示方法，引导模型先写出中间推理步骤再给出答案，提升复杂推理正确率",
+      "backlinks": [
+        {
+          "section": "7.1",
+          "anchor": "ch07-s01",
+          "label": "7.1 提示词基础、角色与质量核验"
+        },
+        {
+          "section": "8.1",
+          "anchor": "ch08-s01",
+          "label": "8.1 进阶写法与调用参数"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-dpo",
+      "anchor": "term-dpo",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "DPO",
+      "index_in_kind": 16,
+      "term": "DPO",
+      "definition": "直接偏好优化算法，直接利用偏好对比数据优化策略模型，无需单独训练奖励模型（Direct Preference Optimization）",
+      "summary": "直接偏好优化算法，直接利用偏好对比数据优化策略模型，无需单独训练奖励模型",
+      "backlinks": [
+        {
+          "section": "21.1",
+          "anchor": "ch21-s01",
+          "label": "21.1 偏好数据、奖励模型与 RLHF 流水线"
+        },
+        {
+          "section": "21.3",
+          "anchor": "ch21-s03",
+          "label": "21.3 奖励模型偏差、奖励欺骗与对齐副作用"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-ffn",
+      "anchor": "term-ffn",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "FFN",
+      "index_in_kind": 17,
+      "term": "FFN",
+      "definition": "前馈神经网络层，在 Transformer 每个位置独立做非线性特征变换的核心模块（Feed-Forward Network）",
+      "summary": "前馈神经网络层，在 Transformer 每个位置独立做非线性特征变换的核心模",
+      "backlinks": [
+        {
+          "section": "11.1",
+          "anchor": "ch11-s01",
+          "label": "11.1 自注意力原理与单头手算"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-gan",
+      "anchor": "term-gan",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "GAN",
+      "index_in_kind": 18,
+      "term": "GAN",
+      "definition": "生成对抗网络，让生成器与判别器相互博弈对抗训练，早期常用于高逼真图像生成（Generative Adversarial Network）",
+      "summary": "生成对抗网络，让生成器与判别器相互博弈对抗训练，早期常用于高逼真图像生成",
+      "backlinks": [],
+      "polysemy": false
+    },
+    {
+      "id": "term-gguf",
+      "anchor": "term-gguf",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "GGUF",
+      "index_in_kind": 19,
+      "term": "GGUF",
+      "definition": "本地推理常用模型文件格式，统一打包量化权重与元数据，便于跨处理器与显卡分发加载（GGUF）",
+      "summary": "GGUF 是本地推理常用的模型文件容器格式，便于分发与加载，本身不是量化算法",
+      "backlinks": [
+        {
+          "section": "22.2",
+          "anchor": "ch22-s02",
+          "label": "22.2 量化原理、显存估算与硬件选型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-gpai",
+      "anchor": "term-gpai",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "GPAI",
+      "index_in_kind": 20,
+      "term": "GPAI",
+      "definition": "通用人工智能模型类别，欧盟人工智能法按训练算力与能力风险对其划分特定义务（General-Purpose AI）",
+      "summary": "通用人工智能模型类别，欧盟人工智能法按训练算力与能力风险对其划分特定义务",
+      "backlinks": [],
+      "polysemy": false
+    },
+    {
+      "id": "term-gptq",
+      "anchor": "term-gptq",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "GPTQ",
+      "index_in_kind": 21,
+      "term": "GPTQ",
+      "definition": "基于二阶信息逐层压缩权重的后训练量化方法，把模型权重压到低位宽且精度损失小（GPTQ Quantization）",
+      "summary": "GPTQ 是利用二阶信息逐层压缩权重的后训练量化算法，常用于大模型权重压缩",
+      "backlinks": [
+        {
+          "section": "22.2",
+          "anchor": "ch22-s02",
+          "label": "22.2 量化原理、显存估算与硬件选型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-gpu",
+      "anchor": "term-gpu",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "GPU",
+      "index_in_kind": 22,
+      "term": "GPU",
+      "definition": "图形处理器，擅长大规模并行矩阵与张量运算，是大模型训练与推理的主力硬件（Graphics Processing Unit）",
+      "summary": "图形处理器，擅长大规模并行矩阵与张量运算，是大模型训练与推理的主力硬件",
+      "backlinks": [],
+      "polysemy": false
+    },
+    {
+      "id": "term-grpo",
+      "anchor": "term-grpo",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "GRPO",
+      "index_in_kind": 23,
+      "term": "GRPO",
+      "definition": "组相对策略优化算法，用同组多次采样的相对优势替代价值网络估计，降低训练开销（Group Relative Policy Optimization）",
+      "summary": "组相对策略优化算法，用同组多次采样的相对优势替代价值网络估计",
+      "backlinks": [
+        {
+          "section": "21.1",
+          "anchor": "ch21-s01",
+          "label": "21.1 偏好数据、奖励模型与 RLHF 流水线"
+        },
+        {
+          "section": "21.3",
+          "anchor": "ch21-s03",
+          "label": "21.3 奖励模型偏差、奖励欺骗与对齐副作用"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-hyde",
+      "anchor": "term-hyde",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "HyDE",
+      "index_in_kind": 24,
+      "term": "HyDE",
+      "definition": "假设性文档嵌入检索技巧，先让模型生成假想答案，再用它的向量去检索真实文档（Hypothetical Document Embeddings）",
+      "summary": "假设性文档嵌入检索技巧，先让模型生成假想答案，再用它的向量去检索真实文档",
+      "backlinks": [
+        {
+          "section": "12.1",
+          "anchor": "ch12-s01",
+          "label": "12.1 从分词到词向量：机器怎样表示语言"
+        },
+        {
+          "section": "16.1",
+          "anchor": "ch16-s01",
+          "label": "16.1 RAG 原理、向量语义与文本切分"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-icl",
+      "anchor": "term-icl",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "ICL",
+      "index_in_kind": 25,
+      "term": "ICL",
+      "definition": "上下文学习，模型仅根据提示词中给出的少量示例临时适应新任务，不更新模型权重（In-Context Learning）",
+      "summary": "上下文学习，模型仅根据提示词中给出的少量示例临时适应新任务，不更新模型权重",
+      "backlinks": [
+        {
+          "section": "3.3",
+          "anchor": "ch03-s03",
+          "label": "3.3 上下文窗口、记忆与知识截止"
+        },
+        {
+          "section": "7.1",
+          "anchor": "ch07-s01",
+          "label": "7.1 提示词基础、角色与质量核验"
+        },
+        {
+          "section": "8.1",
+          "anchor": "ch08-s01",
+          "label": "8.1 进阶写法与调用参数"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-json",
+      "anchor": "term-json",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "JSON",
+      "index_in_kind": 26,
+      "term": "JSON",
+      "definition": "轻量级键值数据交换格式，语法简洁跨语言通用，是工具参数与大模型结构化输出首选（JavaScript Object Notation）",
+      "summary": "轻量级键值数据交换格式，语法简洁跨语言通用，是工具参数与大模型结构化输出首选",
+      "backlinks": [
+        {
+          "section": "8.3",
+          "anchor": "ch08-s03",
+          "label": "8.3 结构化输出与 JSON Schema"
+        },
+        {
+          "section": "15.1",
+          "anchor": "ch15-s01",
+          "label": "15.1 API 请求原理、密钥与响应结构"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-kv",
+      "anchor": "term-kv",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "KV",
+      "index_in_kind": 27,
+      "term": "KV",
+      "definition": "自注意力机制中的键向量与值向量统称，缓存历史计算结果可避免逐字重复计算（Key-Value）",
+      "summary": "自注意力机制中的键向量与值向量统称，缓存历史计算结果可避免逐字重复计算",
+      "backlinks": [
+        {
+          "section": "22.2",
+          "anchor": "ch22-s02",
+          "label": "22.2 量化原理、显存估算与硬件选型"
+        },
+        {
+          "section": "11.1",
+          "anchor": "ch11-s01",
+          "label": "11.1 自注意力原理与单头手算"
+        },
+        {
+          "section": "12.1",
+          "anchor": "ch12-s01",
+          "label": "12.1 从分词到词向量：机器怎样表示语言"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-llm",
+      "anchor": "term-llm",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "LLM",
+      "index_in_kind": 28,
+      "term": "LLM",
+      "definition": "大语言模型，用海量文本训练的自回归概率模型，具备通用文本理解与生成能力（Large Language Model）",
+      "summary": "大语言模型，用海量文本训练的自回归概率模型，具备通用文本理解与生成能力",
+      "backlinks": [],
+      "polysemy": false
+    },
+    {
+      "id": "term-lora",
+      "anchor": "term-lora",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "LoRA",
+      "index_in_kind": 29,
+      "term": "LoRA",
+      "definition": "低秩适应微调方法，冻结原始权重只训练注入的低秩增量矩阵，显著降低训练显存（Low-Rank Adaptation）",
+      "summary": "低秩适应微调方法，冻结原始权重只训练注入的低秩增量矩阵，显著降低训练显存",
+      "backlinks": [
+        {
+          "section": "8.2",
+          "anchor": "ch08-s02",
+          "label": "8.2 提示词注入防护与使用边界"
+        },
+        {
+          "section": "26.1",
+          "anchor": "ch26-s01",
+          "label": "26.1 大模型与 AI 应用的攻击面"
+        },
+        {
+          "section": "20.1",
+          "anchor": "ch20-s01",
+          "label": "20.1 路线选择、LoRA 与 QLoRA 原理"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-mcp",
+      "anchor": "term-mcp",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "MCP",
+      "index_in_kind": 30,
+      "term": "MCP",
+      "definition": "模型上下文开放协议，统一大模型连接外部工具、数据源与提示模板的标准接法（Model Context Protocol）",
+      "summary": "模型上下文开放协议，统一大模型连接外部工具、数据源与提示模板的标准接法",
+      "backlinks": [
+        {
+          "section": "18.1",
+          "anchor": "ch18-s01",
+          "label": "18.1 从 LLM 到 Agent：核心能力模块与记忆"
+        },
+        {
+          "section": "18.4",
+          "anchor": "ch18-s04",
+          "label": "18.4 多智能体、工具设计与人机护栏"
+        },
+        {
+          "section": "3.3",
+          "anchor": "ch03-s03",
+          "label": "3.3 上下文窗口、记忆与知识截止"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-mcts",
+      "anchor": "term-mcts",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "MCTS",
+      "index_in_kind": 31,
+      "term": "MCTS",
+      "definition": "蒙特卡洛树搜索算法，通过多轮模拟推演与回传统计平衡探索利用，用于规划决策（Monte Carlo Tree Search）",
+      "summary": "蒙特卡洛树搜索算法，通过多轮模拟推演与回传统计平衡探索利用，用于规划决策",
+      "backlinks": [],
+      "polysemy": false
+    },
+    {
+      "id": "term-mla",
+      "anchor": "term-mla",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "MLA",
+      "index_in_kind": 32,
+      "term": "MLA",
+      "definition": "多头潜在注意力机制，把键值向量压缩到低维空间以降低推理时的缓存显存占用（Multi-head Latent Attention）",
+      "summary": "多头潜在注意力机制，把键值向量压缩到低维空间以降低推理时的缓存显存占用",
+      "backlinks": [
+        {
+          "section": "11.1",
+          "anchor": "ch11-s01",
+          "label": "11.1 自注意力原理与单头手算"
+        },
+        {
+          "section": "12.1",
+          "anchor": "ch12-s01",
+          "label": "12.1 从分词到词向量：机器怎样表示语言"
+        },
+        {
+          "section": "16.1",
+          "anchor": "ch16-s01",
+          "label": "16.1 RAG 原理、向量语义与文本切分"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-moe",
+      "anchor": "term-moe",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "MoE",
+      "index_in_kind": 33,
+      "term": "MoE",
+      "definition": "混合专家稀疏架构，每次前向计算只路由激活少数专家子网络，扩大参数而少增算力（Mixture of Experts）",
+      "summary": "混合专家稀疏架构，每次前向计算只路由激活少数专家子网络，扩大参数而少增算力",
+      "backlinks": [
+        {
+          "section": "22.2",
+          "anchor": "ch22-s02",
+          "label": "22.2 量化原理、显存估算与硬件选型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-mqa",
+      "anchor": "term-mqa",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "MQA",
+      "index_in_kind": 34,
+      "term": "MQA",
+      "definition": "多查询注意力机制，让所有查询头共享同一组键值头，大幅减少缓存与显存带宽占用（Multi-Query Attention）",
+      "summary": "多查询注意力机制，让所有查询头共享同一组键值头，大幅减少缓存与显存带宽占用",
+      "backlinks": [
+        {
+          "section": "11.1",
+          "anchor": "ch11-s01",
+          "label": "11.1 自注意力原理与单头手算"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-ner",
+      "anchor": "term-ner",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "NER",
+      "index_in_kind": 35,
+      "term": "NER",
+      "definition": "命名实体识别任务，从文本中自动找出并归类人名、地名、机构名等专有名词（Named Entity Recognition）",
+      "summary": "命名实体识别任务，从文本中自动找出并归类人名、地名、机构名等专有名词",
+      "backlinks": [],
+      "polysemy": false
+    },
+    {
+      "id": "term-nf4",
+      "anchor": "term-nf4",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "NF4",
+      "index_in_kind": 36,
+      "term": "NF4",
+      "definition": "面向正态分布权重设计的四比特量化数值格式，信息密度高，常用于量化微调（NormalFloat 4-bit）",
+      "summary": "面向正态分布权重设计的四比特量化数值格式，信息密度高，常用于量化微调",
+      "backlinks": [
+        {
+          "section": "22.2",
+          "anchor": "ch22-s02",
+          "label": "22.2 量化原理、显存估算与硬件选型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-ocr",
+      "anchor": "term-ocr",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "OCR",
+      "index_in_kind": 37,
+      "term": "OCR",
+      "definition": "光学字符识别技术，把扫描件或图片中的文字检测并转换成可编辑文本（Optical Character Recognition）",
+      "summary": "光学字符识别技术，把扫描件或图片中的文字检测并转换成可编辑文本",
+      "backlinks": [
+        {
+          "section": "14.4",
+          "anchor": "ch14-s04",
+          "label": "14.4 多模态的能力边界、幻觉与安全使用"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-owasp",
+      "anchor": "term-owasp",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "OWASP",
+      "index_in_kind": 38,
+      "term": "OWASP",
+      "definition": "开放全球应用安全项目组织，其发布的大模型十大安全风险指南是行业安全基线（Open Worldwide Application Security Project）",
+      "summary": "开放全球应用安全项目组织，其发布的大模型十大安全风险指南是行业安全基线",
+      "backlinks": [
+        {
+          "section": "27.2",
+          "anchor": "ch27-s02",
+          "label": "27.2 评测方法：人工评估、LLM 评委与评测基准"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-peft",
+      "anchor": "term-peft",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "PEFT",
+      "index_in_kind": 39,
+      "term": "PEFT",
+      "definition": "参数高效微调方法统称，只训练少量新增或部分参数即可适配下游任务，代表有 LoRA（Parameter-Efficient Fine-Tuning）",
+      "summary": "参数高效微调方法统称，只训练少量新增或部分参数即可适配下游任务",
+      "backlinks": [
+        {
+          "section": "20.1",
+          "anchor": "ch20-s01",
+          "label": "20.1 路线选择、LoRA 与 QLoRA 原理"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-ppl",
+      "anchor": "term-ppl",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "PPL",
+      "index_in_kind": 40,
+      "term": "PPL",
+      "definition": "困惑度指标，衡量语言模型对文本序列的预测意外程度，数值越低说明预测越准（Perplexity）",
+      "summary": "困惑度指标，衡量语言模型对文本序列的预测意外程度，数值越低说明预测越准",
+      "backlinks": [
+        {
+          "section": "27.2",
+          "anchor": "ch27-s02",
+          "label": "27.2 评测方法：人工评估、LLM 评委与评测基准"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-ppo",
+      "anchor": "term-ppo",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "PPO",
+      "index_in_kind": 41,
+      "term": "PPO",
+      "definition": "近端策略优化算法，限制每次策略更新幅度以保持训练稳定，是经典强化学习对齐算法（Proximal Policy Optimization）",
+      "summary": "近端策略优化算法，限制每次策略更新幅度以保持训练稳定，是经典强化学习对齐算法",
+      "backlinks": [
+        {
+          "section": "21.1",
+          "anchor": "ch21-s01",
+          "label": "21.1 偏好数据、奖励模型与 RLHF 流水线"
+        },
+        {
+          "section": "21.3",
+          "anchor": "ch21-s03",
+          "label": "21.3 奖励模型偏差、奖励欺骗与对齐副作用"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-rag",
+      "anchor": "term-rag",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "RAG",
+      "index_in_kind": 42,
+      "term": "RAG",
+      "definition": "检索增强生成技术，先从外部知识库查出相关片段，再交给模型结合证据作答（Retrieval-Augmented Generation）",
+      "summary": "检索增强生成技术，先从外部知识库查出相关片段，再交给模型结合证据作答",
+      "backlinks": [
+        {
+          "section": "16.1",
+          "anchor": "ch16-s01",
+          "label": "16.1 RAG 原理、向量语义与文本切分"
+        },
+        {
+          "section": "16.4",
+          "anchor": "ch16-s04",
+          "label": "16.4 检索进阶、RAG 评估与失败排查"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-rlaif",
+      "anchor": "term-rlaif",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "RLAIF",
+      "index_in_kind": 43,
+      "term": "RLAIF",
+      "definition": "基于人工智能反馈的强化学习，用模型评判替代部分人类偏好标注以降低对齐成本（Reinforcement Learning from AI Feedback）",
+      "summary": "基于人工智能反馈的强化学习，用模型评判替代部分人类偏好标注以降低对齐成本",
+      "backlinks": [
+        {
+          "section": "21.1",
+          "anchor": "ch21-s01",
+          "label": "21.1 偏好数据、奖励模型与 RLHF 流水线"
+        },
+        {
+          "section": "21.3",
+          "anchor": "ch21-s03",
+          "label": "21.3 奖励模型偏差、奖励欺骗与对齐副作用"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-rlhf",
+      "anchor": "term-rlhf",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "RLHF",
+      "index_in_kind": 44,
+      "term": "RLHF",
+      "definition": "基于人类反馈的强化学习，利用人类偏好排序训练奖励模型并对齐大模型行为（Reinforcement Learning from Human Feedback）",
+      "summary": "基于人类反馈的强化学习，利用人类偏好排序训练奖励模型并对齐大模型行为",
+      "backlinks": [
+        {
+          "section": "21.1",
+          "anchor": "ch21-s01",
+          "label": "21.1 偏好数据、奖励模型与 RLHF 流水线"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-rlvr",
+      "anchor": "term-rlvr",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "RLVR",
+      "index_in_kind": 45,
+      "term": "RLVR",
+      "definition": "基于可验证奖励的强化学习，用编译器或规则等客观对错信号替代主观偏好奖励（Reinforcement Learning with Verifiable Rewards）",
+      "summary": "基于可验证奖励的强化学习，用编译器或规则等客观对错信号替代主观偏好奖励",
+      "backlinks": [
+        {
+          "section": "21.1",
+          "anchor": "ch21-s01",
+          "label": "21.1 偏好数据、奖励模型与 RLHF 流水线"
+        },
+        {
+          "section": "21.3",
+          "anchor": "ch21-s03",
+          "label": "21.3 奖励模型偏差、奖励欺骗与对齐副作用"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-rope",
+      "anchor": "term-rope",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "RoPE",
+      "index_in_kind": 46,
+      "term": "RoPE",
+      "definition": "旋转位置编码方法，把查询与键向量按位置旋转特定角度以注入相对位置信息（Rotary Position Embedding）",
+      "summary": "旋转位置编码方法，把查询与键向量按位置旋转特定角度以注入相对位置信息",
+      "backlinks": [
+        {
+          "section": "8.2",
+          "anchor": "ch08-s02",
+          "label": "8.2 提示词注入防护与使用边界"
+        },
+        {
+          "section": "26.1",
+          "anchor": "ch26-s01",
+          "label": "26.1 大模型与 AI 应用的攻击面"
+        },
+        {
+          "section": "12.1",
+          "anchor": "ch12-s01",
+          "label": "12.1 从分词到词向量：机器怎样表示语言"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-rrf",
+      "anchor": "term-rrf",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "RRF",
+      "index_in_kind": 47,
+      "term": "RRF",
+      "definition": "倒数排名融合算法，不依赖原始分数直接按多路检索的名次加权合并排序结果（Reciprocal Rank Fusion）",
+      "summary": "倒数排名融合算法，不依赖原始分数直接按多路检索的名次加权合并排序结果",
+      "backlinks": [],
+      "polysemy": false
+    },
+    {
+      "id": "term-sft",
+      "anchor": "term-sft",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "SFT",
+      "index_in_kind": 48,
+      "term": "SFT",
+      "definition": "监督微调方法，用高质量指令与标准答案示范数据训练模型学会听从指令格式（Supervised Fine-Tuning）",
+      "summary": "监督微调方法，用高质量指令与标准答案示范数据训练模型学会听从指令格式",
+      "backlinks": [
+        {
+          "section": "3.1",
+          "anchor": "ch03-s01",
+          "label": "3.1 大模型、Token 与训练流程"
+        },
+        {
+          "section": "20.2",
+          "anchor": "ch20-s02",
+          "label": "20.2 微调数据：格式、来源与质量"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-sla",
+      "anchor": "term-sla",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "SLA",
+      "index_in_kind": 49,
+      "term": "SLA",
+      "definition": "服务等级协议，服务商与客户书面约定的可用性、延迟指标及未达标的赔偿条款（Service Level Agreement）",
+      "summary": "服务等级协议，服务商与客户书面约定的可用性、延迟指标及未达标的赔偿条款",
+      "backlinks": [],
+      "polysemy": false
+    },
+    {
+      "id": "term-slo",
+      "anchor": "term-slo",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "SLO",
+      "index_in_kind": 50,
+      "term": "SLO",
+      "definition": "服务等级目标，团队内部设定并持续监控的错误率、延迟与可用性量化目标（Service Level Objective）",
+      "summary": "服务等级目标，团队内部设定并持续监控的错误率、延迟与可用性量化目标",
+      "backlinks": [
+        {
+          "section": "22.2",
+          "anchor": "ch22-s02",
+          "label": "22.2 量化原理、显存估算与硬件选型"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-tpot",
+      "anchor": "term-tpot",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "TPOT",
+      "index_in_kind": 51,
+      "term": "TPOT",
+      "definition": "单 Token 输出间隔指标，衡量流式生成中相邻输出之间的平均耗时，反映打字速度（Time Per Output Token）",
+      "summary": "单 Token 输出间隔指标，衡量流式生成中相邻输出之间的平均耗时",
+      "backlinks": [
+        {
+          "section": "3.1",
+          "anchor": "ch03-s01",
+          "label": "3.1 大模型、Token 与训练流程"
+        },
+        {
+          "section": "12.4",
+          "anchor": "ch12-s04",
+          "label": "12.4 一句中文进入大模型：五步流程与训练目标小结"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-ttft",
+      "anchor": "term-ttft",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "TTFT",
+      "index_in_kind": 52,
+      "term": "TTFT",
+      "definition": "首字延迟指标，从客户端发出请求到收到模型第一个输出 Token 所经历的时间（Time To First Token）",
+      "summary": "首字延迟指标，从客户端发出请求到收到模型第一个输出 Token 所经历的时间",
+      "backlinks": [
+        {
+          "section": "3.1",
+          "anchor": "ch03-s01",
+          "label": "3.1 大模型、Token 与训练流程"
+        },
+        {
+          "section": "12.4",
+          "anchor": "ch12-s04",
+          "label": "12.4 一句中文进入大模型：五步流程与训练目标小结"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-tts",
+      "anchor": "term-tts",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "TTS",
+      "index_in_kind": 53,
+      "term": "TTS",
+      "definition": "文本转语音合成技术，把输入文字转换成自然可懂且富有韵律的人声音频（Text-to-Speech）",
+      "summary": "文本转语音合成技术，把输入文字转换成自然可懂且富有韵律的人声音频",
+      "backlinks": [
+        {
+          "section": "14.3",
+          "anchor": "ch14-s03",
+          "label": "14.3 语音、视频生成与实时语音交互"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-vit",
+      "anchor": "term-vit",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "ViT",
+      "index_in_kind": 54,
+      "term": "ViT",
+      "definition": "视觉 Transformer 模型，把图像切成小块当作 Token 序列送入自注意力编码器处理（Vision Transformer）",
+      "summary": "视觉 Transformer 模型，把图像切成小块当作 Token 序列送入自注",
+      "backlinks": [
+        {
+          "section": "11.1",
+          "anchor": "ch11-s01",
+          "label": "11.1 自注意力原理与单头手算"
+        },
+        {
+          "section": "3.1",
+          "anchor": "ch03-s01",
+          "label": "3.1 大模型、Token 与训练流程"
+        },
+        {
+          "section": "12.4",
+          "anchor": "ch12-s04",
+          "label": "12.4 一句中文进入大模型：五步流程与训练目标小结"
+        }
+      ],
+      "polysemy": false
+    },
+    {
+      "id": "term-xai",
+      "anchor": "term-xai",
+      "kind": "abbreviation",
+      "category": "英文缩写",
+      "category_heading": "英文缩写速查（按字母序）",
+      "category_code": "abbr",
+      "abbr": "XAI",
+      "index_in_kind": 55,
+      "term": "XAI",
+      "definition": "可解释人工智能领域统称，研究如何解释模型内部机制与单次决策的依据（Explainable AI）",
+      "summary": "可解释人工智能领域统称，研究如何解释模型内部机制与单次决策的依据",
+      "backlinks": [],
+      "polysemy": false
+    }
+  ]
+}

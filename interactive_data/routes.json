@@ -1,0 +1,2473 @@
+{
+  "version": "2.0",
+  "anchor": "roadmap",
+  "html_section_id": "roadmap",
+  "source": "v2_stage/_front.md《路线图：按你的目标选读法》",
+  "fixed_pages": [
+    {
+      "anchor": "preface",
+      "label": "序言"
+    },
+    {
+      "anchor": "roadmap",
+      "label": "路线图：按你的目标选读法"
+    },
+    {
+      "anchor": "toc",
+      "label": "目录"
+    },
+    {
+      "anchor": "epilogue",
+      "label": "结语"
+    },
+    {
+      "anchor": "appendix",
+      "label": "附录：常用 AI 名词速查"
+    },
+    {
+      "anchor": "references",
+      "label": "参考来源"
+    }
+  ],
+  "routes": [
+    {
+      "id": "A",
+      "code": "A",
+      "name": "路线 A · 普及应用",
+      "audience": "零基础读者、职场通识与管理者",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        25
+      ],
+      "optional_chapters": [
+        28
+      ],
+      "key_chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        25
+      ],
+      "outcome": "会用主流 AI 工具提效，掌握提示词与核验方法，守住法律伦理安全底线",
+      "estimated_time": "约30–40小时（估算）",
+      "range_text": "第1–9章 + 第25章（法律伦理安全底线），可另选第28章",
+      "chapter_details": [
+        {
+          "chapter": 1,
+          "anchor": "ch1",
+          "title": "第1章 AI 是什么：能做什么，不能做什么",
+          "section_count": 5,
+          "section_anchors": [
+            {
+              "anchor": "ch01-s01",
+              "section": "1.1",
+              "label": "1.1 AI 的定义、分级与发展脉络"
+            },
+            {
+              "anchor": "ch01-s02",
+              "section": "1.2",
+              "label": "1.2 能力边界、认知误区与可靠性自查"
+            },
+            {
+              "anchor": "ch01-s03",
+              "section": "1.3",
+              "label": "1.3 AI、机器学习与大模型概念关系"
+            },
+            {
+              "anchor": "ch01-s04",
+              "section": "1.4",
+              "label": "1.4 拆解 AI 应用"
+            },
+            {
+              "anchor": "ch01-s05",
+              "section": "1.5",
+              "label": "1.5 读懂 AI 新闻"
+            }
+          ]
+        },
+        {
+          "chapter": 2,
+          "anchor": "ch2",
+          "title": "第2章 AI 是怎么工作的",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch02-s01",
+              "section": "2.1",
+              "label": "2.1 神经网络、训练与学习范式"
+            },
+            {
+              "anchor": "ch02-s02",
+              "section": "2.2",
+              "label": "2.2 生成流程、注意力与采样随机性"
+            },
+            {
+              "anchor": "ch02-s03",
+              "section": "2.3",
+              "label": "2.3 幻觉成因与核验方法"
+            },
+            {
+              "anchor": "ch02-s04",
+              "section": "2.4",
+              "label": "2.4 梯度下降与泛化：模型怎样从数据中学"
+            }
+          ]
+        },
+        {
+          "chapter": 3,
+          "anchor": "ch3",
+          "title": "第3章 大模型与核心概念地图",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch03-s01",
+              "section": "3.1",
+              "label": "3.1 大模型、Token 与训练流程"
+            },
+            {
+              "anchor": "ch03-s02",
+              "section": "3.2",
+              "label": "3.2 模型规格、量化与命名解读"
+            },
+            {
+              "anchor": "ch03-s03",
+              "section": "3.3",
+              "label": "3.3 上下文窗口、记忆与知识截止"
+            },
+            {
+              "anchor": "ch03-s04",
+              "section": "3.4",
+              "label": "3.4 核心概念关系、速查与学习路径"
+            }
+          ]
+        },
+        {
+          "chapter": 4,
+          "anchor": "ch4",
+          "title": "第4章 AI 能帮你做什么：场景与方法论",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch04-s01",
+              "section": "4.1",
+              "label": "4.1 六大高频场景与岗位用法"
+            },
+            {
+              "anchor": "ch04-s02",
+              "section": "4.2",
+              "label": "4.2 四步筛选、统一打分与省时测算"
+            },
+            {
+              "anchor": "ch04-s03",
+              "section": "4.3",
+              "label": "4.3 三种人机分工与谨慎边界"
+            },
+            {
+              "anchor": "ch04-s04",
+              "section": "4.4",
+              "label": "4.4 一周试点计划"
+            }
+          ]
+        },
+        {
+          "chapter": 5,
+          "anchor": "ch5",
+          "title": "第5章 AI 工具地图与选型",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch05-s01",
+              "section": "5.1",
+              "label": "5.1 AI 工具地图与常见形态"
+            },
+            {
+              "anchor": "ch05-s02",
+              "section": "5.2",
+              "label": "5.2 选型原则与三步试用法"
+            },
+            {
+              "anchor": "ch05-s03",
+              "section": "5.3",
+              "label": "5.3 数据、权限与成本的三张检查单"
+            },
+            {
+              "anchor": "ch05-s04",
+              "section": "5.4",
+              "label": "5.4 防追新焦虑与数据备份"
+            }
+          ]
+        },
+        {
+          "chapter": 6,
+          "anchor": "ch6",
+          "title": "第6章 选对模型：任务、预算与平台",
+          "section_count": 5,
+          "section_anchors": [
+            {
+              "anchor": "ch06-s01",
+              "section": "6.1",
+              "label": "6.1 任务需求与同门模型档位"
+            },
+            {
+              "anchor": "ch06-s02",
+              "section": "6.2",
+              "label": "6.2 国外厂商的能力、价格与限制"
+            },
+            {
+              "anchor": "ch06-s03",
+              "section": "6.3",
+              "label": "6.3 起步候选与速查矩阵"
+            },
+            {
+              "anchor": "ch06-s04",
+              "section": "6.4",
+              "label": "6.4 成本核算与预算口径"
+            },
+            {
+              "anchor": "ch06-s05",
+              "section": "6.5",
+              "label": "6.5 数据边界、平台选择与试用闭环"
+            }
+          ]
+        },
+        {
+          "chapter": 7,
+          "anchor": "ch7",
+          "title": "第7章 Prompt 基础：让 AI 准确理解你",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch07-s01",
+              "section": "7.1",
+              "label": "7.1 提示词基础、角色与质量核验"
+            },
+            {
+              "anchor": "ch07-s02",
+              "section": "7.2",
+              "label": "7.2 提示词构建示例与实用写法"
+            },
+            {
+              "anchor": "ch07-s03",
+              "section": "7.3",
+              "label": "7.3 多轮追问与模糊要求细化"
+            },
+            {
+              "anchor": "ch07-s04",
+              "section": "7.4",
+              "label": "7.4 提示词自检与先追问后回答"
+            }
+          ]
+        },
+        {
+          "chapter": 8,
+          "anchor": "ch8",
+          "title": "第8章 Prompt 工程进阶：从提示词到可控输出",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch08-s01",
+              "section": "8.1",
+              "label": "8.1 进阶写法与调用参数"
+            },
+            {
+              "anchor": "ch08-s02",
+              "section": "8.2",
+              "label": "8.2 提示词注入防护与使用边界"
+            },
+            {
+              "anchor": "ch08-s03",
+              "section": "8.3",
+              "label": "8.3 结构化输出与 JSON Schema"
+            },
+            {
+              "anchor": "ch08-s04",
+              "section": "8.4",
+              "label": "8.4 测试集、复现与版本管理"
+            }
+          ]
+        },
+        {
+          "chapter": 9,
+          "anchor": "ch9",
+          "title": "第9章 角色设定与模板库",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch09-s01",
+              "section": "9.1",
+              "label": "9.1 四类角色视角与常用任务模板"
+            },
+            {
+              "anchor": "ch09-s02",
+              "section": "9.2",
+              "label": "9.2 事实区分、模板示例与个人模板库建设"
+            },
+            {
+              "anchor": "ch09-s03",
+              "section": "9.3",
+              "label": "9.3 模板的适用边界"
+            },
+            {
+              "anchor": "ch09-s04",
+              "section": "9.4",
+              "label": "9.4 周报模板实例与团队规范"
+            }
+          ]
+        },
+        {
+          "chapter": 25,
+          "anchor": "ch25",
+          "title": "第25章 AI 伦理与安全入门",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch25-s01",
+              "section": "25.1",
+              "label": "25.1 AI 伦理议题与三方责任归属"
+            },
+            {
+              "anchor": "ch25-s02",
+              "section": "25.2",
+              "label": "25.2 个人日常防护与 AI 素养"
+            },
+            {
+              "anchor": "ch25-s03",
+              "section": "25.3",
+              "label": "25.3 算法偏见、公平口径与招聘筛选"
+            },
+            {
+              "anchor": "ch25-s04",
+              "section": "25.4",
+              "label": "25.4 透明、解释与申诉工具箱"
+            }
+          ]
+        }
+      ],
+      "optional_chapter_details": [
+        {
+          "chapter": 28,
+          "anchor": "ch28",
+          "title": "第28章 AI 产品设计：概率时代的产品思维",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch28-s01",
+              "section": "28.1",
+              "label": "28.1 概率系统的设计起点：从确定性到不确定性"
+            },
+            {
+              "anchor": "ch28-s02",
+              "section": "28.2",
+              "label": "28.2 建立用户信任：透明、控制与产品验证流程"
+            },
+            {
+              "anchor": "ch28-s03",
+              "section": "28.3",
+              "label": "28.3 交互与失败兜底：渐进披露、反馈与降级体验"
+            },
+            {
+              "anchor": "ch28-s04",
+              "section": "28.4",
+              "label": "28.4 测量与迭代：指标、A/B 测试与持续评估"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "code": "B",
+      "name": "路线 B · 应用开发",
+      "audience": "想动手做工具、脚本与智能体的读者",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "optional_chapters": [
+        23
+      ],
+      "key_chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "outcome": "会调 API、搭 RAG 知识库与工作流智能体，做出能跑起来的小工具",
+      "estimated_time": "约60–85小时（估算）",
+      "range_text": "第1–9章 + 第15–19章（有精力加第23章部署概念）",
+      "chapter_details": [
+        {
+          "chapter": 1,
+          "anchor": "ch1",
+          "title": "第1章 AI 是什么：能做什么，不能做什么",
+          "section_count": 5,
+          "section_anchors": [
+            {
+              "anchor": "ch01-s01",
+              "section": "1.1",
+              "label": "1.1 AI 的定义、分级与发展脉络"
+            },
+            {
+              "anchor": "ch01-s02",
+              "section": "1.2",
+              "label": "1.2 能力边界、认知误区与可靠性自查"
+            },
+            {
+              "anchor": "ch01-s03",
+              "section": "1.3",
+              "label": "1.3 AI、机器学习与大模型概念关系"
+            },
+            {
+              "anchor": "ch01-s04",
+              "section": "1.4",
+              "label": "1.4 拆解 AI 应用"
+            },
+            {
+              "anchor": "ch01-s05",
+              "section": "1.5",
+              "label": "1.5 读懂 AI 新闻"
+            }
+          ]
+        },
+        {
+          "chapter": 2,
+          "anchor": "ch2",
+          "title": "第2章 AI 是怎么工作的",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch02-s01",
+              "section": "2.1",
+              "label": "2.1 神经网络、训练与学习范式"
+            },
+            {
+              "anchor": "ch02-s02",
+              "section": "2.2",
+              "label": "2.2 生成流程、注意力与采样随机性"
+            },
+            {
+              "anchor": "ch02-s03",
+              "section": "2.3",
+              "label": "2.3 幻觉成因与核验方法"
+            },
+            {
+              "anchor": "ch02-s04",
+              "section": "2.4",
+              "label": "2.4 梯度下降与泛化：模型怎样从数据中学"
+            }
+          ]
+        },
+        {
+          "chapter": 3,
+          "anchor": "ch3",
+          "title": "第3章 大模型与核心概念地图",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch03-s01",
+              "section": "3.1",
+              "label": "3.1 大模型、Token 与训练流程"
+            },
+            {
+              "anchor": "ch03-s02",
+              "section": "3.2",
+              "label": "3.2 模型规格、量化与命名解读"
+            },
+            {
+              "anchor": "ch03-s03",
+              "section": "3.3",
+              "label": "3.3 上下文窗口、记忆与知识截止"
+            },
+            {
+              "anchor": "ch03-s04",
+              "section": "3.4",
+              "label": "3.4 核心概念关系、速查与学习路径"
+            }
+          ]
+        },
+        {
+          "chapter": 4,
+          "anchor": "ch4",
+          "title": "第4章 AI 能帮你做什么：场景与方法论",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch04-s01",
+              "section": "4.1",
+              "label": "4.1 六大高频场景与岗位用法"
+            },
+            {
+              "anchor": "ch04-s02",
+              "section": "4.2",
+              "label": "4.2 四步筛选、统一打分与省时测算"
+            },
+            {
+              "anchor": "ch04-s03",
+              "section": "4.3",
+              "label": "4.3 三种人机分工与谨慎边界"
+            },
+            {
+              "anchor": "ch04-s04",
+              "section": "4.4",
+              "label": "4.4 一周试点计划"
+            }
+          ]
+        },
+        {
+          "chapter": 5,
+          "anchor": "ch5",
+          "title": "第5章 AI 工具地图与选型",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch05-s01",
+              "section": "5.1",
+              "label": "5.1 AI 工具地图与常见形态"
+            },
+            {
+              "anchor": "ch05-s02",
+              "section": "5.2",
+              "label": "5.2 选型原则与三步试用法"
+            },
+            {
+              "anchor": "ch05-s03",
+              "section": "5.3",
+              "label": "5.3 数据、权限与成本的三张检查单"
+            },
+            {
+              "anchor": "ch05-s04",
+              "section": "5.4",
+              "label": "5.4 防追新焦虑与数据备份"
+            }
+          ]
+        },
+        {
+          "chapter": 6,
+          "anchor": "ch6",
+          "title": "第6章 选对模型：任务、预算与平台",
+          "section_count": 5,
+          "section_anchors": [
+            {
+              "anchor": "ch06-s01",
+              "section": "6.1",
+              "label": "6.1 任务需求与同门模型档位"
+            },
+            {
+              "anchor": "ch06-s02",
+              "section": "6.2",
+              "label": "6.2 国外厂商的能力、价格与限制"
+            },
+            {
+              "anchor": "ch06-s03",
+              "section": "6.3",
+              "label": "6.3 起步候选与速查矩阵"
+            },
+            {
+              "anchor": "ch06-s04",
+              "section": "6.4",
+              "label": "6.4 成本核算与预算口径"
+            },
+            {
+              "anchor": "ch06-s05",
+              "section": "6.5",
+              "label": "6.5 数据边界、平台选择与试用闭环"
+            }
+          ]
+        },
+        {
+          "chapter": 7,
+          "anchor": "ch7",
+          "title": "第7章 Prompt 基础：让 AI 准确理解你",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch07-s01",
+              "section": "7.1",
+              "label": "7.1 提示词基础、角色与质量核验"
+            },
+            {
+              "anchor": "ch07-s02",
+              "section": "7.2",
+              "label": "7.2 提示词构建示例与实用写法"
+            },
+            {
+              "anchor": "ch07-s03",
+              "section": "7.3",
+              "label": "7.3 多轮追问与模糊要求细化"
+            },
+            {
+              "anchor": "ch07-s04",
+              "section": "7.4",
+              "label": "7.4 提示词自检与先追问后回答"
+            }
+          ]
+        },
+        {
+          "chapter": 8,
+          "anchor": "ch8",
+          "title": "第8章 Prompt 工程进阶：从提示词到可控输出",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch08-s01",
+              "section": "8.1",
+              "label": "8.1 进阶写法与调用参数"
+            },
+            {
+              "anchor": "ch08-s02",
+              "section": "8.2",
+              "label": "8.2 提示词注入防护与使用边界"
+            },
+            {
+              "anchor": "ch08-s03",
+              "section": "8.3",
+              "label": "8.3 结构化输出与 JSON Schema"
+            },
+            {
+              "anchor": "ch08-s04",
+              "section": "8.4",
+              "label": "8.4 测试集、复现与版本管理"
+            }
+          ]
+        },
+        {
+          "chapter": 9,
+          "anchor": "ch9",
+          "title": "第9章 角色设定与模板库",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch09-s01",
+              "section": "9.1",
+              "label": "9.1 四类角色视角与常用任务模板"
+            },
+            {
+              "anchor": "ch09-s02",
+              "section": "9.2",
+              "label": "9.2 事实区分、模板示例与个人模板库建设"
+            },
+            {
+              "anchor": "ch09-s03",
+              "section": "9.3",
+              "label": "9.3 模板的适用边界"
+            },
+            {
+              "anchor": "ch09-s04",
+              "section": "9.4",
+              "label": "9.4 周报模板实例与团队规范"
+            }
+          ]
+        },
+        {
+          "chapter": 15,
+          "anchor": "ch15",
+          "title": "第15章 AI API 开发：把 AI 接进程序",
+          "section_count": 6,
+          "section_anchors": [
+            {
+              "anchor": "ch15-s01",
+              "section": "15.1",
+              "label": "15.1 API 请求原理、密钥与响应结构"
+            },
+            {
+              "anchor": "ch15-s02",
+              "section": "15.2",
+              "label": "15.2 多轮对话、流式输出与响应字段"
+            },
+            {
+              "anchor": "ch15-s03",
+              "section": "15.3",
+              "label": "15.3 接口兼容与模型服务选择"
+            },
+            {
+              "anchor": "ch15-s04",
+              "section": "15.4",
+              "label": "15.4 生产可靠性：超时、重试、限流与结构化兜底"
+            },
+            {
+              "anchor": "ch15-s05",
+              "section": "15.5",
+              "label": "15.5 成本优化与上线观测"
+            },
+            {
+              "anchor": "ch15-s06",
+              "section": "15.6",
+              "label": "15.6 贯穿案例进展：个人资料问答系统（第 1 阶段：全文直答）"
+            }
+          ]
+        },
+        {
+          "chapter": 16,
+          "anchor": "ch16",
+          "title": "第16章 RAG 检索增强：让 AI 回答自己的问题",
+          "section_count": 5,
+          "section_anchors": [
+            {
+              "anchor": "ch16-s01",
+              "section": "16.1",
+              "label": "16.1 RAG 原理、向量语义与文本切分"
+            },
+            {
+              "anchor": "ch16-s02",
+              "section": "16.2",
+              "label": "16.2 RAG 适用边界与本地知识库实战"
+            },
+            {
+              "anchor": "ch16-s03",
+              "section": "16.3",
+              "label": "16.3 建库工程规范与知识维护"
+            },
+            {
+              "anchor": "ch16-s04",
+              "section": "16.4",
+              "label": "16.4 检索进阶、RAG 评估与失败排查"
+            },
+            {
+              "anchor": "ch16-s05",
+              "section": "16.5",
+              "label": "16.5 贯穿案例进展：个人资料问答系统（第 2 阶段：知识库检索）"
+            }
+          ]
+        },
+        {
+          "chapter": 17,
+          "anchor": "ch17",
+          "title": "第17章 向量数据库：RAG 的底座",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch17-s01",
+              "section": "17.1",
+              "label": "17.1 从暴力检索到 ANN：HNSW、IVF 与 PQ"
+            },
+            {
+              "anchor": "ch17-s02",
+              "section": "17.2",
+              "label": "17.2 向量存储方案与最小索引示例"
+            },
+            {
+              "anchor": "ch17-s03",
+              "section": "17.3",
+              "label": "17.3 索引内存估算、数据同步与运维"
+            },
+            {
+              "anchor": "ch17-s04",
+              "section": "17.4",
+              "label": "17.4 贯穿案例进展：个人资料问答系统（第 3 阶段：向量索引与权限）"
+            }
+          ]
+        },
+        {
+          "chapter": 18,
+          "anchor": "ch18",
+          "title": "第18章 AI Agent 智能体：从军师到执行者",
+          "section_count": 5,
+          "section_anchors": [
+            {
+              "anchor": "ch18-s01",
+              "section": "18.1",
+              "label": "18.1 从 LLM 到 Agent：核心能力模块与记忆"
+            },
+            {
+              "anchor": "ch18-s02",
+              "section": "18.2",
+              "label": "18.2 规划模式、ReAct 循环与 Function Calling"
+            },
+            {
+              "anchor": "ch18-s03",
+              "section": "18.3",
+              "label": "18.3 Skill 与 MCP：经验封装与工具连接"
+            },
+            {
+              "anchor": "ch18-s04",
+              "section": "18.4",
+              "label": "18.4 多智能体、工具设计与人机护栏"
+            },
+            {
+              "anchor": "ch18-s05",
+              "section": "18.5",
+              "label": "18.5 贯穿案例进展：个人资料问答系统（第 4 阶段：工具与智能体）"
+            }
+          ]
+        },
+        {
+          "chapter": 19,
+          "anchor": "ch19",
+          "title": "第19章 工作流自动化：不写代码也能编排 AI",
+          "section_count": 5,
+          "section_anchors": [
+            {
+              "anchor": "ch19-s01",
+              "section": "19.1",
+              "label": "19.1 工作流思维：Graph、State 与 Loop"
+            },
+            {
+              "anchor": "ch19-s02",
+              "section": "19.2",
+              "label": "19.2 平台选型与触发连接：Webhook、轮询与代码兜底"
+            },
+            {
+              "anchor": "ch19-s03",
+              "section": "19.3",
+              "label": "19.3 幂等、重试与失败恢复"
+            },
+            {
+              "anchor": "ch19-s04",
+              "section": "19.4",
+              "label": "19.4 模板起步、可观测与上线治理"
+            },
+            {
+              "anchor": "ch19-s05",
+              "section": "19.5",
+              "label": "19.5 贯穿案例进展：个人资料问答系统（第 5 阶段：工作流编排）"
+            }
+          ]
+        }
+      ],
+      "optional_chapter_details": [
+        {
+          "chapter": 23,
+          "anchor": "ch23",
+          "title": "第23章 工程化部署：从能跑到好用",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch23-s01",
+              "section": "23.1",
+              "label": "23.1 性能指标与压测口径"
+            },
+            {
+              "anchor": "ch23-s02",
+              "section": "23.2",
+              "label": "23.2 推理加速与接口封装"
+            },
+            {
+              "anchor": "ch23-s03",
+              "section": "23.3",
+              "label": "23.3 网关治理、缓存、降级与观测"
+            },
+            {
+              "anchor": "ch23-s04",
+              "section": "23.4",
+              "label": "23.4 灰度发布、版本回退与发布核对"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "code": "C",
+      "name": "路线 C · 工程落地",
+      "audience": "算法、后端与平台工程、微调部署方向读者",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "optional_chapters": [],
+      "key_chapters": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        20,
+        21,
+        22,
+        23,
+        24,
+        26,
+        27
+      ],
+      "outcome": "打通原理、微调、对齐、部署与上线评测的完整工程链路",
+      "estimated_time": "约160–220小时（估算）",
+      "range_text": "第1–27章顺序读（重点 10–14、20–24、26–27）",
+      "chapter_details": [
+        {
+          "chapter": 1,
+          "anchor": "ch1",
+          "title": "第1章 AI 是什么：能做什么，不能做什么",
+          "section_count": 5,
+          "section_anchors": [
+            {
+              "anchor": "ch01-s01",
+              "section": "1.1",
+              "label": "1.1 AI 的定义、分级与发展脉络"
+            },
+            {
+              "anchor": "ch01-s02",
+              "section": "1.2",
+              "label": "1.2 能力边界、认知误区与可靠性自查"
+            },
+            {
+              "anchor": "ch01-s03",
+              "section": "1.3",
+              "label": "1.3 AI、机器学习与大模型概念关系"
+            },
+            {
+              "anchor": "ch01-s04",
+              "section": "1.4",
+              "label": "1.4 拆解 AI 应用"
+            },
+            {
+              "anchor": "ch01-s05",
+              "section": "1.5",
+              "label": "1.5 读懂 AI 新闻"
+            }
+          ]
+        },
+        {
+          "chapter": 2,
+          "anchor": "ch2",
+          "title": "第2章 AI 是怎么工作的",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch02-s01",
+              "section": "2.1",
+              "label": "2.1 神经网络、训练与学习范式"
+            },
+            {
+              "anchor": "ch02-s02",
+              "section": "2.2",
+              "label": "2.2 生成流程、注意力与采样随机性"
+            },
+            {
+              "anchor": "ch02-s03",
+              "section": "2.3",
+              "label": "2.3 幻觉成因与核验方法"
+            },
+            {
+              "anchor": "ch02-s04",
+              "section": "2.4",
+              "label": "2.4 梯度下降与泛化：模型怎样从数据中学"
+            }
+          ]
+        },
+        {
+          "chapter": 3,
+          "anchor": "ch3",
+          "title": "第3章 大模型与核心概念地图",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch03-s01",
+              "section": "3.1",
+              "label": "3.1 大模型、Token 与训练流程"
+            },
+            {
+              "anchor": "ch03-s02",
+              "section": "3.2",
+              "label": "3.2 模型规格、量化与命名解读"
+            },
+            {
+              "anchor": "ch03-s03",
+              "section": "3.3",
+              "label": "3.3 上下文窗口、记忆与知识截止"
+            },
+            {
+              "anchor": "ch03-s04",
+              "section": "3.4",
+              "label": "3.4 核心概念关系、速查与学习路径"
+            }
+          ]
+        },
+        {
+          "chapter": 4,
+          "anchor": "ch4",
+          "title": "第4章 AI 能帮你做什么：场景与方法论",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch04-s01",
+              "section": "4.1",
+              "label": "4.1 六大高频场景与岗位用法"
+            },
+            {
+              "anchor": "ch04-s02",
+              "section": "4.2",
+              "label": "4.2 四步筛选、统一打分与省时测算"
+            },
+            {
+              "anchor": "ch04-s03",
+              "section": "4.3",
+              "label": "4.3 三种人机分工与谨慎边界"
+            },
+            {
+              "anchor": "ch04-s04",
+              "section": "4.4",
+              "label": "4.4 一周试点计划"
+            }
+          ]
+        },
+        {
+          "chapter": 5,
+          "anchor": "ch5",
+          "title": "第5章 AI 工具地图与选型",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch05-s01",
+              "section": "5.1",
+              "label": "5.1 AI 工具地图与常见形态"
+            },
+            {
+              "anchor": "ch05-s02",
+              "section": "5.2",
+              "label": "5.2 选型原则与三步试用法"
+            },
+            {
+              "anchor": "ch05-s03",
+              "section": "5.3",
+              "label": "5.3 数据、权限与成本的三张检查单"
+            },
+            {
+              "anchor": "ch05-s04",
+              "section": "5.4",
+              "label": "5.4 防追新焦虑与数据备份"
+            }
+          ]
+        },
+        {
+          "chapter": 6,
+          "anchor": "ch6",
+          "title": "第6章 选对模型：任务、预算与平台",
+          "section_count": 5,
+          "section_anchors": [
+            {
+              "anchor": "ch06-s01",
+              "section": "6.1",
+              "label": "6.1 任务需求与同门模型档位"
+            },
+            {
+              "anchor": "ch06-s02",
+              "section": "6.2",
+              "label": "6.2 国外厂商的能力、价格与限制"
+            },
+            {
+              "anchor": "ch06-s03",
+              "section": "6.3",
+              "label": "6.3 起步候选与速查矩阵"
+            },
+            {
+              "anchor": "ch06-s04",
+              "section": "6.4",
+              "label": "6.4 成本核算与预算口径"
+            },
+            {
+              "anchor": "ch06-s05",
+              "section": "6.5",
+              "label": "6.5 数据边界、平台选择与试用闭环"
+            }
+          ]
+        },
+        {
+          "chapter": 7,
+          "anchor": "ch7",
+          "title": "第7章 Prompt 基础：让 AI 准确理解你",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch07-s01",
+              "section": "7.1",
+              "label": "7.1 提示词基础、角色与质量核验"
+            },
+            {
+              "anchor": "ch07-s02",
+              "section": "7.2",
+              "label": "7.2 提示词构建示例与实用写法"
+            },
+            {
+              "anchor": "ch07-s03",
+              "section": "7.3",
+              "label": "7.3 多轮追问与模糊要求细化"
+            },
+            {
+              "anchor": "ch07-s04",
+              "section": "7.4",
+              "label": "7.4 提示词自检与先追问后回答"
+            }
+          ]
+        },
+        {
+          "chapter": 8,
+          "anchor": "ch8",
+          "title": "第8章 Prompt 工程进阶：从提示词到可控输出",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch08-s01",
+              "section": "8.1",
+              "label": "8.1 进阶写法与调用参数"
+            },
+            {
+              "anchor": "ch08-s02",
+              "section": "8.2",
+              "label": "8.2 提示词注入防护与使用边界"
+            },
+            {
+              "anchor": "ch08-s03",
+              "section": "8.3",
+              "label": "8.3 结构化输出与 JSON Schema"
+            },
+            {
+              "anchor": "ch08-s04",
+              "section": "8.4",
+              "label": "8.4 测试集、复现与版本管理"
+            }
+          ]
+        },
+        {
+          "chapter": 9,
+          "anchor": "ch9",
+          "title": "第9章 角色设定与模板库",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch09-s01",
+              "section": "9.1",
+              "label": "9.1 四类角色视角与常用任务模板"
+            },
+            {
+              "anchor": "ch09-s02",
+              "section": "9.2",
+              "label": "9.2 事实区分、模板示例与个人模板库建设"
+            },
+            {
+              "anchor": "ch09-s03",
+              "section": "9.3",
+              "label": "9.3 模板的适用边界"
+            },
+            {
+              "anchor": "ch09-s04",
+              "section": "9.4",
+              "label": "9.4 周报模板实例与团队规范"
+            }
+          ]
+        },
+        {
+          "chapter": 10,
+          "anchor": "ch10",
+          "title": "第10章 深度学习基础：原理地基",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch10-s01",
+              "section": "10.1",
+              "label": "10.1 前向传播、激活函数与反向传播"
+            },
+            {
+              "anchor": "ch10-s02",
+              "section": "10.2",
+              "label": "10.2 最小多层感知机实战与算力底座"
+            },
+            {
+              "anchor": "ch10-s03",
+              "section": "10.3",
+              "label": "10.3 优化器、过拟合与训练排错"
+            },
+            {
+              "anchor": "ch10-s04",
+              "section": "10.4",
+              "label": "10.4 深度学习发展简史与复兴条件"
+            }
+          ]
+        },
+        {
+          "chapter": 11,
+          "anchor": "ch11",
+          "title": "第11章 Transformer 架构：现代 LLM 的底层",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch11-s01",
+              "section": "11.1",
+              "label": "11.1 自注意力原理与单头手算"
+            },
+            {
+              "anchor": "ch11-s02",
+              "section": "11.2",
+              "label": "11.2 多头注意力与一层 Transformer 的结构"
+            },
+            {
+              "anchor": "ch11-s03",
+              "section": "11.3",
+              "label": "11.3 位置编码、自回归生成与 KV 缓存"
+            },
+            {
+              "anchor": "ch11-s04",
+              "section": "11.4",
+              "label": "11.4 规模化红利、成本与降本路线"
+            }
+          ]
+        },
+        {
+          "chapter": 12,
+          "anchor": "ch12",
+          "title": "第12章 NLP 技术演进：从词向量到大模型",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch12-s01",
+              "section": "12.1",
+              "label": "12.1 从分词到词向量：机器怎样表示语言"
+            },
+            {
+              "anchor": "ch12-s02",
+              "section": "12.2",
+              "label": "12.2 预训练模型演进、训练目标与三阶段"
+            },
+            {
+              "anchor": "ch12-s03",
+              "section": "12.3",
+              "label": "12.3 NLP 任务实战与模型评价"
+            },
+            {
+              "anchor": "ch12-s04",
+              "section": "12.4",
+              "label": "12.4 一句中文进入大模型：五步流程与训练目标小结"
+            }
+          ]
+        },
+        {
+          "chapter": 13,
+          "anchor": "ch13",
+          "title": "第13章 计算机视觉：从 CNN 到 ViT",
+          "section_count": 3,
+          "section_anchors": [
+            {
+              "anchor": "ch13-s01",
+              "section": "13.1",
+              "label": "13.1 卷积网络、经典架构与 ViT 原理"
+            },
+            {
+              "anchor": "ch13-s02",
+              "section": "13.2",
+              "label": "13.2 迁移学习与视觉应用实践"
+            },
+            {
+              "anchor": "ch13-s03",
+              "section": "13.3",
+              "label": "13.3 视觉任务拓展：检测、分割、视频与三维"
+            }
+          ]
+        },
+        {
+          "chapter": 14,
+          "anchor": "ch14",
+          "title": "第14章 多模态：让 AI 看懂图、听懂声",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch14-s01",
+              "section": "14.1",
+              "label": "14.1 多模态基础：把不同信号放进同一个向量空间"
+            },
+            {
+              "anchor": "ch14-s02",
+              "section": "14.2",
+              "label": "14.2 图像理解与文生图：架构机制与动手实操"
+            },
+            {
+              "anchor": "ch14-s03",
+              "section": "14.3",
+              "label": "14.3 语音、视频生成与实时语音交互"
+            },
+            {
+              "anchor": "ch14-s04",
+              "section": "14.4",
+              "label": "14.4 多模态的能力边界、幻觉与安全使用"
+            }
+          ]
+        },
+        {
+          "chapter": 15,
+          "anchor": "ch15",
+          "title": "第15章 AI API 开发：把 AI 接进程序",
+          "section_count": 6,
+          "section_anchors": [
+            {
+              "anchor": "ch15-s01",
+              "section": "15.1",
+              "label": "15.1 API 请求原理、密钥与响应结构"
+            },
+            {
+              "anchor": "ch15-s02",
+              "section": "15.2",
+              "label": "15.2 多轮对话、流式输出与响应字段"
+            },
+            {
+              "anchor": "ch15-s03",
+              "section": "15.3",
+              "label": "15.3 接口兼容与模型服务选择"
+            },
+            {
+              "anchor": "ch15-s04",
+              "section": "15.4",
+              "label": "15.4 生产可靠性：超时、重试、限流与结构化兜底"
+            },
+            {
+              "anchor": "ch15-s05",
+              "section": "15.5",
+              "label": "15.5 成本优化与上线观测"
+            },
+            {
+              "anchor": "ch15-s06",
+              "section": "15.6",
+              "label": "15.6 贯穿案例进展：个人资料问答系统（第 1 阶段：全文直答）"
+            }
+          ]
+        },
+        {
+          "chapter": 16,
+          "anchor": "ch16",
+          "title": "第16章 RAG 检索增强：让 AI 回答自己的问题",
+          "section_count": 5,
+          "section_anchors": [
+            {
+              "anchor": "ch16-s01",
+              "section": "16.1",
+              "label": "16.1 RAG 原理、向量语义与文本切分"
+            },
+            {
+              "anchor": "ch16-s02",
+              "section": "16.2",
+              "label": "16.2 RAG 适用边界与本地知识库实战"
+            },
+            {
+              "anchor": "ch16-s03",
+              "section": "16.3",
+              "label": "16.3 建库工程规范与知识维护"
+            },
+            {
+              "anchor": "ch16-s04",
+              "section": "16.4",
+              "label": "16.4 检索进阶、RAG 评估与失败排查"
+            },
+            {
+              "anchor": "ch16-s05",
+              "section": "16.5",
+              "label": "16.5 贯穿案例进展：个人资料问答系统（第 2 阶段：知识库检索）"
+            }
+          ]
+        },
+        {
+          "chapter": 17,
+          "anchor": "ch17",
+          "title": "第17章 向量数据库：RAG 的底座",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch17-s01",
+              "section": "17.1",
+              "label": "17.1 从暴力检索到 ANN：HNSW、IVF 与 PQ"
+            },
+            {
+              "anchor": "ch17-s02",
+              "section": "17.2",
+              "label": "17.2 向量存储方案与最小索引示例"
+            },
+            {
+              "anchor": "ch17-s03",
+              "section": "17.3",
+              "label": "17.3 索引内存估算、数据同步与运维"
+            },
+            {
+              "anchor": "ch17-s04",
+              "section": "17.4",
+              "label": "17.4 贯穿案例进展：个人资料问答系统（第 3 阶段：向量索引与权限）"
+            }
+          ]
+        },
+        {
+          "chapter": 18,
+          "anchor": "ch18",
+          "title": "第18章 AI Agent 智能体：从军师到执行者",
+          "section_count": 5,
+          "section_anchors": [
+            {
+              "anchor": "ch18-s01",
+              "section": "18.1",
+              "label": "18.1 从 LLM 到 Agent：核心能力模块与记忆"
+            },
+            {
+              "anchor": "ch18-s02",
+              "section": "18.2",
+              "label": "18.2 规划模式、ReAct 循环与 Function Calling"
+            },
+            {
+              "anchor": "ch18-s03",
+              "section": "18.3",
+              "label": "18.3 Skill 与 MCP：经验封装与工具连接"
+            },
+            {
+              "anchor": "ch18-s04",
+              "section": "18.4",
+              "label": "18.4 多智能体、工具设计与人机护栏"
+            },
+            {
+              "anchor": "ch18-s05",
+              "section": "18.5",
+              "label": "18.5 贯穿案例进展：个人资料问答系统（第 4 阶段：工具与智能体）"
+            }
+          ]
+        },
+        {
+          "chapter": 19,
+          "anchor": "ch19",
+          "title": "第19章 工作流自动化：不写代码也能编排 AI",
+          "section_count": 5,
+          "section_anchors": [
+            {
+              "anchor": "ch19-s01",
+              "section": "19.1",
+              "label": "19.1 工作流思维：Graph、State 与 Loop"
+            },
+            {
+              "anchor": "ch19-s02",
+              "section": "19.2",
+              "label": "19.2 平台选型与触发连接：Webhook、轮询与代码兜底"
+            },
+            {
+              "anchor": "ch19-s03",
+              "section": "19.3",
+              "label": "19.3 幂等、重试与失败恢复"
+            },
+            {
+              "anchor": "ch19-s04",
+              "section": "19.4",
+              "label": "19.4 模板起步、可观测与上线治理"
+            },
+            {
+              "anchor": "ch19-s05",
+              "section": "19.5",
+              "label": "19.5 贯穿案例进展：个人资料问答系统（第 5 阶段：工作流编排）"
+            }
+          ]
+        },
+        {
+          "chapter": 20,
+          "anchor": "ch20",
+          "title": "第20章 模型微调：让模型专业化",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch20-s01",
+              "section": "20.1",
+              "label": "20.1 路线选择、LoRA 与 QLoRA 原理"
+            },
+            {
+              "anchor": "ch20-s02",
+              "section": "20.2",
+              "label": "20.2 微调数据：格式、来源与质量"
+            },
+            {
+              "anchor": "ch20-s03",
+              "section": "20.3",
+              "label": "20.3 QLoRA 实战与成本核算"
+            },
+            {
+              "anchor": "ch20-s04",
+              "section": "20.4",
+              "label": "20.4 微调评估、验收与排障"
+            }
+          ]
+        },
+        {
+          "chapter": 21,
+          "anchor": "ch21",
+          "title": "第21章 RLHF 对齐训练：规范 AI 行为",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch21-s01",
+              "section": "21.1",
+              "label": "21.1 偏好数据、奖励模型与 RLHF 流水线"
+            },
+            {
+              "anchor": "ch21-s02",
+              "section": "21.2",
+              "label": "21.2 DPO、CAI、RLVR 与推理模型的偏好优化"
+            },
+            {
+              "anchor": "ch21-s03",
+              "section": "21.3",
+              "label": "21.3 奖励模型偏差、奖励欺骗与对齐副作用"
+            },
+            {
+              "anchor": "ch21-s04",
+              "section": "21.4",
+              "label": "21.4 对齐的持续迭代与安全边界"
+            }
+          ]
+        },
+        {
+          "chapter": 22,
+          "anchor": "ch22",
+          "title": "第22章 本地模型部署：隐私、离线、可控",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch22-s01",
+              "section": "22.1",
+              "label": "22.1 本地部署的价值、成本账与安全边界"
+            },
+            {
+              "anchor": "ch22-s02",
+              "section": "22.2",
+              "label": "22.2 量化原理、显存估算与硬件选型"
+            },
+            {
+              "anchor": "ch22-s03",
+              "section": "22.3",
+              "label": "22.3 工具链选择与本地五步上手"
+            },
+            {
+              "anchor": "ch22-s04",
+              "section": "22.4",
+              "label": "22.4 本地调优、故障排查与离线知识库组合"
+            }
+          ]
+        },
+        {
+          "chapter": 23,
+          "anchor": "ch23",
+          "title": "第23章 工程化部署：从能跑到好用",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch23-s01",
+              "section": "23.1",
+              "label": "23.1 性能指标与压测口径"
+            },
+            {
+              "anchor": "ch23-s02",
+              "section": "23.2",
+              "label": "23.2 推理加速与接口封装"
+            },
+            {
+              "anchor": "ch23-s03",
+              "section": "23.3",
+              "label": "23.3 网关治理、缓存、降级与观测"
+            },
+            {
+              "anchor": "ch23-s04",
+              "section": "23.4",
+              "label": "23.4 灰度发布、版本回退与发布核对"
+            }
+          ]
+        },
+        {
+          "chapter": 24,
+          "anchor": "ch24",
+          "title": "第24章 AI 系统架构：生产级全景",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch24-s01",
+              "section": "24.1",
+              "label": "24.1 生产系统的目标、挑战与数据飞轮"
+            },
+            {
+              "anchor": "ch24-s02",
+              "section": "24.2",
+              "label": "24.2 分布式训练、显存切分与企业平台支撑"
+            },
+            {
+              "anchor": "ch24-s03",
+              "section": "24.3",
+              "label": "24.3 五层系统架构与成本容量估算"
+            },
+            {
+              "anchor": "ch24-s04",
+              "section": "24.4",
+              "label": "24.4 上线治理、人在回路与渐进落地"
+            }
+          ]
+        },
+        {
+          "chapter": 25,
+          "anchor": "ch25",
+          "title": "第25章 AI 伦理与安全入门",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch25-s01",
+              "section": "25.1",
+              "label": "25.1 AI 伦理议题与三方责任归属"
+            },
+            {
+              "anchor": "ch25-s02",
+              "section": "25.2",
+              "label": "25.2 个人日常防护与 AI 素养"
+            },
+            {
+              "anchor": "ch25-s03",
+              "section": "25.3",
+              "label": "25.3 算法偏见、公平口径与招聘筛选"
+            },
+            {
+              "anchor": "ch25-s04",
+              "section": "25.4",
+              "label": "25.4 透明、解释与申诉工具箱"
+            }
+          ]
+        },
+        {
+          "chapter": 26,
+          "anchor": "ch26",
+          "title": "第26章 AI 安全进阶：攻击面与防护",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch26-s01",
+              "section": "26.1",
+              "label": "26.1 大模型与 AI 应用的攻击面"
+            },
+            {
+              "anchor": "ch26-s02",
+              "section": "26.2",
+              "label": "26.2 纵深防护体系与红队测试"
+            },
+            {
+              "anchor": "ch26-s03",
+              "section": "26.3",
+              "label": "26.3 安全与便利的平衡及泄露应急响应"
+            },
+            {
+              "anchor": "ch26-s04",
+              "section": "26.4",
+              "label": "26.4 Agent 权限红线、沙箱与上线安全评审"
+            }
+          ]
+        },
+        {
+          "chapter": 27,
+          "anchor": "ch27",
+          "title": "第27章 AI 评测与上线验收：可靠性的度量衡",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch27-s01",
+              "section": "27.1",
+              "label": "27.1 评测为什么重要：能力、安全与效率三维"
+            },
+            {
+              "anchor": "ch27-s02",
+              "section": "27.2",
+              "label": "27.2 评测方法：人工评估、LLM 评委与评测基准"
+            },
+            {
+              "anchor": "ch27-s03",
+              "section": "27.3",
+              "label": "27.3 上线后的持续评测与回归"
+            },
+            {
+              "anchor": "ch27-s04",
+              "section": "27.4",
+              "label": "27.4 榜单陷阱与上线验收门槛"
+            }
+          ]
+        }
+      ],
+      "optional_chapter_details": []
+    },
+    {
+      "id": "D",
+      "code": "D",
+      "name": "路线 D · 研究前沿",
+      "audience": "关注原理演进、评测方法与产业前沿的读者",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        20,
+        21,
+        27,
+        30
+      ],
+      "optional_chapters": [
+        25,
+        26
+      ],
+      "key_chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        20,
+        21,
+        27,
+        30
+      ],
+      "outcome": "理解架构与训练范式，能独立解读评测数据与前沿论断的成色",
+      "estimated_time": "约110–150小时（估算）",
+      "range_text": "第1–14章 + 第20–21章 + 第27章 + 第30章（辅以第25–26章）",
+      "chapter_details": [
+        {
+          "chapter": 1,
+          "anchor": "ch1",
+          "title": "第1章 AI 是什么：能做什么，不能做什么",
+          "section_count": 5,
+          "section_anchors": [
+            {
+              "anchor": "ch01-s01",
+              "section": "1.1",
+              "label": "1.1 AI 的定义、分级与发展脉络"
+            },
+            {
+              "anchor": "ch01-s02",
+              "section": "1.2",
+              "label": "1.2 能力边界、认知误区与可靠性自查"
+            },
+            {
+              "anchor": "ch01-s03",
+              "section": "1.3",
+              "label": "1.3 AI、机器学习与大模型概念关系"
+            },
+            {
+              "anchor": "ch01-s04",
+              "section": "1.4",
+              "label": "1.4 拆解 AI 应用"
+            },
+            {
+              "anchor": "ch01-s05",
+              "section": "1.5",
+              "label": "1.5 读懂 AI 新闻"
+            }
+          ]
+        },
+        {
+          "chapter": 2,
+          "anchor": "ch2",
+          "title": "第2章 AI 是怎么工作的",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch02-s01",
+              "section": "2.1",
+              "label": "2.1 神经网络、训练与学习范式"
+            },
+            {
+              "anchor": "ch02-s02",
+              "section": "2.2",
+              "label": "2.2 生成流程、注意力与采样随机性"
+            },
+            {
+              "anchor": "ch02-s03",
+              "section": "2.3",
+              "label": "2.3 幻觉成因与核验方法"
+            },
+            {
+              "anchor": "ch02-s04",
+              "section": "2.4",
+              "label": "2.4 梯度下降与泛化：模型怎样从数据中学"
+            }
+          ]
+        },
+        {
+          "chapter": 3,
+          "anchor": "ch3",
+          "title": "第3章 大模型与核心概念地图",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch03-s01",
+              "section": "3.1",
+              "label": "3.1 大模型、Token 与训练流程"
+            },
+            {
+              "anchor": "ch03-s02",
+              "section": "3.2",
+              "label": "3.2 模型规格、量化与命名解读"
+            },
+            {
+              "anchor": "ch03-s03",
+              "section": "3.3",
+              "label": "3.3 上下文窗口、记忆与知识截止"
+            },
+            {
+              "anchor": "ch03-s04",
+              "section": "3.4",
+              "label": "3.4 核心概念关系、速查与学习路径"
+            }
+          ]
+        },
+        {
+          "chapter": 4,
+          "anchor": "ch4",
+          "title": "第4章 AI 能帮你做什么：场景与方法论",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch04-s01",
+              "section": "4.1",
+              "label": "4.1 六大高频场景与岗位用法"
+            },
+            {
+              "anchor": "ch04-s02",
+              "section": "4.2",
+              "label": "4.2 四步筛选、统一打分与省时测算"
+            },
+            {
+              "anchor": "ch04-s03",
+              "section": "4.3",
+              "label": "4.3 三种人机分工与谨慎边界"
+            },
+            {
+              "anchor": "ch04-s04",
+              "section": "4.4",
+              "label": "4.4 一周试点计划"
+            }
+          ]
+        },
+        {
+          "chapter": 5,
+          "anchor": "ch5",
+          "title": "第5章 AI 工具地图与选型",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch05-s01",
+              "section": "5.1",
+              "label": "5.1 AI 工具地图与常见形态"
+            },
+            {
+              "anchor": "ch05-s02",
+              "section": "5.2",
+              "label": "5.2 选型原则与三步试用法"
+            },
+            {
+              "anchor": "ch05-s03",
+              "section": "5.3",
+              "label": "5.3 数据、权限与成本的三张检查单"
+            },
+            {
+              "anchor": "ch05-s04",
+              "section": "5.4",
+              "label": "5.4 防追新焦虑与数据备份"
+            }
+          ]
+        },
+        {
+          "chapter": 6,
+          "anchor": "ch6",
+          "title": "第6章 选对模型：任务、预算与平台",
+          "section_count": 5,
+          "section_anchors": [
+            {
+              "anchor": "ch06-s01",
+              "section": "6.1",
+              "label": "6.1 任务需求与同门模型档位"
+            },
+            {
+              "anchor": "ch06-s02",
+              "section": "6.2",
+              "label": "6.2 国外厂商的能力、价格与限制"
+            },
+            {
+              "anchor": "ch06-s03",
+              "section": "6.3",
+              "label": "6.3 起步候选与速查矩阵"
+            },
+            {
+              "anchor": "ch06-s04",
+              "section": "6.4",
+              "label": "6.4 成本核算与预算口径"
+            },
+            {
+              "anchor": "ch06-s05",
+              "section": "6.5",
+              "label": "6.5 数据边界、平台选择与试用闭环"
+            }
+          ]
+        },
+        {
+          "chapter": 7,
+          "anchor": "ch7",
+          "title": "第7章 Prompt 基础：让 AI 准确理解你",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch07-s01",
+              "section": "7.1",
+              "label": "7.1 提示词基础、角色与质量核验"
+            },
+            {
+              "anchor": "ch07-s02",
+              "section": "7.2",
+              "label": "7.2 提示词构建示例与实用写法"
+            },
+            {
+              "anchor": "ch07-s03",
+              "section": "7.3",
+              "label": "7.3 多轮追问与模糊要求细化"
+            },
+            {
+              "anchor": "ch07-s04",
+              "section": "7.4",
+              "label": "7.4 提示词自检与先追问后回答"
+            }
+          ]
+        },
+        {
+          "chapter": 8,
+          "anchor": "ch8",
+          "title": "第8章 Prompt 工程进阶：从提示词到可控输出",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch08-s01",
+              "section": "8.1",
+              "label": "8.1 进阶写法与调用参数"
+            },
+            {
+              "anchor": "ch08-s02",
+              "section": "8.2",
+              "label": "8.2 提示词注入防护与使用边界"
+            },
+            {
+              "anchor": "ch08-s03",
+              "section": "8.3",
+              "label": "8.3 结构化输出与 JSON Schema"
+            },
+            {
+              "anchor": "ch08-s04",
+              "section": "8.4",
+              "label": "8.4 测试集、复现与版本管理"
+            }
+          ]
+        },
+        {
+          "chapter": 9,
+          "anchor": "ch9",
+          "title": "第9章 角色设定与模板库",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch09-s01",
+              "section": "9.1",
+              "label": "9.1 四类角色视角与常用任务模板"
+            },
+            {
+              "anchor": "ch09-s02",
+              "section": "9.2",
+              "label": "9.2 事实区分、模板示例与个人模板库建设"
+            },
+            {
+              "anchor": "ch09-s03",
+              "section": "9.3",
+              "label": "9.3 模板的适用边界"
+            },
+            {
+              "anchor": "ch09-s04",
+              "section": "9.4",
+              "label": "9.4 周报模板实例与团队规范"
+            }
+          ]
+        },
+        {
+          "chapter": 10,
+          "anchor": "ch10",
+          "title": "第10章 深度学习基础：原理地基",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch10-s01",
+              "section": "10.1",
+              "label": "10.1 前向传播、激活函数与反向传播"
+            },
+            {
+              "anchor": "ch10-s02",
+              "section": "10.2",
+              "label": "10.2 最小多层感知机实战与算力底座"
+            },
+            {
+              "anchor": "ch10-s03",
+              "section": "10.3",
+              "label": "10.3 优化器、过拟合与训练排错"
+            },
+            {
+              "anchor": "ch10-s04",
+              "section": "10.4",
+              "label": "10.4 深度学习发展简史与复兴条件"
+            }
+          ]
+        },
+        {
+          "chapter": 11,
+          "anchor": "ch11",
+          "title": "第11章 Transformer 架构：现代 LLM 的底层",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch11-s01",
+              "section": "11.1",
+              "label": "11.1 自注意力原理与单头手算"
+            },
+            {
+              "anchor": "ch11-s02",
+              "section": "11.2",
+              "label": "11.2 多头注意力与一层 Transformer 的结构"
+            },
+            {
+              "anchor": "ch11-s03",
+              "section": "11.3",
+              "label": "11.3 位置编码、自回归生成与 KV 缓存"
+            },
+            {
+              "anchor": "ch11-s04",
+              "section": "11.4",
+              "label": "11.4 规模化红利、成本与降本路线"
+            }
+          ]
+        },
+        {
+          "chapter": 12,
+          "anchor": "ch12",
+          "title": "第12章 NLP 技术演进：从词向量到大模型",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch12-s01",
+              "section": "12.1",
+              "label": "12.1 从分词到词向量：机器怎样表示语言"
+            },
+            {
+              "anchor": "ch12-s02",
+              "section": "12.2",
+              "label": "12.2 预训练模型演进、训练目标与三阶段"
+            },
+            {
+              "anchor": "ch12-s03",
+              "section": "12.3",
+              "label": "12.3 NLP 任务实战与模型评价"
+            },
+            {
+              "anchor": "ch12-s04",
+              "section": "12.4",
+              "label": "12.4 一句中文进入大模型：五步流程与训练目标小结"
+            }
+          ]
+        },
+        {
+          "chapter": 13,
+          "anchor": "ch13",
+          "title": "第13章 计算机视觉：从 CNN 到 ViT",
+          "section_count": 3,
+          "section_anchors": [
+            {
+              "anchor": "ch13-s01",
+              "section": "13.1",
+              "label": "13.1 卷积网络、经典架构与 ViT 原理"
+            },
+            {
+              "anchor": "ch13-s02",
+              "section": "13.2",
+              "label": "13.2 迁移学习与视觉应用实践"
+            },
+            {
+              "anchor": "ch13-s03",
+              "section": "13.3",
+              "label": "13.3 视觉任务拓展：检测、分割、视频与三维"
+            }
+          ]
+        },
+        {
+          "chapter": 14,
+          "anchor": "ch14",
+          "title": "第14章 多模态：让 AI 看懂图、听懂声",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch14-s01",
+              "section": "14.1",
+              "label": "14.1 多模态基础：把不同信号放进同一个向量空间"
+            },
+            {
+              "anchor": "ch14-s02",
+              "section": "14.2",
+              "label": "14.2 图像理解与文生图：架构机制与动手实操"
+            },
+            {
+              "anchor": "ch14-s03",
+              "section": "14.3",
+              "label": "14.3 语音、视频生成与实时语音交互"
+            },
+            {
+              "anchor": "ch14-s04",
+              "section": "14.4",
+              "label": "14.4 多模态的能力边界、幻觉与安全使用"
+            }
+          ]
+        },
+        {
+          "chapter": 20,
+          "anchor": "ch20",
+          "title": "第20章 模型微调：让模型专业化",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch20-s01",
+              "section": "20.1",
+              "label": "20.1 路线选择、LoRA 与 QLoRA 原理"
+            },
+            {
+              "anchor": "ch20-s02",
+              "section": "20.2",
+              "label": "20.2 微调数据：格式、来源与质量"
+            },
+            {
+              "anchor": "ch20-s03",
+              "section": "20.3",
+              "label": "20.3 QLoRA 实战与成本核算"
+            },
+            {
+              "anchor": "ch20-s04",
+              "section": "20.4",
+              "label": "20.4 微调评估、验收与排障"
+            }
+          ]
+        },
+        {
+          "chapter": 21,
+          "anchor": "ch21",
+          "title": "第21章 RLHF 对齐训练：规范 AI 行为",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch21-s01",
+              "section": "21.1",
+              "label": "21.1 偏好数据、奖励模型与 RLHF 流水线"
+            },
+            {
+              "anchor": "ch21-s02",
+              "section": "21.2",
+              "label": "21.2 DPO、CAI、RLVR 与推理模型的偏好优化"
+            },
+            {
+              "anchor": "ch21-s03",
+              "section": "21.3",
+              "label": "21.3 奖励模型偏差、奖励欺骗与对齐副作用"
+            },
+            {
+              "anchor": "ch21-s04",
+              "section": "21.4",
+              "label": "21.4 对齐的持续迭代与安全边界"
+            }
+          ]
+        },
+        {
+          "chapter": 27,
+          "anchor": "ch27",
+          "title": "第27章 AI 评测与上线验收：可靠性的度量衡",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch27-s01",
+              "section": "27.1",
+              "label": "27.1 评测为什么重要：能力、安全与效率三维"
+            },
+            {
+              "anchor": "ch27-s02",
+              "section": "27.2",
+              "label": "27.2 评测方法：人工评估、LLM 评委与评测基准"
+            },
+            {
+              "anchor": "ch27-s03",
+              "section": "27.3",
+              "label": "27.3 上线后的持续评测与回归"
+            },
+            {
+              "anchor": "ch27-s04",
+              "section": "27.4",
+              "label": "27.4 榜单陷阱与上线验收门槛"
+            }
+          ]
+        },
+        {
+          "chapter": 30,
+          "anchor": "ch30",
+          "title": "第30章 AGI 与前沿研究：建立全景图",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch30-s01",
+              "section": "30.1",
+              "label": "30.1 AGI 的定义与分级"
+            },
+            {
+              "anchor": "ch30-s02",
+              "section": "30.2",
+              "label": "30.2 通往 AGI 的路线：规模、架构、推理时计算与世界模型"
+            },
+            {
+              "anchor": "ch30-s03",
+              "section": "30.3",
+              "label": "30.3 瓶颈与关键挑战：可靠性、长期规划与具身智能"
+            },
+            {
+              "anchor": "ch30-s04",
+              "section": "30.4",
+              "label": "30.4 判断方法：趋势分析、突破评估与个人实践"
+            }
+          ]
+        }
+      ],
+      "optional_chapter_details": [
+        {
+          "chapter": 25,
+          "anchor": "ch25",
+          "title": "第25章 AI 伦理与安全入门",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch25-s01",
+              "section": "25.1",
+              "label": "25.1 AI 伦理议题与三方责任归属"
+            },
+            {
+              "anchor": "ch25-s02",
+              "section": "25.2",
+              "label": "25.2 个人日常防护与 AI 素养"
+            },
+            {
+              "anchor": "ch25-s03",
+              "section": "25.3",
+              "label": "25.3 算法偏见、公平口径与招聘筛选"
+            },
+            {
+              "anchor": "ch25-s04",
+              "section": "25.4",
+              "label": "25.4 透明、解释与申诉工具箱"
+            }
+          ]
+        },
+        {
+          "chapter": 26,
+          "anchor": "ch26",
+          "title": "第26章 AI 安全进阶：攻击面与防护",
+          "section_count": 4,
+          "section_anchors": [
+            {
+              "anchor": "ch26-s01",
+              "section": "26.1",
+              "label": "26.1 大模型与 AI 应用的攻击面"
+            },
+            {
+              "anchor": "ch26-s02",
+              "section": "26.2",
+              "label": "26.2 纵深防护体系与红队测试"
+            },
+            {
+              "anchor": "ch26-s03",
+              "section": "26.3",
+              "label": "26.3 安全与便利的平衡及泄露应急响应"
+            },
+            {
+              "anchor": "ch26-s04",
+              "section": "26.4",
+              "label": "26.4 Agent 权限红线、沙箱与上线安全评审"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "identity_presets": [
+    {
+      "id": "office",
+      "label": "职场办公",
+      "name": "职场办公起点",
+      "route": "A",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        25
+      ],
+      "note": "先掌握办公高频场景与提示词，兼顾 API 入门和个人数据伦理底线"
+    },
+    {
+      "id": "developer",
+      "label": "应用开发",
+      "name": "应用开发起点",
+      "route": "B",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16,
+        17,
+        18,
+        19,
+        23
+      ],
+      "note": "在 B 路线基础上直接补第23章部署与发布概念"
+    },
+    {
+      "id": "algorithm",
+      "label": "算法与原理",
+      "name": "算法与原理起点",
+      "route": "C",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        20,
+        21,
+        22,
+        23,
+        27
+      ],
+      "note": "先通读基础与原理 1–14 章，再深入微调对齐（20–23）与评测验收（27）"
+    },
+    {
+      "id": "manager",
+      "label": "管理与创业",
+      "name": "管理与创业起点",
+      "route": "A",
+      "chapters": [
+        1,
+        4,
+        5,
+        6,
+        25,
+        26,
+        28,
+        29
+      ],
+      "note": "聚焦场景评估（4）、工具选型（5）、成本模型（6）、合规安全（25–26）、产品与商业（28–29）"
+    },
+    {
+      "id": "curious",
+      "label": "通识好奇",
+      "name": "通识好奇起点",
+      "route": "A",
+      "chapters": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        13,
+        14,
+        30
+      ],
+      "note": "从 AI 全景、原理直觉、神经网络与注意力、视觉多模态一路读到未来趋势判断"
+    }
+  ],
+  "storage_key": "ai_book_v2_progress_routes",
+  "export_formats": [
+    "markdown_checklist",
+    "csv",
+    "json"
+  ]
+}

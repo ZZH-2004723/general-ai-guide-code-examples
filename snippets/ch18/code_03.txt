@@ -1,0 +1,14 @@
+【工具】search_profile(query) [只读] / get_calendar(date) [只读] / create_todo(title, due) [需审批]
+① 截止日期：Thought 查资料 → search_profile("项目A 截止日期")
+   Observation: "截止日期：2026-12-20（projects.md#1）"
+   Answer: "2026-12-20，来源 profile/projects.md（块 projects.md#1）。"
+② 交办任务（两段合并）：Thought 任务看会后确认、规范看纪要
+   → search_profile("例会 任务 交给我") → Observation: notes.md#2（「整理项目A交付物并核对验收标准」，截止前三天初稿）+ notes.md#1（正式提交须随附逐项核对验收标准的检查清单）
+   Answer: 同时给出任务名、初稿时限与检查清单规范，sources 并列两块的出处。
+③ 下周三有空吗：Thought 按锚点算下周三=2026-12-23，静态资料无当天占用
+   → get_calendar("2026-12-23") → Observation: ["10:00 周例会", "15:00 交付物复核"]
+   Answer: 下周三（2026-12-23）已有 10:00 周例会、15:00 交付物复核，其余时段日历显示空闲。
+④ 截止前三天提醒：Thought 先查截止日再减3天；create_todo 是写入须确认
+   → search_profile → "2026-12-20" → create_todo("整理交付物", "2026-12-17")
+   Observation: {"need_human": true, "pending": {"title": "整理交付物", "due": "2026-12-17"}}
+   Answer: "已拟定提醒：2026-12-17 整理交付物（待人工确认）"

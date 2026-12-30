@@ -1,0 +1,1074 @@
+{
+  "inline_marker_policy": {
+    "rule": "压缩稿正文中现存两条组件占位注释。组装器可任选其一执行且严禁双插：方案A（推荐）全局剥除所有 <!-- component:... --> 注释，完全按本文件 placements 渲染；方案B 原位替换这两条注释为对应实例卡片，并从 placements 中跳过对应的 section_end_append 项。",
+    "known_inline_markers": [
+      {
+        "raw_comment": "<!-- component:calculator id=\"cost_task\" -->",
+        "part_file": "part2.md",
+        "resolved_component_type": "calculators",
+        "resolved_id": "token_cost",
+        "placement_anchor": "ch06-s04"
+      },
+      {
+        "raw_comment": "<!-- component:logits id=\"temp_logits\" -->",
+        "part_file": "part2.md",
+        "resolved_component_type": "logits",
+        "resolved_id": "logits",
+        "placement_anchor": "ch08-s01"
+      }
+    ]
+  },
+  "version": "2.0",
+  "book": "AI：从认知到创造（第二版）",
+  "generator": "comp-interactive",
+  "epub3_strategy": {
+    "format": "EPUB 3（3.0.1 规范兼容，含 nav.xhtml 与 NCX）",
+    "dual_mode": "EPUB 3.0.1 规范本身支持 scripting，但 Apple Books（部分场景受限）、Kindle、KOReader、多看、掌阅、微信读书等主流阅读器常禁用或限制 JS。因此本书 EPUB 3 采用『静态完整内容必现 + 内部锚点双向链接 + 原生 <details>/<summary> 可选增强（不作唯一答案载体）+ 交互 JS 仅在支持脚本的阅读器中静默增强且不报错』的双模式策略；不依赖脚本也能读到全部题目、选项、答案、解析、计算示例与清单勾选框。PDF 页码绝不用于 EPUB 内部定位。",
+    "page_number_rule": "EPUB 一律用内部片段锚点（chN、chXX-sYY、term-*、#quiz-chXX-qYY、#ans-quiz-chXX-qYY）跳转，绝不使用 PDF 页码定位。"
+  },
+  "anchor_contract": {
+    "chapter_root": "chN（如 ch1、ch25）",
+    "section": "chXX-sYY（两位章号 + 两位小节号，如 ch04-s02、ch22-s02）",
+    "faq": "chXX-faq（本章常见问答，由组装器赋予该 h3）",
+    "try": "chXX-try（动手试一试）",
+    "quiz_block": "chXX-quiz（组装器在该章本章常见问答之前插入的章末自测区块 id）",
+    "fixed_pages": [
+      "preface",
+      "roadmap",
+      "toc",
+      "epilogue",
+      "appendix",
+      "references"
+    ]
+  },
+  "storage_keys": {
+    "progress_prefix": "ai_book_v2_progress_",
+    "last_read": "ai_book_v2_last_read",
+    "checklist_prefix": "ai_book_v2_cl_",
+    "wrong_questions_prefix": "ai_book_v2_wrong_",
+    "quiz_scores_prefix": "ai_book_v2_quiz_",
+    "calculator_prefix": "ai_book_v2_calc_"
+  },
+  "storage_privacy": "所有交互状态仅存用户浏览器 localStorage（不可用则本次会话内存降级并明示），不上传服务器，不存任务正文，勾选或自测得分不构成合规证明。",
+  "components": {
+    "quiz": {
+      "id": "quiz",
+      "title": "本章自测与错题重练（第 1、3、7、15、22、25 章，每章 5 题共 30 题）",
+      "global": false,
+      "chapters_or_sections": [
+        "ch01-faq",
+        "ch03-faq",
+        "ch07-faq",
+        "ch15-faq",
+        "ch22-faq",
+        "ch25-faq"
+      ],
+      "html_behavior": "六张交互测验卡分别挂在 ch01-faq、ch03-faq、ch07-faq、ch15-faq、ch22-faq、ch25-faq（实际插入该章『本章常见问答』之前，区块 id 为 ch01-quiz 等 chXX-quiz）。每题用原生 <fieldset>+<legend> 题干与 <input type='radio'> 选项（同题 name 相同，支持方向键选择与 label 点击），点击『提交判分』用本地预设 answer（0 起始整数索引，answer_index_base=0）即时判分、展开解析并显示正确项；支持『错题收集』写入 localStorage（key 前缀 ai_book_v2_wrong_），提供『只练错题』过滤按钮与『重做本章』重置，不调用 AI 判分、不联网上传答案。全程 <label>、<button>、aria-live 判分结果播报、键盘可完整操作。无 JS 时题目、选项与静态锚点链接完整可读。",
+      "epub3_behavior": "EPUB 3.0.1 规范本身支持 scripting，但 Apple Books（部分场景受限）、Kindle、KOReader、多看、掌阅、微信读书等主流阅读器常禁用或限制 JS。因此本书 EPUB 3 采用『静态完整内容必现 + 内部锚点双向链接 + 原生 <details>/<summary> 可选增强（不作唯一答案载体）+ 交互 JS 仅在支持脚本的阅读器中静默增强且不报错』的双模式策略；不依赖脚本也能读到全部题目、选项、答案、解析、计算示例与清单勾选框。PDF 页码绝不用于 EPUB 内部定位。 上半部为题目区：每题容器 id 等于 question_id（如 id='quiz-ch01-q01'），下方有『查看答案与解析』内部锚点链接跳转到 #ans-quiz-ch01-q01；下半部为『本章自测参考答案与解析』分组（每题答案块 id='ans-quiz-chXX-qYY'，给出正确选项文本、解析与指向原书小节 chXX-sYY 的链接），每题答案末尾提供『返回题目』链接（href='#quiz-chXX-qYY'）。不依赖 <details> 也不依赖脚本，所有阅读器均能直接看题看答案并往返。",
+      "docx_behavior": "上半部直接排印 5 道题干与 A–D 选项（判断题排 A. 正确 / B. 错误）；下半部另起『本章自测参考答案与解析』分组框（Word 浅色底纹文本框或标题 4 折叠样式均可），逐题排印答案、解析与对应原书小节标题；设置 Word 内部书签超链接从题号跳到答案、从答案跳回题目；页尾附指向配套在线 HTML 自测页的超链接按钮。",
+      "pdf_behavior": "上半部排印 5 题与选项，题号旁印有指向答案书签的内部超链接；在章末问答后排印『本章自测参考答案与解析』（答案、解析、对应小节内链 GoTo 跳转），答案末尾附『返回题目』内链；不依赖任何点击脚本即可静态阅读全部解析；可附指向配套交互 HTML 的链接文字。",
+      "fallback_static": "30 道题目与选项直接排印 + 参考答案与解析分组直接排印 + 双向内部锚点链接（EPUB 原生锚点，PDF GoTo 内链，Word 书签超链接）。",
+      "script_required": true,
+      "storage_note": "localStorage 可用时保存在本浏览器本地；不可用时降级为本次页面内存保存并在界面明示『仅本次会话有效』，绝不上传服务器，勾选或得分不充当合规证明。",
+      "quiz_chapters": [
+        1,
+        3,
+        7,
+        15,
+        22,
+        25
+      ],
+      "total_questions": 30,
+      "placement_rule": "由组装器注入在各章『本章常见问答』之前，quiz manifest anchor 统一写 chXX-faq，正文无需 HTML 注释占位；答案不藏在必须依赖脚本或 <details> 才能展开的元素里。",
+      "grading": "本地确定性判分，answer 为 0 起始整数下标；judge 题型 options=['正确','错误']。"
+    },
+    "calculators": {
+      "id": "calculators",
+      "title": "计算器与评分器（4.2 场景优先级、6.4 每成功任务成本、22.2 权重与 KV 显存，附 17.3 裸向量坐标下界）",
+      "global": false,
+      "chapters_or_sections": [
+        "ch04-s02",
+        "ch06-s04",
+        "ch22-s02",
+        "ch17-s03"
+      ],
+      "html_behavior": "在 ch04-s02、ch06-s04、ch22-s02 末尾分别追加 score_4d、token_cost（别名 cost_task）、vram 与 kv_cache（可合并为显存面板两个结果标签页）面板，在 ch17-s03 末尾追加 vector_mem。全部使用原生 <input type='range'> 配同步 <input type='number'>（或纯 number/select）与可键盘触发的 <button>，<label for> 绑定，字段名与 calculators.json 的 fields.name 完全一致，表达式只用四则运算。score_4d 实时算 freq×duration×verifiable÷risk 总分与档位，并按 4.2 静态省时参数算每周/每年净省时；当 risk≥4 时无论总分高低都常显醒目橙色警示条（不被总分隐藏）。token_cost 计算每成功任务成本并同时显示单次尝试成本口径。vram 分开显示权重、量化附加开销、KV、运行时余量四项的 GB（10⁹）与 GiB（2³⁰）并给出合计；kv_cache 附 1k/8k/32k 静态对照。每次结果可记入本地历史（localStorage key 前缀 ai_book_v2_calc_），仅保存在此浏览器，可一键清除。无 JS 时面板下方的公式、刻度说明、测试算例、对照表与六列成本记录空表全部静态可见。",
+      "epub3_behavior": "EPUB 3.0.1 规范本身支持 scripting，但 Apple Books（部分场景受限）、Kindle、KOReader、多看、掌阅、微信读书等主流阅读器常禁用或限制 JS。因此本书 EPUB 3 采用『静态完整内容必现 + 内部锚点双向链接 + 原生 <details>/<summary> 可选增强（不作唯一答案载体）+ 交互 JS 仅在支持脚本的阅读器中静默增强且不报错』的双模式策略；不依赖脚本也能读到全部题目、选项、答案、解析、计算示例与清单勾选框。PDF 页码绝不用于 EPUB 内部定位。 不插入需要脚本才能得出数字的空白控件。每个挂载小节末尾直接印『计算原理与使用方法』静态框：公式（score_4d 为 频率×单次耗时×可验证程度÷风险；token_cost 为 单次模型费÷成功率加人工摊销；KV 公式逐字为 2×层数×批量×缓存Token数×KV头数×头维度×每元素字节数）、字段刻度 1–5 分含义表、完整代数的测试算例（(4,4,5,2)=40 与 60→13 分钟周省 47 分钟年省约 40.7 小时；0.124÷0.8=0.155 美元与 (0.124+0.05)÷0.8=0.2175 美元；7B FP16 裸权重约 13.04 GiB/14.00 GB 与 KV 8192 精确 1.00 GiB、1k=0.125 GiB、32k=4.0 GiB）、评分对照表与六列成本记录空白表（供纸笔或阅读器批注填写），并印指向配套在线 HTML 计算器与对应小节 chXX-sYY 的链接。",
+      "docx_behavior": "在对应小节末尾排印静态『公式与刻度说明』表、已算好的测试算例表（含 (4,4,5,2)=40、60→13 分钟演算、0.03×2+0.008×8=0.124 美元与除成功率算例、7B FP16 13.04 GiB 与 KV 1 GiB）、评分对照表、空白评分记录表（☐ 与可打印空白单元格）和六列成本记录空表；附指向 GitHub 配套交互 HTML 的完整超链接。",
+      "pdf_behavior": "与 DOCX 相同完整排印公式、刻度表、测试算例表、对照表和空白记录表（单元格留白供打印填写），所有表头与数字内联可见；附可点击的配套交互 HTML 网址。",
+      "fallback_static": "公式 + 刻度说明 + Python 实算静态算例表 + 对照表 + 可打印空白记录表 + 指向在线 HTML 计算器的完整链接。",
+      "script_required": true,
+      "storage_note": "localStorage 可用时保存在本浏览器本地；不可用时降级为本次页面内存保存并在界面明示『仅本次会话有效』，绝不上传服务器，勾选或得分不充当合规证明。",
+      "calculator_ids": [
+        "score_4d",
+        "token_cost",
+        "vram",
+        "kv_cache",
+        "vector_mem"
+      ],
+      "p0_calculator_ids": [
+        "score_4d",
+        "token_cost",
+        "vram",
+        "kv_cache"
+      ],
+      "aliases": {
+        "token_cost": [
+          "cost_task"
+        ],
+        "score_4d": [],
+        "vram": [
+          "vram_estimate"
+        ],
+        "kv_cache": [
+          "kv_cache"
+        ],
+        "vector_mem": [
+          "vector_mem"
+        ]
+      },
+      "mount_rule": "由组装器在小节末尾统一追加：score_4d→ch04-s02，token_cost→ch06-s04，vram 与 kv_cache→ch22-s02，vector_mem→ch17-s03（P1）。"
+    },
+    "checklists": {
+      "id": "checklists",
+      "title": "核对清单交互勾选（6 组清单，文本与压缩稿正文逐字一致）",
+      "global": false,
+      "chapters_or_sections": [
+        "ch05-s03",
+        "ch07-s01",
+        "ch23-s04",
+        "ch26-s04"
+      ],
+      "html_behavior": "6 组清单 group_id 严格固定为 cl05-data、cl05-perm、cl05-cost（同在 ch05-s03，分三张独立子面板各自存储互不串组）、cl07-prompt（ch07-s01）、cl23-release（ch23-s04）、cl26-agent（ch26-s04）。在 HTML 挂载位置将原位静态 '- [ ]' 列表替换为交互清单卡：每条用原生 <input type='checkbox'> + <label>（键盘空格可切换），卡顶显示组内『已完成 X / N 项』计数与纯装饰性进度条（aria-hidden），提供『重置本组』<button>（有确认提示）。勾选状态写入 localStorage（key 前缀 ai_book_v2_cl_ 后接 group_id），界面固定明示『勾选状态仅保存在此浏览器（若浏览器禁用本地存储则仅本次页面有效），勾选不代表已完成合规审查或法律背书』，cl26-agent 额外保留 P0 一票否决 / P1 限期复测分级静态说明。无 JS 时原位静态列表与文字 100% 完整可读。",
+      "epub3_behavior": "EPUB 3.0.1 规范本身支持 scripting，但 Apple Books（部分场景受限）、Kindle、KOReader、多看、掌阅、微信读书等主流阅读器常禁用或限制 JS。因此本书 EPUB 3 采用『静态完整内容必现 + 内部锚点双向链接 + 原生 <details>/<summary> 可选增强（不作唯一答案载体）+ 交互 JS 仅在支持脚本的阅读器中静默增强且不报错』的双模式策略；不依赖脚本也能读到全部题目、选项、答案、解析、计算示例与清单勾选框。PDF 页码绝不用于 EPUB 内部定位。 EPUB/DOCX/PDF 保留原书静态 '- [ ]' 清单，由原渲染器统一渲染为 '☐ 条目文字'，不重复插入交互框、也不插第二份重复清单；条目文本与 checklists.json 的 items[].text 逐字一致。每张清单上方印『静态勾选清单（可打印或用阅读器批注勾选）』提示，下方可附指向配套 HTML 交互版的链接文字。",
+      "docx_behavior": "保留原书清单条目并以 '☐ 条目文字' 排印（或 Word 复选框内容控件，同时确保导出 PDF 时显示 ☐），条数与正文完全一致，不另插重复清单；文末或附录附在线交互版链接。",
+      "pdf_behavior": "保留原书清单条目并印成可手勾的 '☐ 条目文字'，组标题下印『____ / N 项』进度填写空位供纸面自记，不重复插清单；附在线交互版链接文字。",
+      "fallback_static": "原位静态 '☐ 条目文字' 列表（条数与压缩稿正文 100% 一致），不重复插入、无需脚本即可完整阅读与勾选。",
+      "script_required": true,
+      "storage_note": "localStorage 可用时保存在本浏览器本地；不可用时降级为本次页面内存保存并在界面明示『仅本次会话有效』，绝不上传服务器，勾选或得分不充当合规证明。",
+      "group_ids": [
+        "cl05-data",
+        "cl05-perm",
+        "cl05-cost",
+        "cl07-prompt",
+        "cl23-release",
+        "cl26-agent"
+      ],
+      "list_counts": {
+        "cl05-data": 6,
+        "cl05-perm": 6,
+        "cl05-cost": 6,
+        "cl07-prompt": 6,
+        "cl23-release": 12,
+        "cl26-agent": 12
+      },
+      "counts_source": "checklists.json 直接抽取自 v2_stage/part1.md、part2.md、part5.md、part6.md 的原位 '- [ ]' 列表，6 组全部 status=exact，非 fallback 代写。"
+    },
+    "routes": {
+      "id": "routes",
+      "title": "选读路线生成器（A/B/C/D 四条路线与 5 种身份预设）",
+      "global": false,
+      "chapters_or_sections": [
+        "roadmap"
+      ],
+      "html_behavior": "在路线图正节（HTML id=roadmap）节后渲染路线生成器，并在顶部工具栏挂全局入口。用户可用原生 <input type='radio' name='route'> 选择 A 完整路线、B 办公实战路线（chapters 恰为 1–9,15–19，不含 25）、C 开发进阶路线（1–27）、D 管理通识路线（1–14,20,21,27,30，25/26 列可选），或用 <select> 选 5 种身份自动载入起点章节（identity_presets）。生成结果以有序章节清单显示，每章前带复选框可标记已读，提供『导出个人路线 JSON/CSV』、『复制章节锚点清单』与原生 window.print() 打印按钮（打印样式隐藏按钮只留清单与复选框）。提供『返回路线图』锚点链接。无 JS 时路线图下方静态 A/B/C/D 路线总表与 5 身份建议表完整可读。",
+      "epub3_behavior": "EPUB 3.0.1 规范本身支持 scripting，但 Apple Books（部分场景受限）、Kindle、KOReader、多看、掌阅、微信读书等主流阅读器常禁用或限制 JS。因此本书 EPUB 3 采用『静态完整内容必现 + 内部锚点双向链接 + 原生 <details>/<summary> 可选增强（不作唯一答案载体）+ 交互 JS 仅在支持脚本的阅读器中静默增强且不报错』的双模式策略；不依赖脚本也能读到全部题目、选项、答案、解析、计算示例与清单勾选框。PDF 页码绝不用于 EPUB 内部定位。 在路线图节后直接印静态 A/B/C/D 四条路线选章对照表（列出每条路线的精确章节号数组、适合人群与可选加读章）与 5 种身份起点表，每章标题配指向对应章内锚点 chN 的可点击内部链接（EPUB 严禁使用 PDF 页码）；另印可手勾的 '☐ 第N章' 空白路线打卡模板。",
+      "docx_behavior": "排印 A/B/C/D 路线表与 5 身份预设表（章节号与 chapters 整数数组一致），后附可勾选的 '☐' 个人路线清单（30 章全列出供勾选或按路线预打勾）与 Word 内部章节超链接，并附指向在线 HTML 路线生成器的超链接。",
+      "pdf_behavior": "排印静态路线对照表与 5 身份起点表、'☐' 个人选章清单，目录与各章标题均带可点击 GoTo 内链（绝不使用页码字符串充当 EPUB 链接），附交互网页链接文字。",
+      "fallback_static": "静态 A/B/C/D 路线章节表 + 5 身份预设表 + '☐' 个人路线清单 + 章节内部锚点跳转。",
+      "script_required": true,
+      "storage_note": "localStorage 可用时保存在本浏览器本地；不可用时降级为本次页面内存保存并在界面明示『仅本次会话有效』，绝不上传服务器，勾选或得分不充当合规证明。",
+      "source_file": "interactive_data/routes.json",
+      "route_B_chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    "glossary": {
+      "id": "glossary",
+      "title": "术语表即时检索与过滤（5 类 189 条核心词条 + 55 个英文缩写，共 244 条）",
+      "global": false,
+      "chapters_or_sections": [
+        "appendix"
+      ],
+      "html_behavior": "顶部工具栏常驻『术语检索』按钮（<button>）打开无障碍对话框式抽屉（role='dialog'、aria-modal='true'、Esc 关闭、焦点陷阱与关闭后焦点归还）。内含 <input type='search'> 关键词输入框（对 term、summary、definition 做大小写不敏感子串匹配）、5 个分类标签筛选按钮与『仅看缩写』开关；结果列表每条显示词条 term、25–40 字 summary 与分类徽标，点击展开完整 definition 与多义词语境说明（如 ANN 近似最近邻/神经网络、ASR 语音识别/攻击成功率、推理 inference/reasoning），并提供『查看附录词条』链接跳到词条 anchor 与按原书引用自动生成的『回跳正文小节』链接（chXX-sYY）。正文由 AST 在每节首次出现该术语处包裹链接指向词条锚点（优先挂每节首次出现，避免满屏蓝字；多义词按语境消歧）。localStorage 只记用户最近搜索词（可清空），不收集隐私。无 JS 时抽屉隐藏而正文术语链接与附录词条页直接可点可用。",
+      "epub3_behavior": "EPUB 3.0.1 规范本身支持 scripting，但 Apple Books（部分场景受限）、Kindle、KOReader、多看、掌阅、微信读书等主流阅读器常禁用或限制 JS。因此本书 EPUB 3 采用『静态完整内容必现 + 内部锚点双向链接 + 原生 <details>/<summary> 可选增强（不作唯一答案载体）+ 交互 JS 仅在支持脚本的阅读器中静默增强且不报错』的双模式策略；不依赖脚本也能读到全部题目、选项、答案、解析、计算示例与清单勾选框。PDF 页码绝不用于 EPUB 内部定位。 不做全局 JS 弹窗依赖。正文每节首次出现的术语用普通内部超链接指向附录术语表中的词条锚点（55 个缩写锚点为 term- 加小写缩写如 #term-rag、#term-ann、#term-asr；5 类 189 个词条用稳定锚点 term-c001..term-c189 并在 glossary.json 提供 anchor 字段），词条下方列『回跳正文』内部链接列表（指向引用过该术语的真实 chXX-sYY 小节）。多义词（推理、ANN、ASR）在附录词条内并列两种释义，正文首次出现处附简短语境注；55 个英文缩写完整排印在『英文缩写速查（按字母序）』表中 55 行不少一行。",
+      "docx_behavior": "正文术语首现处可加 Word 批注/脚注短释义或附录书签超链接；附录完整排印 5 类 189 个术语与 55 行英文缩写速查表（首列词条加粗、附书签），每个词条下排印正文引用小节号并加书签超链接；另在附录前附 GitHub 在线交互术语检索页超链接。",
+      "pdf_behavior": "正文每节首次出现的核心术语在页下脚注或行内括号给出极简短释义并附指向附录词条的内部链接（PDF GoTo），附录完整印 5 类 189 条与恰好 55 行英文缩写速查表；词条后的『见于小节』提供可点击内链（由 PDF 内链自动定位，不写死页码）。",
+      "fallback_static": "正文术语首现锚点链接直达附录词条 + 附录完整 5 类 189 条释义与恰好 55 行缩写表 + 词条回跳正文小节链接（多义词并列释义消歧）。",
+      "script_required": true,
+      "storage_note": "localStorage 可用时保存在本浏览器本地；不可用时降级为本次页面内存保存并在界面明示『仅本次会话有效』，绝不上传服务器，勾选或得分不充当合规证明。",
+      "data_file": "glossary.json",
+      "counts": {
+        "categories": 5,
+        "category_items": 189,
+        "abbreviations": 55,
+        "total_terms": 244
+      },
+      "abbreviation_anchor_rule": "term- + 小写缩写（如 term-ann, term-asr, term-rag）；5 类词条 anchor 为 glossary.json 内固定 term-c001..term-c189，唯一且跨构建不变"
+    },
+    "logits": {
+      "id": "logits",
+      "title": "温度与 top_p 采样概率演示（固定 logits，8.1 节；附 11.1 注意力演示说明）",
+      "global": false,
+      "chapters_or_sections": [
+        "ch08-s01"
+      ],
+      "html_behavior": "在 ch08-s01（8.1 进阶写法与调用参数）小节末尾追加 id='logits'（兼容组件占位名 temp_logits）演示卡。固定候选下一个词 logits=[2.0, 1.0, 0.1]（与原书 8.1 数字完全一致），提供 <input type='range' min='0.1' max='2.0' step='0.1' value='1.0'> 温度滑杆（附同步 number 框与 aria-valuetext 播报当前温度）和 top_p 滑杆（0.1–1.0 step 0.05，默认 1.0，支持核采样截断演示）。用纯前端 JS 按 p_i=exp(z_i/T)/Σexp(z_j/T)（做 max-logit 数值稳定减法，T=0 特判 argmax one-hot）实时重算并更新纯 HTML/CSS 横向条形图（同时以 <table> 同步更新数值文本，避免色觉障碍只看颜色），显示 top-1 概率变化。卡内固定说明：『温度只改变从固定分布抽样的随机性，不改变模型的知识或 logits 本身；温度与 top_p 二选一调整即可，不建议同时大幅修改。』无 JS 时直接展示下方 5 温度静态预计算表与 top_p 表。",
+      "epub3_behavior": "EPUB 3.0.1 规范本身支持 scripting，但 Apple Books（部分场景受限）、Kindle、KOReader、多看、掌阅、微信读书等主流阅读器常禁用或限制 JS。因此本书 EPUB 3 采用『静态完整内容必现 + 内部锚点双向链接 + 原生 <details>/<summary> 可选增强（不作唯一答案载体）+ 交互 JS 仅在支持脚本的阅读器中静默增强且不报错』的双模式策略；不依赖脚本也能读到全部题目、选项、答案、解析、计算示例与清单勾选框。PDF 页码绝不用于 EPUB 内部定位。 直接印『固定 logits 演示：候选 logits=[2.0, 1.0, 0.1]』静态表：T=0.2、0.5、1.0、1.5、2.0 五组概率分布（用 logits_demo.json 的 precomputed 数值，T=0.5 为 0.864/0.117/0.019，T=1.0 为 0.659/0.242/0.099，T=2.0 为 0.502/0.304/0.194），另附 top_p=0.5/0.8/0.95（T=1.0）核采样保留项与归一化概率表，以及『温度趋近 0 时只剩概率最高项（argmax 确定输出）』的文字说明与静态提醒（概率分布不等于知道正确答案的概率）。",
+      "docx_behavior": "排印公式 p_i = exp(z_i / T) ÷ Σ exp(z_j / T)、固定 logits=[2.0, 1.0, 0.1] 的 5 温度概率表与 top_p 截断表（数值直接印出）与比例示意，底部附指向在线交互 HTML 的超链接；数学符号直接排 Unicode 不依赖插件。",
+      "pdf_behavior": "排印公式与 5 温度预计算概率表 + top_p 表 + T→0 趋近确定性的文字说明，表格全部可见不折叠；可附指向在线交互网页的链接文字。",
+      "fallback_static": "5 组温度（0.2/0.5/1.0/1.5/2.0）与 3 组 top_p 的 Python 实算概率表 + 公式与原理说明，静态完整可读。",
+      "script_required": true,
+      "storage_note": "localStorage 可用时保存在本浏览器本地；不可用时降级为本次页面内存保存并在界面明示『仅本次会话有效』，绝不上传服务器，勾选或得分不充当合规证明。",
+      "data_file": "logits_demo.json",
+      "related_p1_component": "attention_demo（挂 ch11-s01，数据源 attention_demo.json，静态排印手算权重 [0.401,0.401,0.198]→[0.6,1.0] 与 3×3 因果掩码热力权重表）"
+    },
+    "examples": {
+      "id": "examples",
+      "title": "示例对照与参考解析折叠卡（30 张正误/改写前后对照卡，六篇各 5 张）",
+      "global": false,
+      "chapters_or_sections": [
+        "ch01-s02",
+        "ch02-s03",
+        "ch03-s02",
+        "ch04-s02",
+        "ch05-s03",
+        "ch06-s04",
+        "ch07-s01",
+        "ch07-s02",
+        "ch08-s01",
+        "ch08-s02",
+        "ch10-s03",
+        "ch11-s01",
+        "ch13-s01",
+        "ch14-s04",
+        "ch15-s04",
+        "ch16-s03",
+        "ch16-s04",
+        "ch17-s02",
+        "ch18-s04",
+        "ch20-s01",
+        "ch20-s02",
+        "ch21-s03",
+        "ch22-s02",
+        "ch23-s04",
+        "ch25-s02",
+        "ch26-s02",
+        "ch27-s02",
+        "ch29-s02",
+        "ch30-s04"
+      ],
+      "html_behavior": "在各示例所属小节（anchor 均为真实 chXX-sYY）末尾插入示例对照卡：使用原生 <details open> 元素（<summary> 为示例标题 + 一句话 summary），内部排印 before_label/before（常见写法或错误示范）与 after_label/after（改进写法或正确示范）双栏对照及 takeaway 可迁移要点。默认 open 使初次加载全部内容直接可见，同时原生 <details>/<summary> 让用户无需任何 JS 就能用键盘 Enter 或鼠标收起/展开；另提供『全部展开』『全部收起』按钮（JS 增强）。script_required=false，因为原生 <details open> 在无 JS 下也可用且默认全展开。",
+      "epub3_behavior": "EPUB 3.0.1 规范本身支持 scripting，但 Apple Books（部分场景受限）、Kindle、KOReader、多看、掌阅、微信读书等主流阅读器常禁用或限制 JS。因此本书 EPUB 3 采用『静态完整内容必现 + 内部锚点双向链接 + 原生 <details>/<summary> 可选增强（不作唯一答案载体）+ 交互 JS 仅在支持脚本的阅读器中静默增强且不报错』的双模式策略；不依赖脚本也能读到全部题目、选项、答案、解析、计算示例与清单勾选框。PDF 页码绝不用于 EPUB 内部定位。 不使用脚本折叠。在对应小节下方直接以带浅色边框的『示例对照 / 参考解析』静态块完整内联印出 before、after 与 takeaway（全部可见，不依赖 <details> 支持），保证任何 EPUB 阅读器均完整显示。",
+      "docx_behavior": "在小节下方以『示例对照与参考解析』小标题直接排印 before_label/before、after_label/after 和 takeaway 三段（默认展开，打印不遗漏），30 张卡全部正文可见。",
+      "pdf_behavior": "在小节下方直接完整排印示例标题、错误/未处理写法、改进/核验后写法与可迁移要点（无需点击即可阅读，PDF 打印即得完整内容），文字与 examples.json 的 reading_examples 一致。",
+      "fallback_static": "30 张卡在小节下方“参考解析”直接完整静态展开（无脚本、无点击即可读全 before/after/takeaway）。",
+      "script_required": false,
+      "storage_note": "localStorage 可用时保存在本浏览器本地；不可用时降级为本次页面内存保存并在界面明示『仅本次会话有效』，绝不上传服务器，勾选或得分不充当合规证明。",
+      "total_cards": 30,
+      "data_file": "examples.json 的 reading_examples",
+      "part_distribution": {
+        "1": 5,
+        "2": 5,
+        "3": 5,
+        "4": 5,
+        "5": 5,
+        "6": 5
+      }
+    },
+    "progress": {
+      "id": "progress",
+      "title": "阅读进度追踪、路线打卡与一键继续上次阅读（30 章 + 117 个精读小节 + 固定页）",
+      "global": true,
+      "chapters_or_sections": [
+        "ch1",
+        "ch2",
+        "ch3",
+        "ch4",
+        "ch5",
+        "ch6",
+        "ch7",
+        "ch8",
+        "ch9",
+        "ch10",
+        "ch11",
+        "ch12",
+        "ch13",
+        "ch14",
+        "ch15",
+        "ch16",
+        "ch17",
+        "ch18",
+        "ch19",
+        "ch20",
+        "ch21",
+        "ch22",
+        "ch23",
+        "ch24",
+        "ch25",
+        "ch26",
+        "ch27",
+        "ch28",
+        "ch29",
+        "ch30",
+        "preface",
+        "roadmap",
+        "appendix"
+      ],
+      "html_behavior": "顶部工具栏『我的进度』按钮打开全局进度抽屉：显示 30 章已完成百分比、当前所选路线（A/B/C/D）内章节完成百分比、每章精读小节（117 节，progress_spec.json 已给真实 chXX-sYY 与标题）勾选进度。章首/章末导航处有本章『标记本章已读』与精读小节复选框。阅读位置用 IntersectionObserver 或 scroll 防抖记录当前视口最靠近的标题 id 到 localStorage『ai_book_v2_last_read』（存 JSON {anchor, label, updated_at}），章勾选状态存前缀 'ai_book_v2_progress_'（如 ai_book_v2_progress_ch01='1'），一键『继续上次阅读』读取该 key 平滑滚动到对应锚点并高亮。支持导出进度 JSON 备份、导入校验 JSON 恢复，以及『清除全部进度』按钮。localStorage 不可用时降级为内存并提示『仅本次会话有效』。无 JS 时页面静态目录与上一章/下一章导航完整可用。",
+      "epub3_behavior": "EPUB 3.0.1 规范本身支持 scripting，但 Apple Books（部分场景受限）、Kindle、KOReader、多看、掌阅、微信读书等主流阅读器常禁用或限制 JS。因此本书 EPUB 3 采用『静态完整内容必现 + 内部锚点双向链接 + 原生 <details>/<summary> 可选增强（不作唯一答案载体）+ 交互 JS 仅在支持脚本的阅读器中静默增强且不报错』的双模式策略；不依赖脚本也能读到全部题目、选项、答案、解析、计算示例与清单勾选框。PDF 页码绝不用于 EPUB 内部定位。 顶部无脚本工具条不提供假打卡。在『路线图』节后附一张静态『全书 30 章阅读打卡表』（每行：章号、章名链接 chN、A/B/C/D 路线标记列、空白 '☐ 未读  ☐ 已读'、精读小节号内链目录），读者可在支持批注的 EPUB 阅读器中打勾，或按内部锚点目录自由跳读；全书不用 PDF 页码定位。",
+      "docx_behavior": "在路线图节后附 30 行打卡表（含章名超链接、路线归属、'☐ 未读 ☐ 已读' 字符复选框与精读小节号），读者可在 Word 里把 ☐ 改为 ☑ 或用批注打勾，另附指向在线 HTML 进度页的链接。",
+      "pdf_behavior": "印可打印的『全书 30 章与精读小节打卡表』（☐ 方框清晰、每行留有笔记窄列），目录与章节标题带可点击 GoTo 内链跳转；同时附指向配套交互 HTML 进度页的网址文字。",
+      "fallback_static": "可打印/可批注的 30 章静态打卡表（含 ☐ 与精读小节内链）+ 静态内部锚点目录。",
+      "script_required": true,
+      "storage_note": "localStorage 可用时保存在本浏览器本地；不可用时降级为本次页面内存保存并在界面明示『仅本次会话有效』，绝不上传服务器，勾选或得分不充当合规证明。",
+      "data_file": "progress_spec.json"
+    }
+  },
+  "placements": [
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "component_id": "quiz",
+      "instance_id": "quiz-ch01",
+      "chapter": 1,
+      "anchor": "ch01-faq",
+      "insert_position": "before_faq（渲染到该章『本章常见问答』之前）",
+      "rendered_block_id": "ch01-quiz",
+      "question_ids": [
+        "quiz-ch01-q01",
+        "quiz-ch01-q02",
+        "quiz-ch01-q03",
+        "quiz-ch01-q04",
+        "quiz-ch01-q05"
+      ],
+      "question_count": 5,
+      "note": "正文不依赖 HTML 注释占位，由组装器直接按 anchor 注入；HTML 展示交互测验卡，EPUB/PDF/DOCX 静态排印题目区（带答案区跳转链接）+ 参考答案与解析分组（带返回题目链接）。"
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "component_id": "quiz",
+      "instance_id": "quiz-ch03",
+      "chapter": 3,
+      "anchor": "ch03-faq",
+      "insert_position": "before_faq（渲染到该章『本章常见问答』之前）",
+      "rendered_block_id": "ch03-quiz",
+      "question_ids": [
+        "quiz-ch03-q01",
+        "quiz-ch03-q02",
+        "quiz-ch03-q03",
+        "quiz-ch03-q04",
+        "quiz-ch03-q05"
+      ],
+      "question_count": 5,
+      "note": "正文不依赖 HTML 注释占位，由组装器直接按 anchor 注入；HTML 展示交互测验卡，EPUB/PDF/DOCX 静态排印题目区（带答案区跳转链接）+ 参考答案与解析分组（带返回题目链接）。"
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "component_id": "quiz",
+      "instance_id": "quiz-ch07",
+      "chapter": 7,
+      "anchor": "ch07-faq",
+      "insert_position": "before_faq（渲染到该章『本章常见问答』之前）",
+      "rendered_block_id": "ch07-quiz",
+      "question_ids": [
+        "quiz-ch07-q01",
+        "quiz-ch07-q02",
+        "quiz-ch07-q03",
+        "quiz-ch07-q04",
+        "quiz-ch07-q05"
+      ],
+      "question_count": 5,
+      "note": "正文不依赖 HTML 注释占位，由组装器直接按 anchor 注入；HTML 展示交互测验卡，EPUB/PDF/DOCX 静态排印题目区（带答案区跳转链接）+ 参考答案与解析分组（带返回题目链接）。"
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "component_id": "quiz",
+      "instance_id": "quiz-ch15",
+      "chapter": 15,
+      "anchor": "ch15-faq",
+      "insert_position": "before_faq（渲染到该章『本章常见问答』之前）",
+      "rendered_block_id": "ch15-quiz",
+      "question_ids": [
+        "quiz-ch15-q01",
+        "quiz-ch15-q02",
+        "quiz-ch15-q03",
+        "quiz-ch15-q04",
+        "quiz-ch15-q05"
+      ],
+      "question_count": 5,
+      "note": "正文不依赖 HTML 注释占位，由组装器直接按 anchor 注入；HTML 展示交互测验卡，EPUB/PDF/DOCX 静态排印题目区（带答案区跳转链接）+ 参考答案与解析分组（带返回题目链接）。"
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "component_id": "quiz",
+      "instance_id": "quiz-ch22",
+      "chapter": 22,
+      "anchor": "ch22-faq",
+      "insert_position": "before_faq（渲染到该章『本章常见问答』之前）",
+      "rendered_block_id": "ch22-quiz",
+      "question_ids": [
+        "quiz-ch22-q01",
+        "quiz-ch22-q02",
+        "quiz-ch22-q03",
+        "quiz-ch22-q04",
+        "quiz-ch22-q05"
+      ],
+      "question_count": 5,
+      "note": "正文不依赖 HTML 注释占位，由组装器直接按 anchor 注入；HTML 展示交互测验卡，EPUB/PDF/DOCX 静态排印题目区（带答案区跳转链接）+ 参考答案与解析分组（带返回题目链接）。"
+    },
+    {
+      "id": "quiz",
+      "type": "quiz",
+      "component_id": "quiz",
+      "instance_id": "quiz-ch25",
+      "chapter": 25,
+      "anchor": "ch25-faq",
+      "insert_position": "before_faq（渲染到该章『本章常见问答』之前）",
+      "rendered_block_id": "ch25-quiz",
+      "question_ids": [
+        "quiz-ch25-q01",
+        "quiz-ch25-q02",
+        "quiz-ch25-q03",
+        "quiz-ch25-q04",
+        "quiz-ch25-q05"
+      ],
+      "question_count": 5,
+      "note": "正文不依赖 HTML 注释占位，由组装器直接按 anchor 注入；HTML 展示交互测验卡，EPUB/PDF/DOCX 静态排印题目区（带答案区跳转链接）+ 参考答案与解析分组（带返回题目链接）。"
+    },
+    {
+      "id": "score_4d",
+      "type": "calculators",
+      "component_id": "calculators",
+      "aliases": [
+        "priority_score_4d"
+      ],
+      "chapter": 4,
+      "anchor": "ch04-s02",
+      "insert_position": "section_end",
+      "placement_mode": "section_end_append",
+      "note": "组装器在指定小节末尾追加渲染该计算器卡（含静态算例、刻度表与空白评分/记录表）。"
+    },
+    {
+      "id": "token_cost",
+      "type": "calculators",
+      "component_id": "calculators",
+      "aliases": [
+        "cost_task"
+      ],
+      "chapter": 6,
+      "anchor": "ch06-s04",
+      "insert_position": "section_end",
+      "placement_mode": "section_end_append",
+      "note": "组装器在指定小节末尾追加渲染该计算器卡（含静态算例、刻度表与空白评分/记录表）。"
+    },
+    {
+      "id": "vram",
+      "type": "calculators",
+      "component_id": "calculators",
+      "aliases": [
+        "vram_estimate"
+      ],
+      "chapter": 22,
+      "anchor": "ch22-s02",
+      "insert_position": "section_end",
+      "placement_mode": "section_end_append",
+      "note": "组装器在指定小节末尾追加渲染该计算器卡（含静态算例、刻度表与空白评分/记录表）。"
+    },
+    {
+      "id": "kv_cache",
+      "type": "calculators",
+      "component_id": "calculators",
+      "aliases": [],
+      "chapter": 22,
+      "anchor": "ch22-s02",
+      "insert_position": "section_end",
+      "placement_mode": "section_end_append",
+      "note": "组装器在指定小节末尾追加渲染该计算器卡（含静态算例、刻度表与空白评分/记录表）。"
+    },
+    {
+      "id": "vector_mem",
+      "type": "calculators",
+      "component_id": "calculators",
+      "aliases": [],
+      "chapter": 17,
+      "anchor": "ch17-s03",
+      "insert_position": "section_end",
+      "placement_mode": "section_end_append",
+      "note": "组装器在指定小节末尾追加渲染该计算器卡（含静态算例、刻度表与空白评分/记录表）。"
+    },
+    {
+      "id": "checklists",
+      "type": "checklists",
+      "component_id": "checklists",
+      "chapter": 5,
+      "anchor": "ch05-s03",
+      "group_ids": [
+        "cl05-data",
+        "cl05-perm",
+        "cl05-cost"
+      ],
+      "list_ids": [
+        "cl05-data",
+        "cl05-perm",
+        "cl05-cost"
+      ],
+      "insert_position": "in_place_replace_static_checklist",
+      "note": "HTML 将原位静态 - [ ] 列表替换为同源交互勾选卡（文本与正文一字不差）；EPUB/DOCX/PDF 保留原静态列表渲染为 ☐，不重复插入。"
+    },
+    {
+      "id": "checklists",
+      "type": "checklists",
+      "component_id": "checklists",
+      "chapter": 7,
+      "anchor": "ch07-s01",
+      "group_ids": [
+        "cl07-prompt"
+      ],
+      "list_ids": [
+        "cl07-prompt"
+      ],
+      "insert_position": "in_place_replace_static_checklist",
+      "note": "HTML 将原位静态 - [ ] 列表替换为同源交互勾选卡（文本与正文一字不差）；EPUB/DOCX/PDF 保留原静态列表渲染为 ☐，不重复插入。"
+    },
+    {
+      "id": "checklists",
+      "type": "checklists",
+      "component_id": "checklists",
+      "chapter": 23,
+      "anchor": "ch23-s04",
+      "group_ids": [
+        "cl23-release"
+      ],
+      "list_ids": [
+        "cl23-release"
+      ],
+      "insert_position": "in_place_replace_static_checklist",
+      "note": "HTML 将原位静态 - [ ] 列表替换为同源交互勾选卡（文本与正文一字不差）；EPUB/DOCX/PDF 保留原静态列表渲染为 ☐，不重复插入。"
+    },
+    {
+      "id": "checklists",
+      "type": "checklists",
+      "component_id": "checklists",
+      "chapter": 26,
+      "anchor": "ch26-s04",
+      "group_ids": [
+        "cl26-agent"
+      ],
+      "list_ids": [
+        "cl26-agent"
+      ],
+      "insert_position": "in_place_replace_static_checklist",
+      "note": "HTML 将原位静态 - [ ] 列表替换为同源交互勾选卡（文本与正文一字不差）；EPUB/DOCX/PDF 保留原静态列表渲染为 ☐，不重复插入。"
+    },
+    {
+      "id": "routes",
+      "type": "routes",
+      "component_id": "routes",
+      "anchor": "roadmap",
+      "global": true,
+      "insert_position": "after_roadmap_heading",
+      "note": "路线图正节（HTML id=roadmap）处渲染路线生成器与 A/B/C/D 静态路线卡，顶部工具栏同时挂全局抽屉入口。"
+    },
+    {
+      "id": "glossary",
+      "type": "glossary",
+      "component_id": "glossary",
+      "global": true,
+      "location": "top_toolbar_drawer_and_term_first_mention",
+      "fallback_target_anchor": "appendix",
+      "note": "顶部工具栏全局抽屉提供即时检索/分类过滤；正文由 AST 驱动在术语每节首次出现处加可点击词条锚点链接，无 JS 跳附录词条（5 类 189 条 + 55 缩写）。"
+    },
+    {
+      "id": "logits",
+      "type": "logits",
+      "component_id": "logits",
+      "aliases": [
+        "temp_logits"
+      ],
+      "chapter": 8,
+      "anchor": "ch08-s01",
+      "insert_position": "section_end",
+      "placement_mode": "section_end_append"
+    },
+    {
+      "id": "attention_demo",
+      "type": "attention_demo",
+      "component_id": "attention_demo",
+      "chapter": 11,
+      "anchor": "ch11-s01",
+      "insert_position": "section_end",
+      "placement_mode": "section_end_append"
+    },
+    {
+      "id": "vector_mem",
+      "type": "vector_mem",
+      "component_id": "calculators",
+      "chapter": 17,
+      "anchor": "ch17-s03",
+      "insert_position": "section_end",
+      "placement_mode": "section_end_append",
+      "note": "P1 裸向量坐标内存下界估算器（17.3 节），归入 calculators.json 第 5 项，静态文字仅称『裸向量坐标下界』。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 1,
+      "anchor": "ch01-s02",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-01-fake-cases"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 2,
+      "anchor": "ch02-s03",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-02-hallucination-mech"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 3,
+      "anchor": "ch03-s02",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-03-open-weights"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 4,
+      "anchor": "ch04-s02",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-04-priority-score"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 5,
+      "anchor": "ch05-s03",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-05-tool-permission"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 6,
+      "anchor": "ch06-s04",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-06-token-cost"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 7,
+      "anchor": "ch07-s01",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-07-weekly-report"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 7,
+      "anchor": "ch07-s02",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-07-prompt-contrast"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 8,
+      "anchor": "ch08-s01",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-08-temperature"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 8,
+      "anchor": "ch08-s02",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-08-prompt-injection"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 10,
+      "anchor": "ch10-s03",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-10-overfit",
+        "ex-10-grad-vanish"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 11,
+      "anchor": "ch11-s01",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-11-attention-interpret"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 13,
+      "anchor": "ch13-s01",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-13-receptive-field"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 14,
+      "anchor": "ch14-s04",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-14-ocr-hallucination"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 15,
+      "anchor": "ch15-s04",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-15-json-retry"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 16,
+      "anchor": "ch16-s03",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-16-permission-rag"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 16,
+      "anchor": "ch16-s04",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-16-rag-verify"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 17,
+      "anchor": "ch17-s02",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-17-filter-k"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 18,
+      "anchor": "ch18-s04",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-18-agent-perm"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 20,
+      "anchor": "ch20-s01",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-20-rag-vs-sft"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 20,
+      "anchor": "ch20-s02",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-20-sft-data"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 21,
+      "anchor": "ch21-s03",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-21-reward-hacking"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 22,
+      "anchor": "ch22-s02",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-22-moe-kv"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 23,
+      "anchor": "ch23-s04",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-23-canary-rollback"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 25,
+      "anchor": "ch25-s02",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-25-ai-label-appeal"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 26,
+      "anchor": "ch26-s02",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-26-indirect-redteam"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 27,
+      "anchor": "ch27-s02",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-27-judge-bias"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 29,
+      "anchor": "ch29-s02",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-29-tco-trap"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "examples",
+      "type": "examples",
+      "component_id": "examples",
+      "chapter": 30,
+      "anchor": "ch30-s04",
+      "insert_position": "section_end",
+      "example_ids": [
+        "ex-30-fact-tier"
+      ],
+      "note": "HTML 在该小节末尾插入 <details> 折叠对照卡（附默认展开的完整静态内容兜底）；EPUB/DOCX/PDF 在小节下方“参考解析”中直接完整内联排印。"
+    },
+    {
+      "id": "progress",
+      "type": "progress",
+      "component_id": "progress",
+      "global": true,
+      "location": "top_toolbar_drawer_and_chapter_nav",
+      "tracked_chapter_anchors": [
+        "ch1",
+        "ch2",
+        "ch3",
+        "ch4",
+        "ch5",
+        "ch6",
+        "ch7",
+        "ch8",
+        "ch9",
+        "ch10",
+        "ch11",
+        "ch12",
+        "ch13",
+        "ch14",
+        "ch15",
+        "ch16",
+        "ch17",
+        "ch18",
+        "ch19",
+        "ch20",
+        "ch21",
+        "ch22",
+        "ch23",
+        "ch24",
+        "ch25",
+        "ch26",
+        "ch27",
+        "ch28",
+        "ch29",
+        "ch30"
+      ],
+      "note": "顶部工具栏全局抽屉展示全书与路线完成百分比、一键继续上次阅读（localStorage key ai_book_v2_last_read），各章导航尾部附本章精读小节打卡勾选与静态替代。"
+    },
+    {
+      "id": "code",
+      "type": "code",
+      "component_id": "code",
+      "global": true,
+      "location": "every_fenced_code_block",
+      "note": "由 AST 扫描最终书稿代码块并按 examples.json 的 code_examples（full_code / code_preview 与 repo_path）匹配，加语言标识、仓库路径与完整 GitHub URL；无 JS 保留可选中代码与文字链接。"
+    }
+  ],
+  "p0_additional_components": {
+    "navigation": {
+      "id": "navigation",
+      "title": "全书导航、四条路线与交叉引用跳转返回",
+      "html_behavior": "每页顶部固定工具条含『目录（#toc）/ 路线图（#roadmap）/ 术语 / 进度 / 继续上次阅读』；每章首尾有『上一章 / 返回目录 #toc / 返回路线图 #roadmap / 下一章』原生链接；正文所有 X.Y 节交叉引用渲染为 href='#chXX-sYY' 内链，并用纯 JS 维护历史栈支持『返回刚才位置』（无 JS 时浏览器自带后退键可用）。",
+      "epub3_behavior": "EPUB 3 nav.xhtml（epub:type='toc'）+ 兼容 NCX 双目录完整列出 30 章与层级小节链接；正文交叉引用用相对 XHTML 文件 + #chXX-sYY 片段锚点，绝不使用 PDF 页码；每章末放上一章/下一章/回目录内部相对链接。",
+      "docx_behavior": "Word 自动目录 + 标题 1/2/3 大纲级别导航窗格 + 章末上一章/下一章/回目录书签超链接 + 交叉引用书签链接。",
+      "pdf_behavior": "PDF 大纲书签（Outline，覆盖 30 章与核心小节）+ 目录页可点击 GoTo 内链 + 正文交叉引用 GoTo 内链 + 参考文献外部 URI 可点击链接。",
+      "fallback_static": "目录页 + 每章首尾上一章/下一章文字链接 + 稳定章节锚点（chN、chXX-sYY、chXX-faq、chXX-try），零脚本全通。",
+      "script_required": false
+    },
+    "code": {
+      "id": "code",
+      "title": "代码一键复制与配套仓库定位",
+      "html_behavior": "AST 在每个围栏 <pre><code> 右上角加工具条：语言徽标、配套仓库相对路径（repo_path）与完整 GitHub 链接（https://github.com/ZZH-2004723/general-ai-guide-code-examples/blob/main/...，target='_blank' rel='noopener'），以及『复制代码』<button>。点击调用 navigator.clipboard.writeText；若剪贴板 API 被拒，自动用 Range 选中代码文本并提示『已为您选中代码，请按 Ctrl+C（Mac 按 Cmd+C）复制』，不弹报错中断。",
+      "epub3_behavior": "不放假复制按钮。代码块用等宽字体、保留换行与缩进、可长按选中复制；代码块上方或下方印语言标识、配套仓库相对路径与完整 https://github.com/... 可点击外链 URL 文字。",
+      "docx_behavior": "代码用 Consolas/等宽样式段落（浅灰底纹框，可选中复制），代码上方排印语言、仓库相对路径与完整可点击 GitHub 超链接 URL；不放假按钮。",
+      "pdf_behavior": "代码用等宽字体完整排印（长行不截断），上方印语言、仓库路径与完整可点击 URI 链接（打印出来也能照字母手动输入）。",
+      "fallback_static": "可选中等宽代码 + 语言标签 + repo_path + 完整 GitHub blob/main 链接（可点击、可照抄）。",
+      "script_required": false,
+      "repo_base": "https://github.com/ZZH-2004723/general-ai-guide-code-examples",
+      "branch": "main"
+    }
+  },
+  "p1_components": {
+    "attention_demo": {
+      "id": "attention_demo",
+      "anchor": "ch11-s01",
+      "data_file": "attention_demo.json",
+      "html_behavior": "在 11.1 末尾展示 q₁ 对三个 K 的点积、除以 √2 缩放、Softmax 归一化与加权 V 求和的分步表与可切换热力格（原生表格色阶 + 数值文本）；无 JS 全部数值表直接可见。",
+      "fallback_static": "静态分步手算表（[1,1,0]/√2→权重约 [0.401,0.401,0.198]→加权和约 [0.6,1.0]）、3×3 因果掩码权重表与『注意力权重不等于因果理由』警示。"
+    },
+    "local_search": {
+      "id": "local_search",
+      "anchor": "roadmap",
+      "global": true,
+      "html_behavior": "顶部工具栏搜索框读取构建期内嵌的 chapters/sections 索引（仅标题、X.Y 小节号与 chXX-sYY 锚点，不含敏感外部请求），即时过滤标题与关键词，点击结果跳对应 #chXX-sYY。",
+      "fallback_static": "完整静态目录（含 30 章与 125 个 X.Y 小节内部锚点链接）+ 浏览器自带 Ctrl/Cmd+F 页内查找提示。"
+    },
+    "data_portability": {
+      "id": "data_portability",
+      "global": true,
+      "html_behavior": "在进度抽屉与清单面板提供『导出本地数据（JSON / CSV）』与『导入 JSON』。导入前校验 JSON 语法、文件大小上限（≤2MB）、schema 字段白名单与 group_id/question_id 是否属于已知集合，非法文件拒绝导入并给出明确原因。默认所有数据只留在本地浏览器，不上传服务器，且不保存用户任务正文（只存勾选布尔值、得分、计算器数值参数）。",
+      "fallback_static": "静态页说明数据仅存本地浏览器的隐私边界；离线读者可手工记录勾选表与得分表。"
+    }
+  }
+}

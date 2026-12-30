@@ -1,0 +1,10 @@
+State = {"question": "", "user_id": "", "chunks": [], "retries": 0,
+         "answer": "", "sources": [], "source_chunks": [], "need_human": False,
+         "pending_action": None, "log": []}
+Trigger(表单/Webhook) → 输入校验(user_id 非空、len(question) <= 500)
+  → [检索节点 stage17_vector（owner 预过滤 + 阈值）]
+  → [条件节点：是否明确命中？]
+     ├─ 未命中 且 retries < 2 → [_rewrite_query：retries += 1、放宽阈值] → 回检索(Loop)
+     └─ 未命中 且 retries >= 2 → [拒答兜底：“资料中没有明确依据” + 记日志] → 退出
+     ├─ 命中纯问答 → [生成 stage16_rag（离线规则或 --api）] → [分发与 JSONL 留档] → 退出
+     └─ 日程/写提醒 → [工具分支 stage18_agent] → [confirm=True 才放行 create_todo] → [留档] → 退出
