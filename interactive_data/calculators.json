@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "storage_prefix": "ai_book_v2_calc_",
-  "formula_engine": "所有 compute.type 均为 formula，expr 仅含数字、fields 中字段名、+ - * / ( ) 与空格（不含任何函数调用或变量赋值），渲染器用 AST 四则白名单求值；results[] 每项 expr 同样只引用 fields 字段，可独立并行求值。",
+  "formula_engine": "所有 compute.type 均为 formula，expr 仅含数字、fields 中字段名、 + - * / ( ) 与空格（不含任何函数调用或变量赋值），渲染器用 AST 四则白名单求值；results[] 每项 expr 同样只引用 fields 字段，可独立并行求值。",
   "calculators": [
     {
       "id": "score_4d",
@@ -24,7 +24,7 @@
           "max": 5,
           "step": 1,
           "value": 4,
-          "help": "1分=每月零星几次或更低；3分=每周约1—2次；5分=几乎每天多次。越高越值得做。"
+          "help": "1分 = 每月零星几次或更低；3分 = 每周约1—2次；5分 = 几乎每天多次。越高越值得做。"
         },
         {
           "name": "duration",
@@ -34,7 +34,7 @@
           "max": 5,
           "step": 1,
           "value": 4,
-          "help": "1分=5分钟以内；3分=20—40分钟；5分=半天以上。只计纯人工原用时，不含 AI 检查修改（后者放下方省时项）。"
+          "help": "1分 = 5分钟以内；3分 = 20—40分钟；5分 = 半天以上。只计纯人工原用时，不含 AI 检查修改（后者放下方省时项）。"
         },
         {
           "name": "verifiable",
@@ -44,7 +44,7 @@
           "max": 5,
           "step": 1,
           "value": 5,
-          "help": "1分=很难核对、凭感觉；3分=需对照重点抽查；5分=一眼或几条规则就能判定。越易验收分越高。"
+          "help": "1分 = 很难核对、凭感觉；3分 = 需对照重点抽查；5分 = 一眼或几条规则就能判定。越易验收分越高。"
         },
         {
           "name": "risk",
@@ -54,7 +54,7 @@
           "max": 5,
           "step": 1,
           "value": 2,
-          "help": "1分=内部草稿改字即好；3分=影响团队内部判断；5分=涉法律合规、资金或人身安全。风险放在分母，分越高总分越低。"
+          "help": "1分 = 内部草稿改字即好；3分 = 影响团队内部判断；5分 = 涉法律合规、资金或人身安全。风险放在分母，分越高总分越低。"
         },
         {
           "name": "weekly_count",
@@ -87,7 +87,7 @@
           "step": 1,
           "value": 13,
           "unit": "分钟/次",
-          "help": "AI 起草 + 人工核对数字与改语气全部算入，周报算例为 3+10=13 分钟；返工严重时要如实填大。"
+          "help": "AI 起草 + 人工核对数字与改语气全部算入，周报算例为 3 + 10 = 13 分钟；返工严重时要如实填大。"
         },
         {
           "name": "weeks_per_year",
@@ -105,12 +105,12 @@
         "type": "formula",
         "expr": "freq * duration * verifiable / risk",
         "time_formula": "weekly_saved_min = weekly_count * (manual_per_time - ai_total_per_time)；yearly_saved_hours = weekly_saved_min * weeks_per_year / 60（这些项同步在 results 中计算）",
-        "scale_note": "优先级得分范围 0.20（1×1×1÷5）至 125.00（5×5×5÷1）。整理会议纪要 (4,4,5,2)=40，写周报 (4,3,4,2)=24，含报价客户邮件 (5,3,3,5)=9，绝版老照片上色 (1,2,3,1)=6。"
+        "scale_note": "优先级得分范围 0.20（1 × 1 × 1 ÷ 5）至 125.00（5 × 5 × 5 ÷ 1）。整理会议纪要 (4,4,5,2) = 40，写周报 (4,3,4,2) = 24，含报价客户邮件 (5,3,3,5) = 9，绝版老照片上色 (1,2,3,1) = 6。"
       },
       "results": [
         {
           "key": "priority_score",
-          "label": "优先级得分（频率×耗时×可验证÷风险）",
+          "label": "优先级得分（频率 × 耗时 × 可验证 ÷ 风险）",
           "expr": "freq * duration * verifiable / risk",
           "unit": "分",
           "expected_value": 40.0
@@ -198,7 +198,7 @@
             3,
             5,
             9.0,
-            "高风险警示（risk=5）：只做辅助草稿，人拍板"
+            "高风险警示（risk = 5）：只做辅助草稿，人拍板"
           ],
           [
             "给绝版老照片上色",
@@ -277,10 +277,10 @@
           "ai_total_per_time": 13,
           "weeks_per_year": 52
         },
-        "inputs_text": "主算例「整理会议纪要」：频率 freq=4、单次纯人工耗时 duration=4、可验证程度 verifiable=5、风险 risk=2；省时账取正文周报算例参数 weekly_count=1、manual_per_time=60、ai_total_per_time=13、weeks_per_year=52。",
+        "inputs_text": "主算例「整理会议纪要」：频率 freq = 4、单次纯人工耗时 duration = 4、可验证程度 verifiable = 5、风险 risk = 2；省时账取正文周报算例参数 weekly_count = 1、manual_per_time = 60、ai_total_per_time = 13、weeks_per_year = 52。",
         "expected_value": 40.0,
-        "result_text": "优先级得分 = 4×4×5÷2 = 40（精确 40.0）。省时演算：每周原人工 60 分钟（收集整理 40 + 组织语言 20），AI 起草约 3 分钟加人工核对数字与改语气约 10 分钟合计 13 分钟，每周净省 60−13=47 分钟；一年按 52 周计为 52×47=2444 分钟，约 2444÷60=40.7333 小时（约 40.7 小时，原书概括为约 40 小时）。",
-        "minutes_example": "60→13 分钟演算（每周写 1 次周报教学假设）：manual_min=60（收集整理 40+组织语言 20），ai_draft_min=3，verify_min=10，ai_total_min=3+10=13，weekly_saved_min=47，weeks=52，每年节省 2444 分钟，yearly_saved_hours≈40.73（约 40.7）小时。这是教学假设算例不是普遍承诺，成立前提是模板稳定、输入规整、抽检复核而非逐字重写、写错代价可控；同时另记误差账（频繁错关键数字会导致核对反超人工）与学习成本（首次搭模板可能花 30—60 分钟），最可靠检验法是连续实测 3 次记录纯人工耗时与 AI 总耗时。",
+        "result_text": "优先级得分 = 4 × 4 × 5 ÷ 2 = 40（精确 40.0）。省时演算：每周原人工 60 分钟（收集整理 40 + 组织语言 20），AI 起草约 3 分钟加人工核对数字与改语气约 10 分钟合计 13 分钟，每周净省 60 − 13 = 47 分钟；一年按 52 周计为 52 × 47 = 2444 分钟，约 2444 ÷ 60 = 40.7333 小时（约 40.7 小时，原书概括为约 40 小时）。",
+        "minutes_example": "60→13 分钟演算（每周写 1 次周报教学假设）：manual_min = 60（收集整理 40 + 组织语言 20），ai_draft_min = 3，verify_min = 10，ai_total_min = 3 + 10 = 13，weekly_saved_min = 47，weeks = 52，每年节省 2444 分钟，yearly_saved_hours≈40.73（约 40.7）小时。这是教学假设算例不是普遍承诺，成立前提是模板稳定、输入规整、抽检复核而非逐字重写、写错代价可控；同时另记误差账（频繁错关键数字会导致核对反超人工）与学习成本（首次搭模板可能花 30—60 分钟），最可靠检验法是连续实测 3 次记录纯人工耗时与 AI 总耗时。",
         "expected_results": {
           "priority_score": 40.0,
           "weekly_saved_minutes": 47,
@@ -298,7 +298,7 @@
             "risk": 2
           },
           "expected_value": 40.0,
-          "result_text": "优先级得分 = 4×4×5÷2 = 40.00 分；默认省时参数下周省 47 分钟、年省约 40.73 小时（教学假设）。",
+          "result_text": "优先级得分 = 4 × 4 × 5 ÷ 2 = 40.00 分；默认省时参数下周省 47 分钟、年省约 40.73 小时（教学假设）。",
           "expected_results": {
             "priority_score": 40.0,
             "weekly_saved_minutes": 47,
@@ -315,7 +315,7 @@
             "risk": 2
           },
           "expected_value": 24.0,
-          "result_text": "优先级得分 = 4×3×4÷2 = 24.00 分。",
+          "result_text": "优先级得分 = 4 × 3 × 4 ÷ 2 = 24.00 分。",
           "expected_results": {
             "priority_score": 24.0,
             "weekly_saved_minutes": 47,
@@ -332,7 +332,7 @@
             "risk": 5
           },
           "expected_value": 9.0,
-          "result_text": "优先级得分 = 5×3×3÷5 = 9.00 分；risk=5≥4 触发高风险常显警示：只能让 AI 辅助查资料与打草稿，报价必须由人核对拍板。",
+          "result_text": "优先级得分 = 5 × 3 × 3 ÷ 5 = 9.00 分；risk = 5≥4 触发高风险常显警示：只能让 AI 辅助查资料与打草稿，报价必须由人核对拍板。",
           "expected_results": {
             "priority_score": 9.0,
             "weekly_saved_minutes": 47,
@@ -349,7 +349,7 @@
             "risk": 1
           },
           "expected_value": 6.0,
-          "result_text": "优先级得分 = 1×2×3÷1 = 6.00 分；频率极低不值得优先搭流程。",
+          "result_text": "优先级得分 = 1 × 2 × 3 ÷ 1 = 6.00 分；频率极低不值得优先搭流程。",
           "expected_results": {
             "priority_score": 6.0,
             "weekly_saved_minutes": 47,
@@ -404,7 +404,7 @@
           "step": 0.1,
           "value": 2,
           "unit": "单价货币/百万 Token（默认美元）",
-          "help": "默认 2 是 6.4 正文快速档静态假设 A=2；币种用美元还是人民币自选，保持与输出单价同币种即可。"
+          "help": "默认 2 是 6.4 正文快速档静态假设 A = 2；币种用美元还是人民币自选，保持与输出单价同币种即可。"
         },
         {
           "name": "out_tokens",
@@ -426,7 +426,7 @@
           "step": 0.1,
           "value": 8,
           "unit": "单价货币/百万 Token（默认美元）",
-          "help": "默认 8 是 6.4 正文快速档静态假设 B=8；旗舰档静态对照可另填 C、D（如 20、80，仅演示非报价）。"
+          "help": "默认 8 是 6.4 正文快速档静态假设 B = 8；旗舰档静态对照可另填 C、D（如 20、80，仅演示非报价）。"
         },
         {
           "name": "tool_fee",
@@ -459,19 +459,19 @@
           "step": 0.05,
           "value": 0.8,
           "unit": "比例",
-          "help": "假设每次尝试相互独立，一次尝试就达标交付的概率 p；p=0.8 表示平均尝试 1÷0.8=1.25 次才成功一次。切勿填 0。"
+          "help": "假设每次尝试相互独立，一次尝试就达标交付的概率 p；p = 0.8 表示平均尝试 1 ÷ 0.8 = 1.25 次才成功一次。切勿填 0。"
         }
       ],
       "compute": {
         "type": "formula",
         "expr": "(in_tokens * (1 - cache_discount) * in_price / 1000000 + out_tokens * out_price / 1000000 + tool_fee + manual_per_try) / success_rate",
-        "time_formula": "单次模型费 = (输入Token×(1−缓存折扣)/1e6)×输入单价 + (输出Token/1e6)×输出单价；6.4 简化系数形式为 0.03A+0.008B。每成功任务成本 = (单次模型费 + tool_fee + manual_per_try) ÷ success_rate",
+        "time_formula": "单次模型费 = (输入Token × (1 − 缓存折扣)/1e6) × 输入单价 + (输出Token/1e6) × 输出单价；6.4 简化系数形式为 0.03A + 0.008B。每成功任务成本 = (单次模型费 + tool_fee + manual_per_try) ÷ success_rate",
         "scale_note": "输出单价通常显著高于输入单价，输入含缓存折扣、输出含思考 Token；重试与失败损耗已体现在除以 success_rate，请勿再把 tool_fee 或 manual_per_try 重复乘多次。"
       },
       "results": [
         {
           "key": "single_try_cost",
-          "label": "单次尝试总费用（模型费+工具费+人工摊销）",
+          "label": "单次尝试总费用（模型费 + 工具费 + 人工摊销）",
           "expr": "in_tokens * (1 - cache_discount) * in_price / 1000000 + out_tokens * out_price / 1000000 + tool_fee + manual_per_try",
           "unit": "与单价同币种（默认美元）",
           "expected_value": 0.124
@@ -485,7 +485,7 @@
         },
         {
           "key": "expected_attempts",
-          "label": "期望尝试次数（1÷成功率）",
+          "label": "期望尝试次数（1 ÷ 成功率）",
           "expr": "1 / success_rate",
           "unit": "次",
           "expected_value": 1.25
@@ -562,9 +562,9 @@
           "manual_per_try": 0,
           "success_rate": 0.8
         },
-        "inputs_text": "正文默认静态假设：输入 3 万 Token（in_tokens=30000）、输出 8000 Token（out_tokens=8000）、无缓存折扣（cache_discount=0）、输入单价 A=2、输出单价 B=8（美元/百万 Token，静态演示非实时报价）、工具费 0、人工摊销 0、一次成功率 p=0.8。",
+        "inputs_text": "正文默认静态假设：输入 3 万 Token（in_tokens = 30000）、输出 8000 Token（out_tokens = 8000）、无缓存折扣（cache_discount = 0）、输入单价 A = 2、输出单价 B = 8（美元/百万 Token，静态演示非实时报价）、工具费 0、人工摊销 0、一次成功率 p = 0.8。",
         "expected_value": 0.155,
-        "result_text": "单次尝试模型费 = 0.03×2 + 0.008×8 = 0.06 + 0.064 = 0.124 美元；一次成功率 p=0.8 时每成功任务模型侧成本 = 0.124÷0.8 = 0.155 美元（精确 expected_value=0.155），期望尝试次数 1÷0.8=1.25 次。若每次尝试再摊 0.05 美元人工核对费（把 manual_per_try 调为 0.05），则每成功任务成本 = (0.124+0.05)÷0.8 = 0.2175 美元（见 test_vectors 精确验算）。",
+        "result_text": "单次尝试模型费 = 0.03 × 2 + 0.008 × 8 = 0.06 + 0.064 = 0.124 美元；一次成功率 p = 0.8 时每成功任务模型侧成本 = 0.124 ÷ 0.8 = 0.155 美元（精确 expected_value = 0.155），期望尝试次数 1 ÷ 0.8 = 1.25 次。若每次尝试再摊 0.05 美元人工核对费（把 manual_per_try 调为 0.05），则每成功任务成本 = (0.124 + 0.05) ÷ 0.8 = 0.2175 美元（见 test_vectors 精确验算）。",
         "minutes_example": "人工核对省时与成本换算示例：若人工核对每次花 10 分钟、你按人力时薪 30 美元/小时折算，10 分钟即 5 美元/次——说明人工摊销往往远大于几美分模型 Token 费，必须把核对与返工时间计入账内。",
         "expected_results": {
           "single_try_cost": 0.124,
@@ -579,7 +579,7 @@
             "success_rate": 1.0
           },
           "expected_value": 0.124,
-          "result_text": "单次模型费 = 0.03×2+0.008×8 = 0.124 美元（expected_value=0.124）。",
+          "result_text": "单次模型费 = 0.03 × 2 + 0.008 × 8 = 0.124 美元（expected_value = 0.124）。",
           "expected_results": {
             "single_try_cost": 0.124,
             "cost_per_success": 0.124,
@@ -587,12 +587,12 @@
           }
         },
         {
-          "label": "正文 p=0.8 加每次 0.05 人工核对费",
+          "label": "正文 p = 0.8 加每次 0.05 人工核对费",
           "inputs": {
             "manual_per_try": 0.05
           },
           "expected_value": 0.2175,
-          "result_text": "(0.124+0.05)÷0.8 = 0.2175 美元（expected_value=0.2175，精确四位小数）。",
+          "result_text": "(0.124 + 0.05) ÷ 0.8 = 0.2175 美元（expected_value = 0.2175，精确四位小数）。",
           "expected_results": {
             "single_try_cost": 0.174,
             "cost_per_success": 0.21749999999999997,
@@ -600,14 +600,14 @@
           }
         },
         {
-          "label": "正文旗舰档静态符号对照（设 C=20、D=80 演示）",
+          "label": "正文旗舰档静态符号对照（设 C = 20、D = 80 演示）",
           "inputs": {
             "in_price": 20,
             "out_price": 80,
             "success_rate": 1.0
           },
           "expected_value": 1.24,
-          "result_text": "旗舰档单次模型费 0.03C+0.008D：当静态假设 C=20、D=80 时为 0.03×20+0.008×80=0.6+0.64=1.24（exact expected_value=1.24），恰好是快速档 0.124 的 10 倍（20、80 仅作倍数演示假设，非真实型号报价）。",
+          "result_text": "旗舰档单次模型费 0.03C + 0.008D：当静态假设 C = 20、D = 80 时为 0.03 × 20 + 0.008 × 80 = 0.6 + 0.64 = 1.24（exact expected_value = 1.24），恰好是快速档 0.124 的 10 倍（20、80 仅作倍数演示假设，非真实型号报价）。",
           "expected_results": {
             "single_try_cost": 1.24,
             "cost_per_success": 1.24,
@@ -622,7 +622,7 @@
             "success_rate": 0.8
           },
           "expected_value": 0.09624999999999999,
-          "result_text": "输入费 0.03×2×0.75=0.045，输出费 0.004×8=0.032，合计 0.077 美元/次；除以 0.8 得每成功任务模型成本 0.09625 美元。",
+          "result_text": "输入费 0.03 × 2 × 0.75 = 0.045，输出费 0.004 × 8 = 0.032，合计 0.077 美元/次；除以 0.8 得每成功任务模型成本 0.09625 美元。",
           "expected_results": {
             "single_try_cost": 0.077,
             "cost_per_success": 0.09624999999999999,
@@ -643,7 +643,7 @@
       "section": "22.2",
       "anchor": "ch22-s02",
       "label": "22.2 量化原理、显存估算与硬件选型",
-      "description": "把显存拆成权重（含量化分组附加开销）、KV 缓存与运行时余量分别估算，同时显示十进制 GB（10⁹ 字节）与二进制 GiB（2³⁰=1,073,741,824 字节）。所有结果只给量级参考，买卡或租卡前须在自身模型、并发与上下文长度下实测。MoE 模型填总参数量，不能只看激活参数。",
+      "description": "把显存拆成权重（含量化分组附加开销）、KV 缓存与运行时余量分别估算，同时显示十进制 GB（10⁹ 字节）与二进制 GiB（2³⁰ = 1,073,741,824 字节）。所有结果只给量级参考，买卡或租卡前须在自身模型、并发与上下文长度下实测。MoE 模型填总参数量，不能只看激活参数。",
       "fields": [
         {
           "name": "params_b",
@@ -665,7 +665,7 @@
           "step": 0.25,
           "value": 2,
           "unit": "字节/参数",
-          "help": "FP32=4、FP16/BF16=2、INT8/FP8=1、4 位量化名义=0.5；选 0.5 后由下一项补 5%–15% 分组缩放开销。"
+          "help": "FP32 = 4、FP16/BF16 = 2、INT8/FP8 = 1、4 位量化名义 = 0.5；选 0.5 后由下一项补 5%–15% 分组缩放开销。"
         },
         {
           "name": "quant_overhead_pct",
@@ -704,7 +704,7 @@
       "compute": {
         "type": "formula",
         "expr": "params_b * weight_bytes / 1.073741824",
-        "time_formula": "裸权重 GiB = params_b × 10⁹ × weight_bytes ÷ 2³⁰（即 params_b × weight_bytes ÷ 1.073741824）；整机合计 = 权重×(1+附加百分比) + kv_input_gib + runtime_gib",
+        "time_formula": "裸权重 GiB = params_b × 10⁹ × weight_bytes ÷ 2³⁰（即 params_b × weight_bytes ÷ 1.073741824）；整机合计 = 权重 × (1 + 附加百分比) + kv_input_gib + runtime_gib",
         "scale_note": "compute.expr 给裸权重 GiB（对应主测试向量 7B FP16 ≈ 13.04 GiB）；完整四项之和请看 results 中的 total_gib 与 total_gb。静态示例表同时列出纯权重模式和典型整机模式。"
       },
       "results": [
@@ -717,7 +717,7 @@
         },
         {
           "key": "weight_with_overhead_gib",
-          "label": "①+② 权重含量化附加开销（GiB）",
+          "label": "① + ② 权重含量化附加开销（GiB）",
           "expr": "params_b * weight_bytes * (1 + quant_overhead_pct / 100) / 1.073741824",
           "unit": "GiB",
           "expected_value": 13.0385160446167
@@ -772,9 +772,9 @@
           "kv_input_gib": 0,
           "runtime_gib": 0
         },
-        "inputs_text": "原书测试向量①纯权重裸显存：7B 模型（params_b=7）、FP16 精度（weight_bytes=2），纯权重口径下量化附加 0%、KV 暂不计（kv_input_gib=0）、运行时暂不计（runtime_gib=0）。整机部署时须把 KV 与运行余量填回非零值。",
+        "inputs_text": "原书测试向量①纯权重裸显存：7B 模型（params_b = 7）、FP16 精度（weight_bytes = 2），纯权重口径下量化附加 0%、KV 暂不计（kv_input_gib = 0）、运行时暂不计（runtime_gib = 0）。整机部署时须把 KV 与运行余量填回非零值。",
         "expected_value": 13.0385160446167,
-        "result_text": "7B FP16 裸权重 = 7×10⁹×2 = 14,000,000,000 字节 = 14.00 GB（十进制）≈ 13.04 GiB（精确值 13.0385 GiB，expected_value=13.0385160446167 GiB）。若加上默认 KV 1.0 GiB 与运行余量 1.4 GiB（见典型整机对照向量），合计约 15.44 GiB（16.58 GB），这也是 7B FP16 在 16GB 显卡上跑长上下文偏紧的原因。",
+        "result_text": "7B FP16 裸权重 = 7 × 10⁹ × 2 = 14,000,000,000 字节 = 14.00 GB（十进制）≈ 13.04 GiB（精确值 13.0385 GiB，expected_value = 13.0385160446167 GiB）。若加上默认 KV 1.0 GiB 与运行余量 1.4 GiB（见典型整机对照向量），合计约 15.44 GiB（16.58 GB），这也是 7B FP16 在 16GB 显卡上跑长上下文偏紧的原因。",
         "minutes_example": "典型整机估算口径提醒：原书 22.2 建议 7B Q4 常规预留约 5–6 GB 显存（纯权重 3.5–4 GB 加上量化开销、KV 与运行余量），13B–14B Q4 模型权重约 7–8 GB，加缓存与开销常落在 10–12 GB 区间（16GB 显卡的甜点位），实际随上下文长度与并发路数线性上升。",
         "expected_results": {
           "weight_raw_gib": 13.0385160446167,
@@ -961,7 +961,7 @@
         },
         "inputs_text": "原书测试向量②：层数 32、并发批量 1、上下文 8192 Token（8K）、KV 头数 8（GQA）、头维度 128、KV 精度 FP16 每元素 2 字节。",
         "expected_value": 1.0,
-        "result_text": "KV 字节数 = 2×32×1×8192×8×128×2 = 1,073,741,824 字节，除以 2³⁰（1,073,741,824）恰好等于 1.00 GiB（expected_value=1.0，精确无误差；折十进制约为 1.0737 GB）。若把 KV 头数从 8 改成满配 32，则单路扩为 4 GiB，并发 8 路扩为 32 GiB。",
+        "result_text": "KV 字节数 = 2 × 32 × 1 × 8192 × 8 × 128 × 2 = 1,073,741,824 字节，除以 2³⁰（1,073,741,824）恰好等于 1.00 GiB（expected_value = 1.0，精确无误差；折十进制约为 1.0737 GB）。若把 KV 头数从 8 改成满配 32，则单路扩为 4 GiB，并发 8 路扩为 32 GiB。",
         "minutes_example": "上下文 1k/8k/32k 对照（其余参数同默认）：1k（1024 Token）为 0.125 GiB（128 MiB），8k（8192 Token）为 1.00 GiB，32k（32768 Token）为 4.00 GiB——上下文扩大 32 倍，KV 缓存也严格扩大 32 倍。",
         "expected_results": {
           "kv_bytes_total": 1073741824,
@@ -1054,14 +1054,14 @@
           "step": 1,
           "value": 4,
           "unit": "字节",
-          "help": "float32=4 字节（默认），float16=2 字节；若做标量量化另按压缩后每维字节数估算并注明有损。"
+          "help": "float32 = 4 字节（默认），float16 = 2 字节；若做标量量化另按压缩后每维字节数估算并注明有损。"
         }
       ],
       "compute": {
         "type": "formula",
         "expr": "count * dim * bytes_per_float",
         "time_formula": "裸向量坐标字节数 = count × dim × bytes_per_float",
-        "scale_note": "compute.expr 输出精确字节数；results 同时给出 MB（10⁶ 字节）与 MiB（2²⁰=1,048,576 字节）换算。"
+        "scale_note": "compute.expr 输出精确字节数；results 同时给出 MB（10⁶ 字节）与 MiB（2²⁰ = 1,048,576 字节）换算。"
       },
       "results": [
         {
@@ -1098,9 +1098,9 @@
           "dim": 768,
           "bytes_per_float": 4
         },
-        "inputs_text": "测试向量：10 万条向量（count=100000）、每条约 768 维（dim=768）、float32 精度每元素 4 字节（bytes_per_float=4）。",
+        "inputs_text": "测试向量：10 万条向量（count = 100000）、每条约 768 维（dim = 768）、float32 精度每元素 4 字节（bytes_per_float = 4）。",
         "expected_value": 307200000.0,
-        "result_text": "裸向量坐标下界 = 100000×768×4 = 307,200,000 字节 = 307.2 MB（十进制）≈ 292.97 MiB（expected_value=307200000.0 字节）。这不含 HNSW 图指针、原文、元数据与映射表开销。",
+        "result_text": "裸向量坐标下界 = 100000 × 768 × 4 = 307,200,000 字节 = 307.2 MB（十进制）≈ 292.97 MiB（expected_value = 307200000.0 字节）。这不含 HNSW 图指针、原文、元数据与映射表开销。",
         "minutes_example": "内存规划提示：原书 17.3 强调内存预算不能只算向量数组本身——把原文与元数据一并加载进内存或放进向量库，实际常驻占用往往比裸向量坐标下界高出数倍，需按实测 RSS 或系统内存监控验收。",
         "expected_results": {
           "raw_bytes": 307200000,
@@ -1117,7 +1117,7 @@
             "bytes_per_float": 2
           },
           "expected_value": 2048000000.0,
-          "result_text": "1000000×1024×2 = 2,048,000,000 字节 = 2048 MB ≈ 1.91 GiB（裸坐标下界，未含图索引与文本）。",
+          "result_text": "1000000 × 1024 × 2 = 2,048,000,000 字节 = 2048 MB ≈ 1.91 GiB（裸坐标下界，未含图索引与文本）。",
           "expected_results": {
             "raw_bytes": 2048000000,
             "raw_mb": 2048.0,

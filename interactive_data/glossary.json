@@ -1392,8 +1392,8 @@
       "index_in_category": 55,
       "index_in_kind": 55,
       "term": "CLIP",
-      "definition": "用对比学习把图像和文本映射到同一向量空间的模型，广泛用于图文互搜、零样本分类与文生图引导，靠拉近匹配图文与推远错配图文训练而成。",
-      "summary": "用对比学习把图像和文本映射到同一向量空间的模型，广泛用于图文互搜、零样本分类与文",
+      "definition": "图文对比预训练模型（Contrastive Language-Image Pretraining）",
+      "summary": "图文对比预训练模型（Contrastive Language-Image Pretraining）",
       "backlinks": [
         {
           "section": "14.1",
@@ -1951,8 +1951,8 @@
       "index_in_category": 4,
       "index_in_kind": 79,
       "term": "JSON",
-      "definition": "由键值对象和有序数组组成的轻量级文本数据交换格式，人机都易读写，是大模型接口传参与结构化输出的通用格式，不支持注释与尾逗号，手写时易踩解析坑。",
-      "summary": "由键值对象和有序数组组成的轻量级文本数据交换格式，人机都易读写",
+      "definition": "轻量级键值数据交换格式（JavaScript Object Notation）",
+      "summary": "轻量级键值数据交换格式（JavaScript Object Notation）",
       "backlinks": [
         {
           "section": "8.3",
@@ -2798,8 +2798,8 @@
       "index_in_category": 41,
       "index_in_kind": 116,
       "term": "PEFT",
-      "definition": "参数高效微调技术统称（含 LoRA 等），只训少量增量参数而非全部权重，省显存且便于为不同任务存适配包，同基座可挂多份小适配器并按需切换。",
-      "summary": "参数高效微调技术统称（含 LoRA 等），只训少量增量参数而非全部权重",
+      "definition": "参数高效微调方法（Parameter-Efficient Fine-Tuning）",
+      "summary": "参数高效微调方法（Parameter-Efficient Fine-Tuning）",
       "backlinks": [
         {
           "section": "20.1",
@@ -2840,8 +2840,8 @@
       "index_in_category": 43,
       "index_in_kind": 118,
       "term": "RLHF",
-      "definition": "基于人类反馈的强化学习，按人类偏好排序训练奖励模型再优化策略模型，是让模型对齐人类偏好的重要路线，训练过久模型会学钻打分模型的偏好漏洞。",
-      "summary": "基于人类反馈的强化学习，按人类偏好排序训练奖励模型再优化策略模型",
+      "definition": "基于人类反馈的强化学习（Reinforcement Learning from Human Feedback）",
+      "summary": "基于人类反馈的强化学习（Reinforcement Learning from Human Feedback）",
       "backlinks": [
         {
           "section": "21.1",
@@ -3545,8 +3545,8 @@
       "index_in_category": 75,
       "index_in_kind": 150,
       "term": "BF16",
-      "definition": "十六位脑浮点格式，指数范围与标准单精度浮点一致而尾数较短，数值稳定好、显存占用减半，是训练与推理常用的数值精度，不需要像半精度那样缩放权值。",
-      "summary": "BF16（十六位脑浮点）数值范围宽且节省显存，是大模型训练常用半精度格式",
+      "definition": "十六位脑浮点数值格式（BFloat16）",
+      "summary": "十六位脑浮点数值格式（BFloat16）",
       "backlinks": [
         {
           "section": "22.2",
@@ -4428,8 +4428,8 @@
       "abbr": "A2A",
       "index_in_kind": 1,
       "term": "A2A",
-      "definition": "智能体间开放通信协议，支持跨框架发现能力与委派任务，方便多智能体协作交接（Agent2Agent）",
-      "summary": "智能体间开放通信协议，支持跨框架发现能力与委派任务，方便多智能体协作交接",
+      "definition": "智能体间开放通信协议（Agent2Agent）",
+      "summary": "智能体间开放通信协议（Agent2Agent）",
       "backlinks": [
         {
           "section": "18.4",
@@ -4449,8 +4449,8 @@
       "abbr": "AGI",
       "index_in_kind": 2,
       "term": "AGI",
-      "definition": "通用人工智能愿景，指在广泛认知任务上达到或超过人类水平的系统，目前尚未实现（Artificial General Intelligence）",
-      "summary": "通用人工智能愿景，指在广泛认知任务上达到或超过人类水平的系统",
+      "definition": "通用人工智能（Artificial General Intelligence）",
+      "summary": "通用人工智能（Artificial General Intelligence）",
       "backlinks": [
         {
           "section": "30.1",
@@ -4470,8 +4470,8 @@
       "abbr": "AI",
       "index_in_kind": 3,
       "term": "AI",
-      "definition": "人工智能的统称，指让机器具备感知、学习、推理与决策能力的技术与系统（Artificial Intelligence）",
-      "summary": "人工智能的统称，指让机器具备感知、学习、推理与决策能力的技术与系统",
+      "definition": "人工智能（Artificial Intelligence）",
+      "summary": "人工智能（Artificial Intelligence）",
       "backlinks": [],
       "polysemy": false
     },
@@ -4485,8 +4485,8 @@
       "abbr": "ANN",
       "index_in_kind": 4,
       "term": "ANN",
-      "definition": "近似最近邻检索算法，牺牲少量精度换取向量查找的大幅提速，也可指人工神经网络（Approximate Nearest Neighbor）",
-      "summary": "近似最近邻检索算法，用少量精度损失换取大规模向量相似查找的提速",
+      "definition": "近似最近邻 / 人工神经网络（Approximate Nearest Neighbor）",
+      "summary": "近似最近邻 / 人工神经网络（Approximate Nearest Neighbor）",
       "backlinks": [
         {
           "section": "17.1",
@@ -4541,8 +4541,8 @@
       "abbr": "API",
       "index_in_kind": 5,
       "term": "API",
-      "definition": "应用程序接口，软件间按约定参数与格式调用功能的通道，屏蔽内部实现细节（Application Programming Interface）",
-      "summary": "应用程序接口，软件间按约定参数与格式调用功能的通道，屏蔽内部实现细节",
+      "definition": "应用程序接口（Application Programming Interface）",
+      "summary": "应用程序接口（Application Programming Interface）",
       "backlinks": [
         {
           "section": "15.1",
@@ -4572,8 +4572,8 @@
       "abbr": "ASI",
       "index_in_kind": 6,
       "term": "ASI",
-      "definition": "超级人工智能假说，指在几乎所有领域全面超越人类智能的系统，尚属理论推演（Artificial Superintelligence）",
-      "summary": "超级人工智能假说，指在几乎所有领域全面超越人类智能的系统，尚属理论推演",
+      "definition": "超级人工智能（Artificial Superintelligence）",
+      "summary": "超级人工智能（Artificial Superintelligence）",
       "backlinks": [
         {
           "section": "30.1",
@@ -4593,8 +4593,8 @@
       "abbr": "ASR",
       "index_in_kind": 7,
       "term": "ASR",
-      "definition": "自动语音识别技术的缩写，把语音转成文字；在安全评测语境中也常作攻击成功率缩写（Automatic Speech Recognition）",
-      "summary": "自动语音识别技术把声音转成文字；安全评测语境中也可指攻击成功率",
+      "definition": "自动语音识别 / 攻击成功率（Automatic Speech Recognition）",
+      "summary": "自动语音识别 / 攻击成功率（Automatic Speech Recognition）",
       "backlinks": [
         {
           "section": "14.4",
@@ -4648,8 +4648,8 @@
       "abbr": "AWQ",
       "index_in_kind": 8,
       "term": "AWQ",
-      "definition": "激活感知权重量化算法，保护对激活影响大的关键权重以压低模型体积与显存占用（Activation-aware Weight Quantization）",
-      "summary": "激活感知权重量化算法，保护对激活影响大的关键权重以压低模型体积与显存占用",
+      "definition": "激活感知权重量化算法（Activation-aware Weight Quantization）",
+      "summary": "激活感知权重量化算法（Activation-aware Weight Quantization）",
       "backlinks": [
         {
           "section": "22.2",
@@ -4669,8 +4669,8 @@
       "abbr": "BERT",
       "index_in_kind": 9,
       "term": "BERT",
-      "definition": "双向编码预训练语言模型，用掩码词预测学习上下文表示，擅长文本理解与分类任务（Bidirectional Encoder Representations from Transformers）",
-      "summary": "双向编码预训练语言模型，用掩码词预测学习上下文表示，擅长文本理解与分类任务",
+      "definition": "双向编码预训练语言模型（Bidirectional Encoder Representations from Transformers）",
+      "summary": "双向编码预训练语言模型（Bidirectional Encoder Representations from Transformers）",
       "backlinks": [
         {
           "section": "11.1",
@@ -4700,8 +4700,8 @@
       "abbr": "BF16",
       "index_in_kind": 10,
       "term": "BF16",
-      "definition": "十六位脑浮点数值格式，指数位与单精度浮点相同故动态范围宽，训练与混合精度推理常用（BFloat16）",
-      "summary": "BF16（十六位脑浮点）数值范围宽且节省显存，是大模型训练常用半精度格式",
+      "definition": "十六位脑浮点数值格式（BFloat16）",
+      "summary": "十六位脑浮点数值格式（BFloat16）",
       "backlinks": [
         {
           "section": "22.2",
@@ -4721,8 +4721,8 @@
       "abbr": "BPE",
       "index_in_kind": 11,
       "term": "BPE",
-      "definition": "字节对编码分词算法，反复合并语料中最高频的相邻字节或字符对形成子词词表（Byte-Pair Encoding）",
-      "summary": "字节对编码分词算法，反复合并语料中最高频的相邻字节或字符对形成子词词表",
+      "definition": "字节对编码分词算法（Byte-Pair Encoding）",
+      "summary": "字节对编码分词算法（Byte-Pair Encoding）",
       "backlinks": [
         {
           "section": "3.1",
@@ -4747,8 +4747,8 @@
       "abbr": "CAI",
       "index_in_kind": 12,
       "term": "CAI",
-      "definition": "宪法式人工智能，用一组明示原则引导模型自我批评与自我修正，减少人工标注依赖（Constitutional AI）",
-      "summary": "宪法式人工智能，用一组明示原则引导模型自我批评与自我修正，减少人工标注依赖",
+      "definition": "宪法式人工智能方法（Constitutional AI）",
+      "summary": "宪法式人工智能方法（Constitutional AI）",
       "backlinks": [],
       "polysemy": false
     },
@@ -4762,8 +4762,8 @@
       "abbr": "CLIP",
       "index_in_kind": 13,
       "term": "CLIP",
-      "definition": "图文对比预训练模型，用成对图文对比学习把图像与文字映射到同一向量空间（Contrastive Language-Image Pretraining）",
-      "summary": "图文对比预训练模型，用成对图文对比学习把图像与文字映射到同一向量空间",
+      "definition": "图文对比预训练模型（Contrastive Language-Image Pretraining）",
+      "summary": "图文对比预训练模型（Contrastive Language-Image Pretraining）",
       "backlinks": [
         {
           "section": "14.1",
@@ -4783,8 +4783,8 @@
       "abbr": "CNN",
       "index_in_kind": 14,
       "term": "CNN",
-      "definition": "卷积神经网络，靠局部感受野与权值共享提取图像或网格特征的经典网络结构（Convolutional Neural Network）",
-      "summary": "卷积神经网络，靠局部感受野与权值共享提取图像或网格特征的经典网络结构",
+      "definition": "卷积神经网络（Convolutional Neural Network）",
+      "summary": "卷积神经网络（Convolutional Neural Network）",
       "backlinks": [
         {
           "section": "13.1",
@@ -4804,8 +4804,8 @@
       "abbr": "CoT",
       "index_in_kind": 15,
       "term": "CoT",
-      "definition": "思维链提示方法，引导模型先写出中间推理步骤再给出答案，提升复杂推理正确率（Chain-of-Thought）",
-      "summary": "思维链提示方法，引导模型先写出中间推理步骤再给出答案，提升复杂推理正确率",
+      "definition": "思维链提示方法（Chain-of-Thought）",
+      "summary": "思维链提示方法（Chain-of-Thought）",
       "backlinks": [
         {
           "section": "7.1",
@@ -4830,8 +4830,8 @@
       "abbr": "DPO",
       "index_in_kind": 16,
       "term": "DPO",
-      "definition": "直接偏好优化算法，直接利用偏好对比数据优化策略模型，无需单独训练奖励模型（Direct Preference Optimization）",
-      "summary": "直接偏好优化算法，直接利用偏好对比数据优化策略模型，无需单独训练奖励模型",
+      "definition": "直接偏好优化算法（Direct Preference Optimization）",
+      "summary": "直接偏好优化算法（Direct Preference Optimization）",
       "backlinks": [
         {
           "section": "21.1",
@@ -4856,8 +4856,8 @@
       "abbr": "FFN",
       "index_in_kind": 17,
       "term": "FFN",
-      "definition": "前馈神经网络层，在 Transformer 每个位置独立做非线性特征变换的核心模块（Feed-Forward Network）",
-      "summary": "前馈神经网络层，在 Transformer 每个位置独立做非线性特征变换的核心模",
+      "definition": "前馈神经网络层（Feed-Forward Network）",
+      "summary": "前馈神经网络层（Feed-Forward Network）",
       "backlinks": [
         {
           "section": "11.1",
@@ -4877,8 +4877,8 @@
       "abbr": "GAN",
       "index_in_kind": 18,
       "term": "GAN",
-      "definition": "生成对抗网络，让生成器与判别器相互博弈对抗训练，早期常用于高逼真图像生成（Generative Adversarial Network）",
-      "summary": "生成对抗网络，让生成器与判别器相互博弈对抗训练，早期常用于高逼真图像生成",
+      "definition": "生成对抗网络（Generative Adversarial Network）",
+      "summary": "生成对抗网络（Generative Adversarial Network）",
       "backlinks": [],
       "polysemy": false
     },
@@ -4892,8 +4892,8 @@
       "abbr": "GGUF",
       "index_in_kind": 19,
       "term": "GGUF",
-      "definition": "本地推理常用模型文件格式，统一打包量化权重与元数据，便于跨处理器与显卡分发加载（GGUF）",
-      "summary": "GGUF 是本地推理常用的模型文件容器格式，便于分发与加载，本身不是量化算法",
+      "definition": "本地推理模型文件格式（GGUF）",
+      "summary": "本地推理模型文件格式（GGUF）",
       "backlinks": [
         {
           "section": "22.2",
@@ -4913,8 +4913,8 @@
       "abbr": "GPAI",
       "index_in_kind": 20,
       "term": "GPAI",
-      "definition": "通用人工智能模型类别，欧盟人工智能法按训练算力与能力风险对其划分特定义务（General-Purpose AI）",
-      "summary": "通用人工智能模型类别，欧盟人工智能法按训练算力与能力风险对其划分特定义务",
+      "definition": "通用人工智能模型类别（General-Purpose AI）",
+      "summary": "通用人工智能模型类别（General-Purpose AI）",
       "backlinks": [],
       "polysemy": false
     },
@@ -4928,8 +4928,8 @@
       "abbr": "GPTQ",
       "index_in_kind": 21,
       "term": "GPTQ",
-      "definition": "基于二阶信息逐层压缩权重的后训练量化方法，把模型权重压到低位宽且精度损失小（GPTQ Quantization）",
-      "summary": "GPTQ 是利用二阶信息逐层压缩权重的后训练量化算法，常用于大模型权重压缩",
+      "definition": "二阶后训练量化方法（GPTQ Quantization）",
+      "summary": "二阶后训练量化方法（GPTQ Quantization）",
       "backlinks": [
         {
           "section": "22.2",
@@ -4949,8 +4949,8 @@
       "abbr": "GPU",
       "index_in_kind": 22,
       "term": "GPU",
-      "definition": "图形处理器，擅长大规模并行矩阵与张量运算，是大模型训练与推理的主力硬件（Graphics Processing Unit）",
-      "summary": "图形处理器，擅长大规模并行矩阵与张量运算，是大模型训练与推理的主力硬件",
+      "definition": "图形处理单元（Graphics Processing Unit）",
+      "summary": "图形处理单元（Graphics Processing Unit）",
       "backlinks": [],
       "polysemy": false
     },
@@ -4964,8 +4964,8 @@
       "abbr": "GRPO",
       "index_in_kind": 23,
       "term": "GRPO",
-      "definition": "组相对策略优化算法，用同组多次采样的相对优势替代价值网络估计，降低训练开销（Group Relative Policy Optimization）",
-      "summary": "组相对策略优化算法，用同组多次采样的相对优势替代价值网络估计",
+      "definition": "组相对策略优化算法（Group Relative Policy Optimization）",
+      "summary": "组相对策略优化算法（Group Relative Policy Optimization）",
       "backlinks": [
         {
           "section": "21.1",
@@ -4990,8 +4990,8 @@
       "abbr": "HyDE",
       "index_in_kind": 24,
       "term": "HyDE",
-      "definition": "假设性文档嵌入检索技巧，先让模型生成假想答案，再用它的向量去检索真实文档（Hypothetical Document Embeddings）",
-      "summary": "假设性文档嵌入检索技巧，先让模型生成假想答案，再用它的向量去检索真实文档",
+      "definition": "假设性文档嵌入检索（Hypothetical Document Embeddings）",
+      "summary": "假设性文档嵌入检索（Hypothetical Document Embeddings）",
       "backlinks": [
         {
           "section": "12.1",
@@ -5016,8 +5016,8 @@
       "abbr": "ICL",
       "index_in_kind": 25,
       "term": "ICL",
-      "definition": "上下文学习，模型仅根据提示词中给出的少量示例临时适应新任务，不更新模型权重（In-Context Learning）",
-      "summary": "上下文学习，模型仅根据提示词中给出的少量示例临时适应新任务，不更新模型权重",
+      "definition": "上下文学习机制（In-Context Learning）",
+      "summary": "上下文学习机制（In-Context Learning）",
       "backlinks": [
         {
           "section": "3.3",
@@ -5047,8 +5047,8 @@
       "abbr": "JSON",
       "index_in_kind": 26,
       "term": "JSON",
-      "definition": "轻量级键值数据交换格式，语法简洁跨语言通用，是工具参数与大模型结构化输出首选（JavaScript Object Notation）",
-      "summary": "轻量级键值数据交换格式，语法简洁跨语言通用，是工具参数与大模型结构化输出首选",
+      "definition": "轻量级键值数据交换格式（JavaScript Object Notation）",
+      "summary": "轻量级键值数据交换格式（JavaScript Object Notation）",
       "backlinks": [
         {
           "section": "8.3",
@@ -5073,8 +5073,8 @@
       "abbr": "KV",
       "index_in_kind": 27,
       "term": "KV",
-      "definition": "自注意力机制中的键向量与值向量统称，缓存历史计算结果可避免逐字重复计算（Key-Value）",
-      "summary": "自注意力机制中的键向量与值向量统称，缓存历史计算结果可避免逐字重复计算",
+      "definition": "自注意力键值向量（Key-Value）",
+      "summary": "自注意力键值向量（Key-Value）",
       "backlinks": [
         {
           "section": "22.2",
@@ -5104,8 +5104,8 @@
       "abbr": "LLM",
       "index_in_kind": 28,
       "term": "LLM",
-      "definition": "大语言模型，用海量文本训练的自回归概率模型，具备通用文本理解与生成能力（Large Language Model）",
-      "summary": "大语言模型，用海量文本训练的自回归概率模型，具备通用文本理解与生成能力",
+      "definition": "大语言模型（Large Language Model）",
+      "summary": "大语言模型（Large Language Model）",
       "backlinks": [],
       "polysemy": false
     },
@@ -5119,8 +5119,8 @@
       "abbr": "LoRA",
       "index_in_kind": 29,
       "term": "LoRA",
-      "definition": "低秩适应微调方法，冻结原始权重只训练注入的低秩增量矩阵，显著降低训练显存（Low-Rank Adaptation）",
-      "summary": "低秩适应微调方法，冻结原始权重只训练注入的低秩增量矩阵，显著降低训练显存",
+      "definition": "低秩适应微调方法（Low-Rank Adaptation）",
+      "summary": "低秩适应微调方法（Low-Rank Adaptation）",
       "backlinks": [
         {
           "section": "8.2",
@@ -5150,8 +5150,8 @@
       "abbr": "MCP",
       "index_in_kind": 30,
       "term": "MCP",
-      "definition": "模型上下文开放协议，统一大模型连接外部工具、数据源与提示模板的标准接法（Model Context Protocol）",
-      "summary": "模型上下文开放协议，统一大模型连接外部工具、数据源与提示模板的标准接法",
+      "definition": "模型上下文开放协议（Model Context Protocol）",
+      "summary": "模型上下文开放协议（Model Context Protocol）",
       "backlinks": [
         {
           "section": "18.1",
@@ -5181,8 +5181,8 @@
       "abbr": "MCTS",
       "index_in_kind": 31,
       "term": "MCTS",
-      "definition": "蒙特卡洛树搜索算法，通过多轮模拟推演与回传统计平衡探索利用，用于规划决策（Monte Carlo Tree Search）",
-      "summary": "蒙特卡洛树搜索算法，通过多轮模拟推演与回传统计平衡探索利用，用于规划决策",
+      "definition": "蒙特卡洛树搜索算法（Monte Carlo Tree Search）",
+      "summary": "蒙特卡洛树搜索算法（Monte Carlo Tree Search）",
       "backlinks": [],
       "polysemy": false
     },
@@ -5196,8 +5196,8 @@
       "abbr": "MLA",
       "index_in_kind": 32,
       "term": "MLA",
-      "definition": "多头潜在注意力机制，把键值向量压缩到低维空间以降低推理时的缓存显存占用（Multi-head Latent Attention）",
-      "summary": "多头潜在注意力机制，把键值向量压缩到低维空间以降低推理时的缓存显存占用",
+      "definition": "多头潜在注意力机制（Multi-head Latent Attention）",
+      "summary": "多头潜在注意力机制（Multi-head Latent Attention）",
       "backlinks": [
         {
           "section": "11.1",
@@ -5227,8 +5227,8 @@
       "abbr": "MoE",
       "index_in_kind": 33,
       "term": "MoE",
-      "definition": "混合专家稀疏架构，每次前向计算只路由激活少数专家子网络，扩大参数而少增算力（Mixture of Experts）",
-      "summary": "混合专家稀疏架构，每次前向计算只路由激活少数专家子网络，扩大参数而少增算力",
+      "definition": "混合专家稀疏架构（Mixture of Experts）",
+      "summary": "混合专家稀疏架构（Mixture of Experts）",
       "backlinks": [
         {
           "section": "22.2",
@@ -5248,8 +5248,8 @@
       "abbr": "MQA",
       "index_in_kind": 34,
       "term": "MQA",
-      "definition": "多查询注意力机制，让所有查询头共享同一组键值头，大幅减少缓存与显存带宽占用（Multi-Query Attention）",
-      "summary": "多查询注意力机制，让所有查询头共享同一组键值头，大幅减少缓存与显存带宽占用",
+      "definition": "多查询注意力机制（Multi-Query Attention）",
+      "summary": "多查询注意力机制（Multi-Query Attention）",
       "backlinks": [
         {
           "section": "11.1",
@@ -5269,8 +5269,8 @@
       "abbr": "NER",
       "index_in_kind": 35,
       "term": "NER",
-      "definition": "命名实体识别任务，从文本中自动找出并归类人名、地名、机构名等专有名词（Named Entity Recognition）",
-      "summary": "命名实体识别任务，从文本中自动找出并归类人名、地名、机构名等专有名词",
+      "definition": "命名实体识别任务（Named Entity Recognition）",
+      "summary": "命名实体识别任务（Named Entity Recognition）",
       "backlinks": [],
       "polysemy": false
     },
@@ -5284,8 +5284,8 @@
       "abbr": "NF4",
       "index_in_kind": 36,
       "term": "NF4",
-      "definition": "面向正态分布权重设计的四比特量化数值格式，信息密度高，常用于量化微调（NormalFloat 4-bit）",
-      "summary": "面向正态分布权重设计的四比特量化数值格式，信息密度高，常用于量化微调",
+      "definition": "四比特正态浮点格式（NormalFloat 4-bit）",
+      "summary": "四比特正态浮点格式（NormalFloat 4-bit）",
       "backlinks": [
         {
           "section": "22.2",
@@ -5305,8 +5305,8 @@
       "abbr": "OCR",
       "index_in_kind": 37,
       "term": "OCR",
-      "definition": "光学字符识别技术，把扫描件或图片中的文字检测并转换成可编辑文本（Optical Character Recognition）",
-      "summary": "光学字符识别技术，把扫描件或图片中的文字检测并转换成可编辑文本",
+      "definition": "光学字符识别技术（Optical Character Recognition）",
+      "summary": "光学字符识别技术（Optical Character Recognition）",
       "backlinks": [
         {
           "section": "14.4",
@@ -5326,8 +5326,8 @@
       "abbr": "OWASP",
       "index_in_kind": 38,
       "term": "OWASP",
-      "definition": "开放全球应用安全项目组织，其发布的大模型十大安全风险指南是行业安全基线（Open Worldwide Application Security Project）",
-      "summary": "开放全球应用安全项目组织，其发布的大模型十大安全风险指南是行业安全基线",
+      "definition": "开放全球应用安全项目（Open Worldwide Application Security Project）",
+      "summary": "开放全球应用安全项目（Open Worldwide Application Security Project）",
       "backlinks": [
         {
           "section": "27.2",
@@ -5347,8 +5347,8 @@
       "abbr": "PEFT",
       "index_in_kind": 39,
       "term": "PEFT",
-      "definition": "参数高效微调方法统称，只训练少量新增或部分参数即可适配下游任务，代表有 LoRA（Parameter-Efficient Fine-Tuning）",
-      "summary": "参数高效微调方法统称，只训练少量新增或部分参数即可适配下游任务",
+      "definition": "参数高效微调方法（Parameter-Efficient Fine-Tuning）",
+      "summary": "参数高效微调方法（Parameter-Efficient Fine-Tuning）",
       "backlinks": [
         {
           "section": "20.1",
@@ -5368,8 +5368,8 @@
       "abbr": "PPL",
       "index_in_kind": 40,
       "term": "PPL",
-      "definition": "困惑度指标，衡量语言模型对文本序列的预测意外程度，数值越低说明预测越准（Perplexity）",
-      "summary": "困惑度指标，衡量语言模型对文本序列的预测意外程度，数值越低说明预测越准",
+      "definition": "语言模型困惑度指标（Perplexity）",
+      "summary": "语言模型困惑度指标（Perplexity）",
       "backlinks": [
         {
           "section": "27.2",
@@ -5389,8 +5389,8 @@
       "abbr": "PPO",
       "index_in_kind": 41,
       "term": "PPO",
-      "definition": "近端策略优化算法，限制每次策略更新幅度以保持训练稳定，是经典强化学习对齐算法（Proximal Policy Optimization）",
-      "summary": "近端策略优化算法，限制每次策略更新幅度以保持训练稳定，是经典强化学习对齐算法",
+      "definition": "近端策略优化算法（Proximal Policy Optimization）",
+      "summary": "近端策略优化算法（Proximal Policy Optimization）",
       "backlinks": [
         {
           "section": "21.1",
@@ -5415,8 +5415,8 @@
       "abbr": "RAG",
       "index_in_kind": 42,
       "term": "RAG",
-      "definition": "检索增强生成技术，先从外部知识库查出相关片段，再交给模型结合证据作答（Retrieval-Augmented Generation）",
-      "summary": "检索增强生成技术，先从外部知识库查出相关片段，再交给模型结合证据作答",
+      "definition": "检索增强生成技术（Retrieval-Augmented Generation）",
+      "summary": "检索增强生成技术（Retrieval-Augmented Generation）",
       "backlinks": [
         {
           "section": "16.1",
@@ -5441,8 +5441,8 @@
       "abbr": "RLAIF",
       "index_in_kind": 43,
       "term": "RLAIF",
-      "definition": "基于人工智能反馈的强化学习，用模型评判替代部分人类偏好标注以降低对齐成本（Reinforcement Learning from AI Feedback）",
-      "summary": "基于人工智能反馈的强化学习，用模型评判替代部分人类偏好标注以降低对齐成本",
+      "definition": "基于人工智能反馈的强化学习（Reinforcement Learning from AI Feedback）",
+      "summary": "基于人工智能反馈的强化学习（Reinforcement Learning from AI Feedback）",
       "backlinks": [
         {
           "section": "21.1",
@@ -5467,8 +5467,8 @@
       "abbr": "RLHF",
       "index_in_kind": 44,
       "term": "RLHF",
-      "definition": "基于人类反馈的强化学习，利用人类偏好排序训练奖励模型并对齐大模型行为（Reinforcement Learning from Human Feedback）",
-      "summary": "基于人类反馈的强化学习，利用人类偏好排序训练奖励模型并对齐大模型行为",
+      "definition": "基于人类反馈的强化学习（Reinforcement Learning from Human Feedback）",
+      "summary": "基于人类反馈的强化学习（Reinforcement Learning from Human Feedback）",
       "backlinks": [
         {
           "section": "21.1",
@@ -5488,8 +5488,8 @@
       "abbr": "RLVR",
       "index_in_kind": 45,
       "term": "RLVR",
-      "definition": "基于可验证奖励的强化学习，用编译器或规则等客观对错信号替代主观偏好奖励（Reinforcement Learning with Verifiable Rewards）",
-      "summary": "基于可验证奖励的强化学习，用编译器或规则等客观对错信号替代主观偏好奖励",
+      "definition": "基于可验证奖励的强化学习（Reinforcement Learning with Verifiable Rewards）",
+      "summary": "基于可验证奖励的强化学习（Reinforcement Learning with Verifiable Rewards）",
       "backlinks": [
         {
           "section": "21.1",
@@ -5514,8 +5514,8 @@
       "abbr": "RoPE",
       "index_in_kind": 46,
       "term": "RoPE",
-      "definition": "旋转位置编码方法，把查询与键向量按位置旋转特定角度以注入相对位置信息（Rotary Position Embedding）",
-      "summary": "旋转位置编码方法，把查询与键向量按位置旋转特定角度以注入相对位置信息",
+      "definition": "旋转位置编码方法（Rotary Position Embedding）",
+      "summary": "旋转位置编码方法（Rotary Position Embedding）",
       "backlinks": [
         {
           "section": "8.2",
@@ -5545,8 +5545,8 @@
       "abbr": "RRF",
       "index_in_kind": 47,
       "term": "RRF",
-      "definition": "倒数排名融合算法，不依赖原始分数直接按多路检索的名次加权合并排序结果（Reciprocal Rank Fusion）",
-      "summary": "倒数排名融合算法，不依赖原始分数直接按多路检索的名次加权合并排序结果",
+      "definition": "倒数排名融合算法（Reciprocal Rank Fusion）",
+      "summary": "倒数排名融合算法（Reciprocal Rank Fusion）",
       "backlinks": [],
       "polysemy": false
     },
@@ -5560,8 +5560,8 @@
       "abbr": "SFT",
       "index_in_kind": 48,
       "term": "SFT",
-      "definition": "监督微调方法，用高质量指令与标准答案示范数据训练模型学会听从指令格式（Supervised Fine-Tuning）",
-      "summary": "监督微调方法，用高质量指令与标准答案示范数据训练模型学会听从指令格式",
+      "definition": "监督微调训练方法（Supervised Fine-Tuning）",
+      "summary": "监督微调训练方法（Supervised Fine-Tuning）",
       "backlinks": [
         {
           "section": "3.1",
@@ -5586,8 +5586,8 @@
       "abbr": "SLA",
       "index_in_kind": 49,
       "term": "SLA",
-      "definition": "服务等级协议，服务商与客户书面约定的可用性、延迟指标及未达标的赔偿条款（Service Level Agreement）",
-      "summary": "服务等级协议，服务商与客户书面约定的可用性、延迟指标及未达标的赔偿条款",
+      "definition": "服务等级协议（Service Level Agreement）",
+      "summary": "服务等级协议（Service Level Agreement）",
       "backlinks": [],
       "polysemy": false
     },
@@ -5601,8 +5601,8 @@
       "abbr": "SLO",
       "index_in_kind": 50,
       "term": "SLO",
-      "definition": "服务等级目标，团队内部设定并持续监控的错误率、延迟与可用性量化目标（Service Level Objective）",
-      "summary": "服务等级目标，团队内部设定并持续监控的错误率、延迟与可用性量化目标",
+      "definition": "服务等级目标（Service Level Objective）",
+      "summary": "服务等级目标（Service Level Objective）",
       "backlinks": [
         {
           "section": "22.2",
@@ -5622,8 +5622,8 @@
       "abbr": "TPOT",
       "index_in_kind": 51,
       "term": "TPOT",
-      "definition": "单 Token 输出间隔指标，衡量流式生成中相邻输出之间的平均耗时，反映打字速度（Time Per Output Token）",
-      "summary": "单 Token 输出间隔指标，衡量流式生成中相邻输出之间的平均耗时",
+      "definition": "每词元平均输出间隔（Time Per Output Token）",
+      "summary": "每词元平均输出间隔（Time Per Output Token）",
       "backlinks": [
         {
           "section": "3.1",
@@ -5648,8 +5648,8 @@
       "abbr": "TTFT",
       "index_in_kind": 52,
       "term": "TTFT",
-      "definition": "首字延迟指标，从客户端发出请求到收到模型第一个输出 Token 所经历的时间（Time To First Token）",
-      "summary": "首字延迟指标，从客户端发出请求到收到模型第一个输出 Token 所经历的时间",
+      "definition": "首字输出延迟指标（Time To First Token）",
+      "summary": "首字输出延迟指标（Time To First Token）",
       "backlinks": [
         {
           "section": "3.1",
@@ -5674,8 +5674,8 @@
       "abbr": "TTS",
       "index_in_kind": 53,
       "term": "TTS",
-      "definition": "文本转语音合成技术，把输入文字转换成自然可懂且富有韵律的人声音频（Text-to-Speech）",
-      "summary": "文本转语音合成技术，把输入文字转换成自然可懂且富有韵律的人声音频",
+      "definition": "文本转语音合成（Text-to-Speech）",
+      "summary": "文本转语音合成（Text-to-Speech）",
       "backlinks": [
         {
           "section": "14.3",
@@ -5695,8 +5695,8 @@
       "abbr": "ViT",
       "index_in_kind": 54,
       "term": "ViT",
-      "definition": "视觉 Transformer 模型，把图像切成小块当作 Token 序列送入自注意力编码器处理（Vision Transformer）",
-      "summary": "视觉 Transformer 模型，把图像切成小块当作 Token 序列送入自注",
+      "definition": "视觉变换器模型（Vision Transformer）",
+      "summary": "视觉变换器模型（Vision Transformer）",
       "backlinks": [
         {
           "section": "11.1",
@@ -5726,8 +5726,8 @@
       "abbr": "XAI",
       "index_in_kind": 55,
       "term": "XAI",
-      "definition": "可解释人工智能领域统称，研究如何解释模型内部机制与单次决策的依据（Explainable AI）",
-      "summary": "可解释人工智能领域统称，研究如何解释模型内部机制与单次决策的依据",
+      "definition": "可解释人工智能领域（Explainable AI）",
+      "summary": "可解释人工智能领域（Explainable AI）",
       "backlinks": [],
       "polysemy": false
     }
