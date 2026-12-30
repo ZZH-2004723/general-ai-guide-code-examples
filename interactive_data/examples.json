@@ -61,10 +61,10 @@
       "match_verified_in_ast": true
     },
     {
-      "code_id": "code-ch08-s02-b3",
+      "code_id": "code-ch08-s02-b4",
       "chapter": 8,
       "section": "ch08-s02",
-      "anchor": "ch08-s02-b3",
+      "anchor": "ch08-s02-b4",
       "section_label": "ch08-s02",
       "language": "python",
       "title": "ALLOWED_TOOLS = {\"search_docs\", \"send_email\", \"transfer\"}",
