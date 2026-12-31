@@ -2,7 +2,7 @@
   "version": "2.1",
   "storage_prefix": "aiGuideV2:checklists",
   "group_count": 6,
-  "single_source_note": "checklists.json 与最终 book.json AST 中 6 组带 cl_id 的列表逐项逐字一致；HTML 勾选状态存入 localStorage 键 aiGuideV2:checklists（已移除 CSV/JSON 导入导出功能）。",
+  "single_source_note": "2026-12-31 与作者手改定稿同步：48 条清单项中 48 条正文逐字可定位（手改版部分清单保留为段落内联或核对项）；6 组分组 ID 与存储键保持不变。",
   "checklists": [
     {
       "id": "cl05-data",
